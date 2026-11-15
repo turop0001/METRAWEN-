@@ -233,6 +233,7 @@
         }
         waiting = true; clearTimeout(waitTimer); waitTimer = setTimeout(function () { waiting = false; lastSig = ''; render(); }, 120000);
         lastSig = ''; render();
+        if (!window.__mwChatTracked) { window.__mwChatTracked = 1; if (window.mwTrack) window.mwTrack('chat_start', { page_path: location.pathname }); }
         api('POST', '', { sid: sid, message: text, name: nm, contact: nm, lang: ru ? 'ru' : 'en', page: location.pathname, website: hp.value }).then(function (j) {
           if (j && j.ok) {
             nameIn.style.display = 'none';
@@ -268,4 +269,38 @@
       if (!('ontouchstart' in window)) setTimeout(function () { input.focus(); }, 50);
     }
   } catch (e) { /* ничего */ }
+})();
+
+/* ---- GA4 events: clicks to WhatsApp / Telegram anywhere on the site ---- */
+(function () {
+  function track(name, params) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {}
+  }
+  window.mwTrack = track;
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    var place = a.getAttribute('data-contact') ? 'widget' : (a.closest('header,nav') ? 'header' : (a.closest('footer') ? 'footer' : 'page'));
+    if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(h)) track('whatsapp_click', { link_location: place, page_path: location.pathname });
+    else if (/^https?:\/\/t\.me\//i.test(h)) track('telegram_click', { link_location: place, page_path: location.pathname });
+  }, true);
+})();
+
+/* ---- GA4: lead form submissions (every form posts to /api/lead) ---- */
+(function () {
+  if (!window.fetch || window.__mwFetchWrapped) return;
+  window.__mwFetchWrapped = 1;
+  var orig = window.fetch;
+  window.fetch = function (input, init) {
+    try {
+      var url = typeof input === 'string' ? input : (input && input.url) || '';
+      if (/\/api\/lead(\?|$)/.test(url) && init && /post/i.test(init.method || '') && window.mwTrack) {
+        var fid = '';
+        try { fid = (JSON.parse(init.body).form) || ''; } catch (e) {}
+        window.mwTrack('form_submit', { form_id: fid, page_path: location.pathname });
+      }
+    } catch (e) {}
+    return orig.apply(this, arguments);
+  };
 })();
