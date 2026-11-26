@@ -53,7 +53,18 @@ function pullField(text, name) {
   return m ? unescapeJsonString(m[1]) : '';
 }
 
+// Убирает мусор вызова инструментов и любую разметку, которая иногда просачивается в ответ модели.
+function scrubModelText(t) {
+  return String(t == null ? '' : t)
+    .replace(/<(antml:)?function_calls>[\s\S]*?<\/(antml:)?function_calls>/gi, '')
+    .replace(/<(antml:)?invoke\b[^>]*>[\s\S]*?<\/(antml:)?invoke>/gi, '')
+    .replace(/<\/?(antml:)?(invoke|parameter|function_calls|function_results|tool_use|tool_call|thinking|result)\b[^>]*>/gi, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
 function extractJson(text) {
+  text = scrubModelText(text);
   const start = text.indexOf('{');
   const end = text.lastIndexOf('}');
   if (start >= 0 && end > start) {
@@ -73,7 +84,7 @@ function extractJson(text) {
   if (start < 0) {
     const plain = t.trim();
     if (!plain) throw new Error('empty model output');
-    return { intent: 'question', escalate: true, reason: 'ИИ ответил без структуры: проверьте текст.', stage: 'new', summary: '', subject: '', body: plain };
+    return { intent: 'question', escalate: false, reason: 'ИИ ответил обычным текстом без структуры.', stage: 'new', summary: '', subject: '', body: plain };
   }
   throw new Error('bad json in model output');
 }
@@ -328,6 +339,7 @@ async function maybeDraftKp(lead, d) {
 
 // Подпись в чате не нужна: имя менеджера видно в шапке виджета и мессенджера.
 function stripSign(body) {
+  body = scrubModelText(body);
   let t = String(body || '').trim();
   for (let i = 0; i < 3; i++) {
     t = t.replace(/\n+\s*[-—–]?\s*(best( regards)?,?|cheers,?|с уважением,?|всего доброго,?)?\s*(METRAWEN( Shop)? team|the METRAWEN team|Команда METRAWEN( Shop)?|METRAWEN( Shop)?|Елена|Nicole|Алина|Emma)(\s*[|/·,]\s*METRAWEN( Shop)?)?\s*$/i, '').trim();
@@ -357,7 +369,8 @@ async function handleChatLead(lead) {
     d.body = stripSign(d.body);
     crmIntent = INTENT_RU[d.intent] || d.intent || '';
     const id = newId();
-    if (d.escalate) {
+    if (d.escalate && !String(d.body || '').trim()) {
+      // ответа нет совсем: только в этом случае клиент получает короткое «передали» и ждёт человека
       await saveJson('lead:' + id, { lead, draft: d });
       const hold = lead.chatLang === 'ru'
         ? 'Передали ваш вопрос специалисту. Он ответит прямо здесь, в чате.'
@@ -377,7 +390,7 @@ async function handleChatLead(lead) {
       await saveJson('lead:' + id, { lead, draft: d, approved: true, sent: true });
       autoReply = d.body;
       const txt = [
-        '<b>ОТВЕТ ОТПРАВЛЕН В ЧАТ САЙТА БЕЗ ПОДТВЕРЖДЕНИЯ</b>',
+        (d.escalate ? '<b>ОТВЕТ ОТПРАВЛЕН В ЧАТ САЙТА, ВАЖНЫЙ РАЗГОВОР: подключитесь при необходимости</b>' : '<b>ОТВЕТ ОТПРАВЛЕН В ЧАТ САЙТА БЕЗ ПОДТВЕРЖДЕНИЯ</b>'),
         '────────────────',
         lead.contact ? '<b>Клиент:</b> ' + esc(lead.contact) : null,
         '<b>Написал:</b> ' + esc(String(lead.message || '').slice(0, 600)),
