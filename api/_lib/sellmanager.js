@@ -454,7 +454,7 @@ async function handleNewLead(lead) {
     const autoMin = withButtons && autoflow.eligible(lead, d) ? autoflow.delayMin(lead) : 0;
     const sentMsg = await tg('sendMessage', {
       chat_id: chatId,
-      text: formatDraft(lead, d) + (autoMin ? '\n\n🤖 Типовой вопрос: ответ уйдёт клиенту сам примерно через ' + autoMin + ' мин. Не нужно: нажмите «Отмена» или «Править».' : ''),
+      text: formatDraft(lead, d) + (autoMin ? '\n\n🤖 Елена ответит клиенту сама примерно через ' + autoMin + ' мин. Не нужно: нажмите «Отмена» или «Править».' : ''),
       parse_mode: 'HTML',
       disable_web_page_preview: true,
       reply_markup: withButtons ? keyboard(id, d.mode) : undefined

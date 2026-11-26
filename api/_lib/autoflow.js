@@ -11,7 +11,7 @@ const humanize = require('./humanize');
 const { report, esc } = require('./alert');
 
 const chat = function () { return process.env.TELEGRAM_CHAT_ID; };
-const AUTO_INTENTS = ['interested', 'price_question', 'question', 'not_now', 'has_solution_already', 'booking'];
+const AUTO_INTENTS = ['interested', 'price_question', 'question', 'not_now', 'has_solution_already', 'booking', 'wants_proposal', 'decline'];
 const NUDGE_INTENTS = ['interested', 'price_question', 'question', 'has_solution_already', 'booking'];
 const DAYS = [1, 3, 7];
 const TTL = 60 * 60 * 24 * 14;
@@ -36,8 +36,9 @@ function reachable(lead) {
 // ---------- 1. автоотправка ----------
 function eligible(lead, d) {
   if (process.env.SM_AUTO === '0' || !storeEnabled() || !d || d.mode !== 'ai') return false;
-  if (d.escalate || d.guard || !String(d.body || '').trim()) return false;
-  if (d.stage === 'hot' || AUTO_INTENTS.indexOf(d.intent) < 0) return false;
+  // Елена ведёт переписку сама: горячие и важные тоже уходят сами, вам приходит уведомление. Блокирует только проверка и пустой текст.
+  if (d.guard || !String(d.body || '').trim()) return false;
+  if (AUTO_INTENTS.indexOf(d.intent) < 0) return false;
   return reachable(lead);
 }
 // задержка в минутах: живой человек не отвечает за секунду; на холодное письмо отвечает дольше
