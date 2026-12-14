@@ -275,6 +275,8 @@
 (function () {
   function track(name, params) {
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {}
+    /* Google Ads: конверсия «Отправка формы для потенциальных клиентов» */
+    try { if (name === 'form_submit' && typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: 'AW-18565154304/1cP6CI655ssdEICMx5RF', value: 1.0, currency: 'EUR' }); } catch (e) {}
   }
   window.mwTrack = track;
   document.addEventListener('click', function (e) {
