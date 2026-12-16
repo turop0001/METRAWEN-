@@ -261,12 +261,12 @@ const ITEMS = [
 "rub": 119500,
 "days": 18,
 "ru": {
-"nm": "Персональная мини-CRM PRO",
+"nm": "Персональная CRM PRO",
 "sol": "CRM для команды: роли, автоматизации и аналитика по деньгам",
 "cat": "Продажи, данные и учёт"
 },
 "en": {
-"nm": "Custom mini-CRM PRO",
+"nm": "Custom CRM PRO",
 "sol": "A CRM for your team: roles, automations and revenue analytics",
 "cat": "Sales, data and bookkeeping"
 }
