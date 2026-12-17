@@ -779,6 +779,29 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   .figs{grid-template-columns:1fr 1fr}
   .figs div:last-child:nth-child(odd){grid-column:1/-1}
 }
+
+/* vband: cinematic image bands (generated art, gold on dark) */
+.vband{position:relative;margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--hair);aspect-ratio:21/8;background:#0c0a07;isolation:isolate}
+.vband img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
+.vband::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,8,6,.88) 0%,rgba(9,8,6,.55) 42%,rgba(9,8,6,.05) 100%)}
+.vband--r::after{background:linear-gradient(270deg,rgba(9,8,6,.88) 0%,rgba(9,8,6,.55) 42%,rgba(9,8,6,.05) 100%)}
+.vband--r figcaption{margin-left:auto;text-align:left}
+.vband:hover img{transform:scale(1.04)}
+.vband figcaption{position:absolute;left:0;right:0;bottom:0;top:0;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:clamp(22px,4vw,56px);max-width:min(560px,100%)}
+.vband figcaption b{font-size:clamp(1.25rem,2.4vw,1.9rem);line-height:1.15;font-weight:600;letter-spacing:-.01em;color:var(--text);text-wrap:balance}
+.vband figcaption span{font-size:clamp(.9rem,1.2vw,1.0625rem);line-height:1.5;color:var(--text-dim);max-width:44ch}
+.vband-wrap{padding-block:clamp(20px,3vw,44px)}
+@supports (animation-timeline:view()){.vband img{animation:vbandPar linear both;animation-timeline:view();animation-range:cover}}
+@keyframes vbandPar{from{transform:translateY(-4%)}to{transform:translateY(4%)}}
+.vcta{position:relative;isolation:isolate;overflow:hidden;border-top:1px solid var(--hair);padding-block:clamp(72px,10vw,140px);text-align:center}
+.vcta__bg{position:absolute;inset:0;z-index:-2;background:url(/img/door.webp) center/cover no-repeat}
+.vcta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 40%,rgba(9,8,6,.25),rgba(9,8,6,.82) 70%),linear-gradient(180deg,rgba(9,8,6,.9),rgba(9,8,6,.35) 40%,rgba(9,8,6,.9))}
+.vcta h2{font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:0 auto 18px;max-width:18ch;text-wrap:balance}
+.vcta p{color:var(--text-dim);max-width:52ch;margin:0 auto 32px;font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.55}
+.vcta .btn{position:relative;box-shadow:0 0 0 0 rgba(var(--accent-rgb),.5);animation:vctaPulse 3.2s ease-out infinite}
+@keyframes vctaPulse{0%{box-shadow:0 0 0 0 rgba(var(--accent-rgb),.45)}70%,100%{box-shadow:0 0 0 22px rgba(var(--accent-rgb),0)}}
+@media(max-width:720px){.vband{aspect-ratio:4/5}.vband::after,.vband--r::after{background:linear-gradient(0deg,rgba(9,8,6,.92) 0%,rgba(9,8,6,.5) 55%,rgba(9,8,6,.1) 100%)}.vband figcaption,.vband--r figcaption{justify-content:flex-end;max-width:100%}}
+@media(prefers-reduced-motion:reduce){.vband img{animation:none;transition:none}.vcta .btn{animation:none}}
 </style>
 
 <link rel="canonical" href="https://metrawen.com/ru/">
@@ -964,6 +987,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 </section>
 
 <!-- ========== 06 · ДО / ПОСЛЕ ========== -->
+<div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/chaos.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Спутанные нити превращаются в одну линию"><figcaption><b>Рутина превращается в один ровный процесс</b><span>Нити задач, напоминаний и переписок собираются в одну линию, за которой следит AI.</span></figcaption></figure></div>
+
 <section class="sec bg-textured" id="s-before-after" aria-labelledby="h-before-after">
   <div class="wrap">
     <div class="dir-head">
@@ -1042,6 +1067,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 </section>
 
 <!-- ========== 03 · ЧТО БЕРЁТ НА СЕБЯ METRAWEN ========== -->
+<div class="wrap vband-wrap"><figure class="vband rv vband--r"><img src="/img/team.webp" width="1600" height="900" loading="lazy" decoding="async" alt="AI-команда за рабочим столом"><figcaption><b>AI-команда работает рядом с вашей</b><span>Сотрудники и отделы подключаются к вашим каналам и данным, а не заменяют их.</span></figcaption></figure></div>
+
 <section class="sec stage" id="s-sys" aria-labelledby="h-sys">
   <div class="stage__track" style="--track:260vh">
     <div class="stage__pin">
@@ -1503,6 +1530,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 </section>
 
 <!-- ========== 05c · AI-СОТРУДНИК VS ЧЕЛОВЕК ========== -->
+<div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/night.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Светящееся окно чата ночью"><figcaption><b>Ночью клиент тоже получает ответ</b><span>Пока офис закрыт, AI отвечает в мессенджере и записывает заявку в CRM.</span></figcaption></figure></div>
+
 <section class="sec bg-textured" id="s-aiadv" aria-labelledby="h-aiadv">
   <div class="wrap">
     <div class="dir-head">
@@ -1565,6 +1594,8 @@ r.addEventListener('input',u);u()})();</script>
 </section>
 
 <!-- ========== 05b · ПРОЦЕСС РАБОТЫ: ОТ РАЗБОРА ДО ВНЕДРЕНИЯ ========== -->
+<div class="wrap vband-wrap"><figure class="vband rv vband--r"><img src="/img/steps.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Ступени к светящейся двери"><figcaption><b>Путь от идеи до запуска короткий</b><span>Разбор, прототип, запуск и поддержка: на каждом шаге понятен результат.</span></figcaption></figure></div>
+
 <section class="sec" id="s-process" aria-labelledby="h-process">
   <div class="wrap">
     <div class="dir-head">
@@ -1671,6 +1702,8 @@ r.addEventListener('input',u);u()})();</script>
     </div>
   </div>
 </section>
+
+<section class="vcta" aria-labelledby="h-vcta"><div class="vcta__bg" aria-hidden="true"></div><div class="wrap"><h2 class="rv" id="h-vcta">Откроем дверь к свободному времени</h2><p class="rv">Разберём, что в вашем бизнесе можно передать AI-сотруднику, и покажем, как это будет работать.</p><button class="btn btn--lg btn--shine rv" data-open-modal="booking">Бесплатная сессия<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div></section>
 
 <!-- ========== footer ========== -->
 <footer class="site-footer">
