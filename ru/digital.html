@@ -870,6 +870,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .vband--r::after{background:linear-gradient(270deg,rgba(9,8,6,.92) 0%,rgba(9,8,6,.62) 48%,rgba(9,8,6,.04) 100%)!important}
 @media(max-width:720px){.vband{aspect-ratio:3/4}.vband::after,.vband--r::after{background:linear-gradient(0deg,rgba(9,8,6,.94) 0%,rgba(9,8,6,.6) 55%,rgba(9,8,6,.08) 100%)!important}.aiadv-card .thumb{width:56px;height:56px;top:18px;right:18px}}
 @media(prefers-reduced-motion:reduce){.aiadv-card .thumb{transition:none}}
+
+.process-step .thumb{display:block;width:96px;height:96px;border-radius:18px;object-fit:cover;border:1px solid var(--hair-2);margin-top:18px;box-shadow:0 12px 30px -14px rgba(0,0,0,.85)}
+.process-step .thumb + h3{margin-top:16px}
+.compare-card{position:relative}
+.compare-card .thumb{position:absolute;top:18px;right:18px;width:64px;height:64px;border-radius:14px;object-fit:cover;border:1px solid var(--hair-2);opacity:.9}
 </style>
 <link rel="canonical" href="https://metrawen.com/ru/digital.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/digital.html">
@@ -1159,7 +1164,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="lede rv" style="max-width:none">Готовая CRM подходит, пока процесс типовой. Когда у вас свои этапы, правила и отчёты, чаще удобнее собрать систему под себя, чем подгонять бизнес под чужие настройки.</p>
     </div>
     <div class="compare-wrap">
-      <div class="compare-card compare-card--before rv">
+      <div class="compare-card compare-card--before rv"><img class="thumb" src="/img/p-chaos.webp" width="64" height="64" loading="lazy" alt="">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✕</span><b>Готовый сервис, к которому подключаемся</b></div>
         <div class="compare-item"><b>Процесс подгоняется под сервис</b><span>Этапы, поля и отчёты заданы разработчиком сервиса, нестандартную логику приходится обходить вручную или докупать расширения.</span></div>
         <div class="compare-item"><b>Платите за то, чем не пользуетесь</b><span>Тарифы привязаны к набору функций и числу пользователей, а в работе обычно нужна небольшая часть.</span></div>
@@ -1169,7 +1174,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
         <div class="compare-item"><b>Команде приходится учить чужую логику</b><span>Сотрудники осваивают разделы и термины сервиса, которые к вашему процессу не относятся.</span></div>
       </div>
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="compare-card compare-card--after rv">
+      <div class="compare-card compare-card--after rv"><img class="thumb" src="/img/p-crm.webp" width="64" height="64" loading="lazy" alt="">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✓</span><b>Персональная CRM от METRAWEN</b></div>
         <div class="compare-item"><b>Этапы, поля и роли — ваши</b><span>Воронка повторяет реальный процесс: сколько этапов нужно, какие поля важны, кто что видит. Руководитель видит всё, менеджер только своих клиентов.</span></div>
         <div class="compare-item"><b>Только то, что нужно</b><span>Интерфейс строится вокруг ваших задач, без десятков разделов, которые никто не открывает.</span></div>
@@ -1343,26 +1348,31 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
         <div class="process-step__n">01</div>
+        <img class="thumb" src="/img/p-wire.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Бриф и смета</h3>
         <p>Уточняем задачу, фиксируем объём работ и цену в договоре до старта.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">02</div>
+        <img class="thumb" src="/img/p-crm.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Старт работ</h3>
         <p>Смета согласована — приступаем, без доплат за то, что обсуждали заранее.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">03</div>
+        <img class="thumb" src="/img/p-door.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Демонстрация</h3>
         <p>Показываем рабочую версию, а не макет: вы видите результат до финального платежа.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">04</div>
+        <img class="thumb" src="/img/p-chaos.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Правки</h3>
         <p>Два-три круга корректировок по тому, что уже увидели, без сюрпризов в объёме.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">05</div>
+        <img class="thumb" src="/img/t-steps.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Сдача</h3>
         <p>Передаём доступы, исходники и понятную инструкцию, как всем этим пользоваться дальше.</p>
       </div>
