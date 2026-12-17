@@ -802,6 +802,22 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @keyframes vctaPulse{0%{box-shadow:0 0 0 0 rgba(var(--accent-rgb),.45)}70%,100%{box-shadow:0 0 0 22px rgba(var(--accent-rgb),0)}}
 @media(max-width:720px){.vband{aspect-ratio:4/5}.vband::after,.vband--r::after{background:linear-gradient(0deg,rgba(9,8,6,.92) 0%,rgba(9,8,6,.5) 55%,rgba(9,8,6,.1) 100%)}.vband figcaption,.vband--r figcaption{justify-content:flex-end;max-width:100%}}
 @media(prefers-reduced-motion:reduce){.vband img{animation:none;transition:none}.vcta .btn{animation:none}}
+
+/* thumbs: small cropped art inside cards */
+.aiadv-card{position:relative}
+.aiadv-card .thumb{position:absolute;top:22px;right:22px;width:72px;height:72px;border-radius:16px;object-fit:cover;border:1px solid var(--hair-2);box-shadow:0 10px 26px -12px rgba(0,0,0,.8);transition:transform .5s var(--ease),border-color .3s}
+.aiadv-card:hover .thumb{transform:scale(1.08) rotate(-2deg);border-color:var(--accent)}
+.aiadv-card h3{padding-right:0}
+.process-step .thumb{display:block;width:96px;height:96px;border-radius:18px;object-fit:cover;border:1px solid var(--hair-2);margin-top:18px;box-shadow:0 12px 30px -14px rgba(0,0,0,.85)}
+.process-step .thumb + h3{margin-top:16px}
+/* bigger, more readable captions on art bands */
+.vband figcaption b{font-size:clamp(1.55rem,3.1vw,2.5rem)!important;line-height:1.1!important;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.vband figcaption span{font-size:clamp(1rem,1.45vw,1.25rem)!important;color:rgba(var(--text-rgb),.86)!important;text-shadow:0 1px 14px rgba(0,0,0,.7)}
+.vband figcaption{max-width:min(640px,100%)!important}
+.vband::after{background:linear-gradient(90deg,rgba(9,8,6,.92) 0%,rgba(9,8,6,.62) 48%,rgba(9,8,6,.04) 100%)!important}
+.vband--r::after{background:linear-gradient(270deg,rgba(9,8,6,.92) 0%,rgba(9,8,6,.62) 48%,rgba(9,8,6,.04) 100%)!important}
+@media(max-width:720px){.vband{aspect-ratio:3/4}.vband::after,.vband--r::after{background:linear-gradient(0deg,rgba(9,8,6,.94) 0%,rgba(9,8,6,.6) 55%,rgba(9,8,6,.08) 100%)!important}.aiadv-card .thumb{width:56px;height:56px;top:18px;right:18px}}
+@media(prefers-reduced-motion:reduce){.aiadv-card .thumb{transition:none}}
 </style>
 
 <link rel="canonical" href="https://metrawen.com/">
@@ -1553,32 +1569,32 @@ function u(){var h=+r.value;box.style.setProperty('--h',(h+.5)/24);o.textContent
 r.addEventListener('input',u);u()})();</script>
 
     <div class="aiadv-grid">
-      <div class="aiadv-card rv">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-night.webp" width="72" height="72" loading="lazy" alt="">
         <span class="aiadv-card__ix">24/7</span>
         <h3>Works around the clock</h3>
         <p>Replies to a customer at 3 AM as fast as at lunchtime, with no night shifts or overtime.</p>
       </div>
-      <div class="aiadv-card rv">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-door.webp" width="72" height="72" loading="lazy" alt="">
         <span class="aiadv-card__ix">365</span>
         <h3>No weekends or vacations</h3>
         <p>Holidays, sick days and vacations don't leave gaps in customer service or internal processes.</p>
       </div>
-      <div class="aiadv-card rv">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-team.webp" width="72" height="72" loading="lazy" alt="">
         <span class="aiadv-card__ix">100%</span>
         <h3>Always at its best</h3>
         <p>Doesn't burn out, doesn't lose motivation late in the shift, and gives the hundredth request of the day the same attention as the first.</p>
       </div>
-      <div class="aiadv-card rv">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-steps.webp" width="72" height="72" loading="lazy" alt="">
         <span class="aiadv-card__ix">1</span>
         <h3>Trained in days, not months</h3>
         <p>A new scenario, script or procedure is rolled out by adjusting settings, not through weeks of onboarding and repeated explanations.</p>
       </div>
-      <div class="aiadv-card rv">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-brand.webp" width="72" height="72" loading="lazy" alt="">
         <span class="aiadv-card__ix">∞</span>
         <h3>Speaks your customer's language</h3>
         <p>Writes messages and prepares documents in the customer's language instantly, with no translator and no separate hire for each market.</p>
       </div>
-      <div class="aiadv-card rv">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-data.webp" width="72" height="72" loading="lazy" alt="">
         <span class="aiadv-card__ix">x5</span>
         <h3>Gets tasks done faster</h3>
         <p>Handles inquiries, documents and routine operations several times faster than a person, at the same quality.</p>
@@ -1608,26 +1624,31 @@ r.addEventListener('input',u);u()})();</script>
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
         <div class="process-step__n">01</div>
+        <img class="thumb" src="/img/p-chaos.webp" width="96" height="96" loading="lazy" alt="">
         <h3>A full review of your business processes</h3>
         <p>We look at the whole business, not just the routine: lead generation, sales, service and internal operations. How much time and money each process takes, and exactly where the business loses customers and profit.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">02</div>
+        <img class="thumb" src="/img/p-wire.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Plan and priorities</h3>
         <p>We show you a map of growth opportunities with a specific solution for each: a website, a bot, a single AI employee or an entire AI department, with estimated timelines, budget and expected return for every step.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">03</div>
+        <img class="thumb" src="/img/p-crm.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Implementation</h3>
         <p>We set up the AI employee, AI department or system around your channels, CRM and tools, without pausing your business and without manual double work during the transition.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">04</div>
+        <img class="thumb" src="/img/p-door.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Testing and handover to your team</h3>
         <p>We test scenarios on real conversations and cases, and show your team how to work with the system and when a person steps in, so you stay in control.</p>
       </div>
       <div class="process-step">
         <div class="process-step__n">05</div>
+        <img class="thumb" src="/img/t-steps.webp" width="96" height="96" loading="lazy" alt="">
         <h3>Support and growth</h3>
         <p>We review results together using real numbers, fine-tune scenarios and extend the system to new areas and roles as your business is ready.</p>
       </div>
