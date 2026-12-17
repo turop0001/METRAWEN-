@@ -433,6 +433,30 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   align-items:center;justify-content:center;color:var(--accent-hi);transition:transform .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
 .industry-card__inner:hover .industry-card__arrow{transform:rotate(45deg);border-color:var(--accent);background:rgba(var(--accent-rgb),.12)}
 .industry-card__arrow svg{width:15px;height:15px}
+
+.svc-viz{height:124px;border-radius:14px;border:1px solid var(--hair);background:radial-gradient(120% 100% at 50% 0%,rgba(var(--accent-rgb),.09),rgba(var(--accent-rgb),.02));display:flex;align-items:center;justify-content:center;padding:10px;overflow:hidden}
+.svc-viz svg{width:100%;height:100%;max-width:340px}
+.svc-viz .flow{animation:svcFlow 1.6s linear infinite}
+@keyframes svcFlow{to{stroke-dashoffset:-18}}
+#svc-crm .svc-viz{height:170px}#svc-crm .svc-viz svg{max-width:560px}
+.industry-card:nth-of-type(7) .industry-card__inner{animation-delay:3s}
+.svc-viz svg{transition:transform .5s var(--ease)}
+.industry-card__inner:hover .svc-viz svg{transform:scale(1.05)}
+.industry-card__inner:hover .svc-viz .flow{animation-duration:.7s}
+#svc-data rect,#svc-crm path[stroke-width="8"]{transform-box:fill-box;transform-origin:bottom}
+.industry-card.in #svc-data rect{animation:svcBar .9s var(--ease) both}
+.industry-card.in#svc-data rect{animation:svcBar .9s var(--ease) both}
+.industry-card.in#svc-data rect:nth-child(2){animation-delay:.1s}.industry-card.in#svc-data rect:nth-child(3){animation-delay:.2s}.industry-card.in#svc-data rect:nth-child(4){animation-delay:.3s}.industry-card.in#svc-data rect:nth-child(5){animation-delay:.4s}
+.industry-card__inner:hover #svc-bots .svc-viz{}
+#svc-bots .svc-viz rect{transition:transform .5s var(--ease)}
+#svc-bots:hover .svc-viz rect:nth-of-type(2){transform:translateX(22px)}
+#svc-bots:hover .svc-viz rect:nth-of-type(1){transform:translateX(-6px)}
+#svc-sites:hover .svc-viz path:last-of-type{transform:translateY(6px)}
+#svc-brand .svc-viz circle{transition:transform .5s var(--ease)}
+#svc-brand:hover .svc-viz circle:nth-of-type(2){transform:translateX(-14px)}
+#svc-brand:hover .svc-viz circle:nth-of-type(3){transform:translateX(-26px)}
+@keyframes svcBar{from{transform:scaleY(.1);opacity:0}}
+@media(prefers-reduced-motion:reduce){.svc-viz .flow,.industry-card.in#svc-data rect{animation:none}}
 .industry-card p{font-size:.9375rem;color:var(--text-dim);line-height:1.6}
 .industry-card__stats{display:flex;gap:28px;padding-top:16px;border-top:1px solid var(--hair)}
 .industry-card__stats b{display:block;font-size:1.375rem;font-weight:650;color:var(--accent-hi);letter-spacing:-.01em}
@@ -1001,12 +1025,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
 
     <div class="industries-grid">
+      <div class="industry-card rv" id="svc-crm" style="grid-column:1/-1">
+        <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 340 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><g stroke="var(--hair-2)"><rect x="30" y="14" width="64" height="92" rx="8"/><rect x="102" y="14" width="64" height="92" rx="8"/><rect x="174" y="14" width="64" height="92" rx="8"/></g>
+<rect x="38" y="26" width="48" height="16" rx="4" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><rect x="38" y="48" width="48" height="16" rx="4" stroke="var(--hair-2)"/><rect x="38" y="70" width="48" height="16" rx="4" stroke="var(--hair-2)"/><rect x="110" y="26" width="48" height="16" rx="4" stroke="var(--hair-2)"/><rect x="110" y="48" width="48" height="16" rx="4" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><rect x="182" y="26" width="48" height="16" rx="4" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/>
+<path d="M258 98V70M278 98V54M298 98V36M318 98V22" stroke="rgba(var(--accent-rgb),.55)" stroke-width="8" transform="translate(-14 0)"/><path d="M250 62l22-14 20-8 30-24" stroke="var(--accent)" transform="translate(-6 0)"/></svg></div>
+        <div class="industry-card__top">
+          <h3>Custom CRM systems</h3>
+          </div>
+        <p>A client system we build around your process: deal stages, fields, staff roles, automations and money reports are set together with you. Leads from your website and bot land straight in the client card, with no extra sections. Works on phone and desktop.</p>
+        <div class="case-tags"><a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss a CRM<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="industry-card__cta" href="#crm">Why it beats off-the-shelf tools<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="industry-card__cta" href="#cases-crm">See CRM demos<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        </div>
+      </div>
+
       <div class="industry-card rv" id="svc-sites">
         <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><rect x="40" y="14" width="150" height="92" rx="8" stroke="var(--hair-2)"/><path d="M40 32h150" stroke="var(--hair-2)"/><circle cx="52" cy="23" r="2.4" fill="var(--text-faint)"/><circle cx="61" cy="23" r="2.4" fill="var(--text-faint)"/><circle cx="70" cy="23" r="2.4" fill="var(--text-faint)"/>
+<path d="M54 48h78M54 58h54" stroke="var(--hair-2)" stroke-width="3"/><rect x="54" y="74" width="46" height="16" rx="8" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><rect x="124" y="70" width="52" height="26" rx="5" stroke="var(--hair-2)"/><path d="M130 88l10-8 8 5 12-10" stroke="var(--accent)"/>
+<path d="M214 22h66l-14 26h-38z" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><path d="M230 48h34l-8 24h-18z" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><path d="M244 72h8l-2 14h-4z" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><path d="M296 30v62m0 0l-5-6m5 6l5-6" stroke="var(--accent)"/></svg></div>
         <div class="industry-card__top">
           <h3>Websites and landing pages</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
+          </div>
         <p>Not a digital business card for the sake of it, but a website that works like a salesperson: it explains the value, handles objections and leads to an inquiry. Custom design for your niche, persuasive copy in every section, mobile-friendly, with forms and lead tracking, no website-builder templates.</p>
         <a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss a website<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
@@ -1014,10 +1053,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
       <div class="industry-card rv" id="svc-copy">
         <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><rect x="52" y="14" width="150" height="92" rx="8" stroke="var(--hair-2)"/><path d="M68 34h60" stroke="var(--accent)" stroke-width="3"/><path d="M68 48h118M68 60h96M68 72h110M68 84h64" stroke="var(--hair-2)" stroke-width="3"/><rect x="68" y="44" width="118" height="8" rx="3" fill="rgba(var(--accent-rgb),.16)" stroke="none"/>
+<path d="M218 28h58a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-30l-14 12v-12h-14a8 8 0 0 1-8-8V36a8 8 0 0 1 8-8z" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><path d="M226 44h44M226 56h28" stroke="var(--accent)"/></svg></div>
         <div class="industry-card__top">
           <h3>Copy that sells</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
+          </div>
         <p>We write for your audience and their real questions: for your website, social media, email campaigns, bots and product listings. Not vague lines about "market leaders", but specifics that show value, handle objections and move the reader to act.</p>
         <a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss copywriting<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
@@ -1025,32 +1065,23 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
       <div class="industry-card rv" id="svc-bots">
         <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><rect x="30" y="16" width="112" height="26" rx="13" stroke="var(--hair-2)"/><path d="M46 29h40" stroke="var(--hair-2)" stroke-width="3"/><rect x="100" y="50" width="130" height="28" rx="14" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><path d="M118 64h70" stroke="var(--accent)" stroke-width="3"/><rect x="30" y="86" width="96" height="24" rx="12" stroke="var(--hair-2)"/><circle cx="52" cy="98" r="2.6" fill="var(--text-faint)"/><circle cx="62" cy="98" r="2.6" fill="var(--text-faint)"/><circle cx="72" cy="98" r="2.6" fill="var(--text-faint)"/>
+<circle cx="268" cy="62" r="34" stroke="var(--hair-2)"/><path d="M268 36a26 26 0 1 1-24 16" stroke="var(--accent)"/><path d="M268 48v14l10 6" stroke="var(--accent)"/><path d="M244 44l-2-8 8 2" stroke="var(--accent)"/></svg></div>
         <div class="industry-card__top">
           <h3>Chatbots for inquiries</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
+          </div>
         <p>A customer messages at midnight, you reply in the morning, and by then they've gone to a competitor. A bot answers common questions, advises, books appointments, takes orders and passes hot leads to a manager, on Telegram, WhatsApp or LINE, 24/7 with no days off.</p>
         <a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss a bot<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
 
-      <div class="industry-card rv" id="svc-crm" style="grid-column:1/-1">
-        <div class="industry-card__inner">
-        <div class="industry-card__top">
-          <h3>Custom CRM systems</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>A client system we build around your process: deal stages, fields, staff roles, automations and money reports are set together with you. Leads from your website and bot land straight in the client card, with no extra sections. Works on phone and desktop.</p>
-        <div class="case-tags"><a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss a CRM<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="industry-card__cta" href="#crm">Why it beats off-the-shelf tools<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="industry-card__cta" href="#cases-crm">See CRM demos<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-        </div>
-      </div>
-
       <div class="industry-card rv" id="svc-automation">
         <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><circle cx="48" cy="60" r="16" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><path d="M42 60h12M50 54l6 6-6 6" stroke="var(--accent)"/><path d="M64 60h50" stroke="var(--accent)" stroke-dasharray="4 5" class="flow"/><circle cx="140" cy="60" r="26" stroke="var(--hair-2)"/><circle cx="140" cy="60" r="9" stroke="var(--accent)"/><path d="M140 28v8M140 84v8M108 60h8M164 60h8M117 37l6 6M157 77l6 6M117 83l6-6M157 43l6-6" stroke="var(--hair-2)"/>
+<path d="M170 60h28M198 60c14 0 14-30 34-30M198 60h34M198 60c14 0 14 30 34 30" stroke="var(--accent)" stroke-dasharray="4 5" class="flow"/><rect x="236" y="20" width="56" height="20" rx="6" stroke="var(--hair-2)"/><rect x="236" y="50" width="56" height="20" rx="6" fill="rgba(var(--accent-rgb),.16)" stroke="var(--accent)"/><rect x="236" y="80" width="56" height="20" rx="6" stroke="var(--hair-2)"/></svg></div>
         <div class="industry-card__top">
           <h3>Business process automation</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
+          </div>
         <p>Inquiries, spreadsheets, campaigns, reminders, documents and reports: everything your team does by hand following the same routine, we set up to run on its own. We connect your website, bot, CRM, spreadsheets and messengers into one process with nothing lost in between. For bigger jobs there are AI employees and AI departments.</p>
         <a class="industry-card__cta" href="index.html#s-formats">See AI systems<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
@@ -1058,10 +1089,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
       <div class="industry-card rv" id="svc-brand">
         <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><circle cx="64" cy="60" r="30" fill="rgba(var(--accent-rgb),.85)" stroke="none"/><circle cx="104" cy="60" r="30" fill="rgba(var(--accent-rgb),.38)" stroke="none"/><circle cx="144" cy="60" r="30" fill="none" stroke="var(--hair-2)" stroke-width="2"/>
+<rect x="196" y="20" width="96" height="80" rx="10" stroke="var(--hair-2)"/><text x="212" y="66" font-size="38" font-weight="700" fill="var(--accent-hi)" stroke="none" style="font-family:inherit">Aa</text><path d="M212 82h64M212 90h40" stroke="var(--hair-2)" stroke-width="3"/></svg></div>
         <div class="industry-card__top">
           <h3>Brand identity</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
+          </div>
         <p>A logo made in Word and different colors on every platform look unprofessional next to competitors. We build one recognizable look: logo, palette, fonts, and styling for social media, presentations and documents, so people trust you at first glance.</p>
         <a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss branding<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
@@ -1069,10 +1101,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
       <div class="industry-card rv" id="svc-data">
         <div class="industry-card__inner">
+        <div class="svc-viz" aria-hidden="true"><svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid meet" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" focusable="false"><path d="M30 100h260" stroke="var(--hair-2)"/><g fill="rgba(var(--accent-rgb),.28)" stroke="var(--accent)"><rect x="46" y="68" width="26" height="32" rx="3"/><rect x="92" y="50" width="26" height="50" rx="3"/><rect x="138" y="58" width="26" height="42" rx="3"/><rect x="184" y="32" width="26" height="68" rx="3"/><rect x="230" y="20" width="26" height="80" rx="3"/></g>
+<path d="M59 56l46-18 46 8 46-26 46-10" stroke="var(--accent)" stroke-dasharray="3 4"/><circle cx="243" cy="10" r="4" fill="var(--accent)" stroke="none"/></svg></div>
         <div class="industry-card__top">
           <h3>Analytics and data</h3>
-          <span class="industry-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
+          </div>
         <p>Decisions made blind cost money. We show your business and market in numbers: dashboards for sales, inquiries and ads, competitor price and catalog monitoring, social media and channel analytics, automatic reports to Slack, Telegram or email, with conclusions on what to do next, not just charts.</p>
         <a class="industry-card__cta" href="#" data-open-modal="digital-contact">Discuss analytics<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
