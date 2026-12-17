@@ -217,8 +217,8 @@ async function handleClientMessage(msg, ownerChatId) {
       await tgc('sendMessage', {
         chat_id: msg.chat.id,
         text: ru
-          ? 'Здравствуйте. На связи Елена из METRAWEN. Расскажите, что хотите сделать: сайт, бота или AI сотрудника, и для какого бизнеса. Отвечу вам прямо здесь.'
-          : "Hi, this is Nicole from METRAWEN. Tell me what you'd like to build (a website, a bot or an AI employee) and for what kind of business. I'll reply right here."
+          ? 'Здравствуйте. На связи Елена из METRAWEN. Расскажите, что хотите сделать: сайт, бота, персональную CRM или AI сотрудника, и для какого бизнеса. Отвечу вам прямо здесь.'
+          : "Hi, this is Nicole from METRAWEN. Tell me what you'd like to build (a website, a bot, a custom CRM or an AI employee) and for what kind of business. I'll reply right here."
       });
       return;
     }
