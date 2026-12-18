@@ -497,6 +497,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .industry-card .dir4__mini>svg{display:none}
 .industry-card .dir4__mini>span{counter-increment:st;display:inline-flex;align-items:center;gap:7px}
 .industry-card .dir4__mini>span::before{content:counter(st);flex:none;width:17px;height:17px;border-radius:50%;display:inline-grid;place-items:center;font-size:.625rem;font-weight:700;color:#14110c;background:var(--accent)}
+
+@media (min-width:900px){
+  .industries-grid .industry-card:last-child:nth-child(odd) .dir4__mini{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1 1 38%;min-width:340px;margin:0;align-self:center}
+  .industries-grid .industry-card:last-child:nth-child(odd) .dir4__mini>span{display:flex;width:100%;box-sizing:border-box;align-items:center}
+}
 @media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}.industry-card__ill svg{width:30px;height:30px}}
 
 .industry-card p{font-size:.9375rem;color:var(--text-dim);line-height:1.6}
