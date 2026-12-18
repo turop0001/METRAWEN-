@@ -18,14 +18,14 @@
     var T = ru ? {
       toggle: 'Написать менеджеру', aria: 'Написать менеджеру', chatItem: 'Чат на сайте',
       title: 'METRAWEN', online: 'онлайн', role: 'AI-менеджер METRAWEN', persona: 'Елена',
-      hello: 'Здравствуйте! Напишите ваш вопрос, мы подключим свободного менеджера.',
+      hello: 'Здравствуйте! Я Елена, AI-менеджер METRAWEN. Напишите ваш вопрос, и я сразу помогу.',
       searching: 'Ищем свободного менеджера', joined: 'Елена подключилась к чату',
       ph: 'Напишите сообщение…', send: 'Отправить', name: 'Ваше имя и контакт (необязательно)',
       err: 'Не удалось отправить. Попробуйте ещё раз или напишите в Telegram.', close: 'Закрыть'
     } : {
       toggle: 'Message a manager', aria: 'Message a manager', chatItem: 'Chat with us',
       title: 'METRAWEN', online: 'online', role: 'METRAWEN AI manager', persona: 'Nicole',
-      hello: "Hi! Send your question and we'll connect an available manager.",
+      hello: "Hi! I'm Nicole, METRAWEN's AI manager. Send your question and I'll help right away.",
       searching: 'Finding an available manager', joined: 'Nicole joined the chat',
       ph: 'Type your message…', send: 'Send', name: 'Your name and contact (optional)',
       err: 'Could not send. Please try again or message us on LINE.', close: 'Close'
@@ -167,7 +167,7 @@
     function countRole(r) { var n = 0; for (var i = 0; i < msgs.length; i++) if (msgs[i].r === r) n++; return n; }
     function header() {
       if (!hdrImg) return;
-      if (connected) {
+      if (true) {
         hdrImg.src = AV_PERSON; hdrTitle.textContent = T.persona;
         hdrSub.innerHTML = '<span></span>'; hdrSub.firstChild.textContent = T.online + ' ';
         var em = document.createElement('em'); em.textContent = '· ' + T.role; hdrSub.firstChild.appendChild(em);
@@ -183,8 +183,8 @@
       var sysDone = false;
       function sys() {
         if (sysDone) return; sysDone = true;
-        if (searching) { var s = el('div', 'mwc-sys'); s.textContent = T.searching; var d = el('span', 'mwc-dots'); d.innerHTML = ' <span></span><span></span><span></span>'; s.appendChild(d); listC.appendChild(s); }
-        else if (connected) listC.appendChild(el('div', 'mwc-sys ok', T.joined));
+        if (false) { var s = el('div', 'mwc-sys'); s.textContent = T.searching; var d = el('span', 'mwc-dots'); d.innerHTML = ' <span></span><span></span><span></span>'; s.appendChild(d); listC.appendChild(s); }
+
       }
       var firstC = true;
       msgs.forEach(function (m) {
@@ -253,7 +253,7 @@
         var nm = nameIn.value.trim();
         cAtSend = countRole('c'); tAtSend = countRole('t'); pendingText = text; input.value = '';
         if (!connected) {
-          searching = true;
+          connected = true;
           setTimeout(function () { searching = false; connected = true; store('mw_chat_conn', '1'); header(); lastSig = ''; render(); }, 2200);
         }
         waiting = true; clearTimeout(waitTimer); waitTimer = setTimeout(function () { waiting = false; lastSig = ''; render(); }, 120000);
