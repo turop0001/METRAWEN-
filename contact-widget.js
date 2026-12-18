@@ -16,14 +16,14 @@
     var ru = /^ru/i.test(document.documentElement.lang || '') || /^\/ru(\/|$)/.test(location.pathname);
     var ic = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>';
     var T = ru ? {
-      toggle: 'Напишите нам', aria: 'Написать нам', chatItem: 'Чат на сайте',
+      toggle: 'Написать менеджеру', aria: 'Написать менеджеру', chatItem: 'Чат на сайте',
       title: 'METRAWEN', online: 'онлайн', role: 'AI-менеджер METRAWEN', persona: 'Елена',
       hello: 'Здравствуйте! Напишите ваш вопрос, мы подключим свободного менеджера.',
       searching: 'Ищем свободного менеджера', joined: 'Елена подключилась к чату',
       ph: 'Напишите сообщение…', send: 'Отправить', name: 'Ваше имя и контакт (необязательно)',
       err: 'Не удалось отправить. Попробуйте ещё раз или напишите в Telegram.', close: 'Закрыть'
     } : {
-      toggle: 'Contact us', aria: 'Contact us', chatItem: 'Chat with us',
+      toggle: 'Message a manager', aria: 'Message a manager', chatItem: 'Chat with us',
       title: 'METRAWEN', online: 'online', role: 'METRAWEN AI manager', persona: 'Nicole',
       hello: "Hi! Send your question and we'll connect an available manager.",
       searching: 'Finding an available manager', joined: 'Nicole joined the chat',
@@ -53,6 +53,20 @@
       'body.mw-chat-open .mw-contact{display:none}' +
       '@media (min-width:769px){body.mw-lift .mw-contact{bottom:100px}body.mw-lift .mwc{bottom:100px;height:min(500px,calc(100vh - 116px))}}' +
       '@media (max-width:768px){.mw-contact{right:12px;bottom:calc(74px + env(safe-area-inset-bottom,0px))}.mw-toggle{width:44px;height:44px;opacity:.55;transition:opacity .25s,background .25s}.mw-toggle .mw-lbl{display:none}.mw-toggle svg{width:20px;height:20px}.mw-contact.open .mw-toggle,.mw-toggle:active{opacity:1}.mw-cl{font-size:26px}.mw-list a{padding:10px 13px;font-size:13px;opacity:.92}}' +
+      '.mw-contact .mw-toggle{flex-direction:row;gap:12px;width:auto;height:60px;padding:7px 22px 7px 7px;border-radius:999px;background:rgba(21,20,17,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#f2ede4;border:1px solid rgba(196,161,101,.5);box-shadow:0 16px 38px -16px rgba(0,0,0,.9),0 0 0 4px rgba(196,161,101,.06);font:600 15px/1.1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:left;opacity:1;transition:transform .25s,border-color .25s,background .25s,max-width .35s,padding .35s}' +
+      '.mw-contact .mw-toggle:hover{background:rgba(32,29,24,.96);border-color:#C4A165;transform:translateY(-2px)}' +
+      '.mw-av2{position:relative;flex:none;width:46px;height:46px}' +
+      '.mw-av2 img{width:46px;height:46px;border-radius:50%;object-fit:cover;display:block;border:1px solid rgba(196,161,101,.6)}' +
+      '.mw-av2 i{position:absolute;right:0;bottom:0;width:13px;height:13px;border-radius:50%;background:#7FD39B;border:2px solid #151411;animation:mwp 2.6s ease-out infinite}' +
+      '.mw-av2 b{position:absolute;top:-5px;right:-6px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#E4675B;color:#fff;font:700 11px/16px system-ui,sans-serif;text-align:center;border:2px solid #151411}' +
+      '.mw-toggle.seen .mw-av2 b{display:none}' +
+      '@keyframes mwp{0%{box-shadow:0 0 0 0 rgba(127,211,155,.55)}70%,100%{box-shadow:0 0 0 8px rgba(127,211,155,0)}}' +
+      '.mw-contact .mw-lbl{display:block;max-width:none;font-size:15px;font-weight:600;letter-spacing:.01em;white-space:nowrap;color:#f2ede4}' +
+      '.mw-contact .mw-cl{display:none;color:#C4A165;font-size:24px;margin-left:2px}' +
+      '.mw-contact.open .mw-toggle .mw-lbl{display:block}' +
+      '.mw-contact.open .mw-toggle .mw-cl{display:block}' +
+      '@media (max-width:768px){.mw-contact .mw-toggle{height:54px;padding:4px;gap:0;max-width:62px;overflow:visible;opacity:1}.mw-contact .mw-toggle .mw-lbl{display:block;max-width:0;opacity:0;overflow:hidden;transition:max-width .35s,opacity .25s}.mw-contact .mw-toggle.exp{max-width:280px;padding:4px 18px 4px 4px;gap:10px}.mw-contact .mw-toggle.exp .mw-lbl{max-width:210px;opacity:1}.mw-contact.open .mw-toggle .mw-lbl{display:block}.mw-contact .mw-cl{display:none!important}.mw-av2,.mw-av2 img{width:44px;height:44px}}' +
+      '@media (prefers-reduced-motion:reduce){.mw-av2 i{animation:none}.mw-contact .mw-toggle{transition:none}}' +
       /* чат */
       '.mwc{position:fixed;right:16px;bottom:16px;z-index:950;width:min(370px,calc(100vw - 24px));height:min(500px,calc(100vh - 32px));display:none;flex-direction:column;background:#151411;color:#f2ede4;border:1px solid #C4A165;border-radius:18px;box-shadow:0 20px 50px -18px rgba(0,0,0,.8);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}' +
       '.mwc-h{display:flex;align-items:center;gap:11px;padding:11px 12px;background:#1d1b17;border-bottom:1px solid rgba(196,161,101,.35)}' +
@@ -103,13 +117,24 @@
     var t = document.createElement('button');
     t.type = 'button'; t.className = 'mw-toggle';
     t.setAttribute('aria-label', T.aria); t.setAttribute('aria-expanded', 'false');
-    t.innerHTML = ic + '<span class="mw-lbl"></span><span class="mw-cl" aria-hidden="true">×</span>';
+    var avSrc = ru ? '/chat-ru.jpg' : '/chat-en.jpg', seen = false;
+    try { seen = !!sessionStorage.getItem('mw_seen'); } catch (e) {}
+    t.innerHTML = '<span class="mw-av2"><img alt="" width="46" height="46"><i></i><b>1</b></span><span class="mw-lbl"></span><span class="mw-cl" aria-hidden="true">×</span>';
+    t.querySelector('img').src = avSrc;
+    if (seen) t.classList.add('seen');
+    var mq = window.matchMedia ? window.matchMedia('(max-width:768px)') : { matches: false }, expT;
     t.querySelector('.mw-lbl').textContent = T.toggle;
-    function closeList() { box.classList.remove('open'); t.setAttribute('aria-expanded', 'false'); }
+    function closeList() { box.classList.remove('open'); t.setAttribute('aria-expanded', 'false'); t.classList.remove('exp'); }
     t.addEventListener('click', function (e) {
       e.stopPropagation();
+      if (mq.matches && !t.classList.contains('exp') && !box.classList.contains('open')) {
+        t.classList.add('exp'); clearTimeout(expT);
+        expT = setTimeout(function () { if (!box.classList.contains('open')) t.classList.remove('exp'); }, 4500);
+        return;
+      }
       var o = box.classList.toggle('open');
       t.setAttribute('aria-expanded', o ? 'true' : 'false');
+      if (o) { t.classList.add('seen', 'exp'); try { sessionStorage.setItem('mw_seen', '1'); } catch (er) {} }
     });
     document.addEventListener('click', closeList);
     box.appendChild(t);
