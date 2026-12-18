@@ -796,7 +796,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 
 /* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
-.ic-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{display:block;width:68px;height:68px;border-radius:18px;object-fit:cover;background:#000;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
 .ic-ill{margin-bottom:14px}
 .terms-card:nth-child(2) .ic-ill{animation-delay:-1.4s}
 .terms-card:nth-child(3) .ic-ill{animation-delay:-2.8s}
@@ -812,6 +812,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.ic-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 .price-support{margin-top:6px}.price-support b{font-size:clamp(1.15rem,2vw,1.4rem)}
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ru/ai-pro.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-pro.html">
@@ -979,27 +984,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>2-4 роли параллельно</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-robots.webp" alt="" width="76" height="76" loading="lazy"></span><h3>2-4 роли параллельно</h3></div>
         <p>Например: Хантер ищет и квалифицирует лидов, Продажник ведёт сделку и оформление, Ассистент принимает заявки и записывает клиентов, а Аналитик в реальном времени считает конверсию и узкие места — весь отдел работает одновременно, а не по очереди, и не ждёт друг друга.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Общая база клиента</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-db.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Общая база клиента</h3></div>
         <p>Каждая роль видит историю обращения: клиенту не нужно повторять то, что он уже сказал другому AI-сотруднику отдела.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Передача между ролями</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-relay.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Передача между ролями</h3></div>
         <p>Заявка, дошедшая до оплаты, автоматически передаётся в роль оформления документов — без ручного переключения между системами.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Единая отчётность отдела</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-dash.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Единая отчётность отдела</h3></div>
         <p>Метрики по всем ролям — заявки, конверсия, скорость ответа — собираются в одном отчёте, а не разбросаны по разным инструментам.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Гибкий состав ролей</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-modules.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Гибкий состав ролей</h3></div>
         <p>Набор функций подбирается под ваш бизнес: не обязательно продажи и сервис — это могут быть любые 2-4 процесса, которые нужно закрыть одновременно.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Контроль руководителя</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-control.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Контроль руководителя</h3></div>
         <p>Вы видите работу отдела целиком: какие роли справляются сами, а где нужно вмешательство — без необходимости управлять каждым AI-сотрудником отдельно.</p>
       </div></div>
     </div>
@@ -1015,19 +1020,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic37.webp" alt="" width="52" height="52" loading="lazy"><b>Несколько узких мест сразу</b>
+        <img class="ic-ill" src="/img/g-map.webp" alt="" width="52" height="52" loading="lazy"><b>Несколько узких мест сразу</b>
         <span>Продажи не доходят до оплаты, поддержка перегружена, а документы готовятся вручную — всё одновременно.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic59.webp" alt="" width="52" height="52" loading="lazy"><b>Starter уже не хватает</b>
+        <img class="ic-ill" src="/img/g-bulb.webp" alt="" width="52" height="52" loading="lazy"><b>Starter уже не хватает</b>
         <span>Одна закрытая роль показала результат, и стало понятно, что рядом есть ещё 2-3 процесса с той же проблемой.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic27.webp" alt="" width="52" height="52" loading="lazy"><b>Штат не поспевает за ростом</b>
+        <img class="ic-ill" src="/img/g-people.webp" alt="" width="52" height="52" loading="lazy"><b>Штат не поспевает за ростом</b>
         <span>Нанимать отдельного человека на каждую функцию дорого и долго, а объём задач растёт быстрее, чем команда.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic48.webp" alt="" width="52" height="52" loading="lazy"><b>Нужна согласованность между отделами</b>
+        <img class="ic-ill" src="/img/g-gears.webp" alt="" width="52" height="52" loading="lazy"><b>Нужна согласованность между отделами</b>
         <span>Продажи, поддержка и бэк-офис работают разрозненно, и клиенту приходится объяснять свою ситуацию заново каждому.</span>
       </div>
     </div>

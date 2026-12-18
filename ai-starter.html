@@ -800,7 +800,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 
 /* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
-.ic-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{display:block;width:68px;height:68px;border-radius:18px;object-fit:cover;background:#000;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
 .ic-ill{margin-bottom:14px}
 .terms-card:nth-child(2) .ic-ill{animation-delay:-1.4s}
 .terms-card:nth-child(3) .ic-ill{animation-delay:-2.8s}
@@ -816,6 +816,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.ic-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 .price-support{margin-top:6px}.price-support b{font-size:clamp(1.15rem,2vw,1.4rem)}
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ai-starter.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-starter.html">
@@ -1003,35 +1008,35 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Hunter</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-target.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Hunter</h3></div>
         <p>Finds and qualifies new customers and makes first contact via messengers, email and social media.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Sales Rep</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-handshake.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Sales Rep</h3></div>
         <p>Chats with the lead, handles objections, calculates the price and takes them through to payment or a deal.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Marketer</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-megaphone.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Marketer</h3></div>
         <p>Prepares copy and draft ad campaigns, tracks metrics and suggests what to push harder.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Project Manager</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-kanban.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Project Manager</h3></div>
         <p>Assigns tasks, sends deadline reminders, collects project status and keeps the team on schedule.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Content Creator</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-pen.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Content Creator</h3></div>
         <p>Writes posts, descriptions and materials in your brand voice, from draft to ready-to-publish.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Assistant</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-calendar.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Assistant</h3></div>
         <p>Takes inquiries, books services and answers common customer questions at any time of day.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Analyst</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-chart.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Analyst</h3></div>
         <p>Pulls data from your CRM and channels into clear reports and numbers, with no manual spreadsheet work.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Support</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-lifebuoy.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Support</h3></div>
         <p>Resolves routine customer requests right away and passes complex cases to a person with full context.</p>
       </div></div>
     </div>
@@ -1048,27 +1053,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>One role, fully covered</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-person.webp" alt="" width="76" height="76" loading="lazy"></span><h3>One role, fully covered</h3></div>
         <p>Taking inquiries, booking services or first-line support: we pick one function and cover it completely, no "halfway" automation.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>One or several channels</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-bubbles3.webp" alt="" width="76" height="76" loading="lazy"></span><h3>One or several channels</h3></div>
         <p>WhatsApp, Telegram, LINE, website or email: the AI employee holds conversations on the channels where your customers actually are.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Independent conversations</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-gearbubble.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Independent conversations</h3></div>
         <p>Answers questions, clarifies details, calculates the price if needed, and takes the customer through to booking or payment without handing off to a person halfway.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>CRM logging</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-checklist.webp" alt="" width="76" height="76" loading="lazy"></span><h3>CRM logging</h3></div>
         <p>Every inquiry and its outcome are recorded in your CRM or spreadsheet automatically, so the history is never lost or duplicated by hand.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Handing off complex cases</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-baton.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Handing off complex cases</h3></div>
         <p>If a request goes beyond the role, the AI employee smoothly passes the conversation to a person with full context. It doesn't cut the conversation short or guess.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Fine-tuning after launch</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-sliders.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Fine-tuning after launch</h3></div>
         <p>In the first weeks we watch real conversations and fine-tune the scenarios to how your customers actually write.</p>
       </div></div>
     </div>
@@ -1084,19 +1089,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic35.webp" alt="" width="52" height="52" loading="lazy"><b>Inquiries are getting lost</b>
+        <img class="ic-ill" src="/img/g-boxleak.webp" alt="" width="52" height="52" loading="lazy"><b>Inquiries are getting lost</b>
         <span>Customers message, but replies take hours or sometimes come the next day, and some go to whoever answered faster.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic25.webp" alt="" width="52" height="52" loading="lazy"><b>One person is the bottleneck</b>
+        <img class="ic-ill" src="/img/g-funnel.webp" alt="" width="52" height="52" loading="lazy"><b>One person is the bottleneck</b>
         <span>The front desk or manager physically can't handle every inquiry at peak times.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic28.webp" alt="" width="52" height="52" loading="lazy"><b>The same questions eat up time</b>
+        <img class="ic-ill" src="/img/g-bubbles.webp" alt="" width="52" height="52" loading="lazy"><b>The same questions eat up time</b>
         <span>90% of inquiries are the same questions about price, timing and availability, which can be handled without a person.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic68.webp" alt="" width="52" height="52" loading="lazy"><b>You need results fast</b>
+        <img class="ic-ill" src="/img/g-stopwatch.webp" alt="" width="52" height="52" loading="lazy"><b>You need results fast</b>
         <span>You're not ready to wait months for a full rollout and need a clear impact on one function in a reasonable time.</span>
       </div>
     </div>

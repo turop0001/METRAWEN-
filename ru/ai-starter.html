@@ -800,7 +800,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 
 /* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
-.ic-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{display:block;width:68px;height:68px;border-radius:18px;object-fit:cover;background:#000;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
 .ic-ill{margin-bottom:14px}
 .terms-card:nth-child(2) .ic-ill{animation-delay:-1.4s}
 .terms-card:nth-child(3) .ic-ill{animation-delay:-2.8s}
@@ -816,6 +816,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.ic-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 .price-support{margin-top:6px}.price-support b{font-size:clamp(1.15rem,2vw,1.4rem)}
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ru/ai-starter.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-starter.html">
@@ -1003,35 +1008,35 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Хантер</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-target.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Хантер</h3></div>
         <p>Ищет и квалифицирует новых клиентов, выходит на первый контакт в мессенджерах, email и соцсетях.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Продажник</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-handshake.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Продажник</h3></div>
         <p>Ведёт переписку с лидом, отвечает на возражения, считает стоимость и доводит до оплаты или сделки.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Маркетолог</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-megaphone.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Маркетолог</h3></div>
         <p>Готовит тексты и черновики рекламных кампаний, следит за метриками и подсказывает, что усилить.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Проджект-менеджер</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-kanban.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Проджект-менеджер</h3></div>
         <p>Ставит задачи, напоминает о дедлайнах, собирает статус по проекту и держит команду в графике.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Контент-мейкер</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-pen.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Контент-мейкер</h3></div>
         <p>Пишет посты, описания и материалы по вашему тону голоса — от черновика до готовой публикации.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Ассистент</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-calendar.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Ассистент</h3></div>
         <p>Принимает заявки, записывает на услугу, отвечает на частые вопросы клиентов в любое время суток.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Аналитик</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-chart.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Аналитик</h3></div>
         <p>Собирает данные из CRM и каналов в понятные отчёты и цифры — без ручной сборки таблиц вручную.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Поддержка</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-lifebuoy.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Поддержка</h3></div>
         <p>Закрывает типовые обращения клиентов сразу, а сложные случаи передаёт человеку вместе с контекстом.</p>
       </div></div>
     </div>
@@ -1048,27 +1053,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Одна роль, полностью</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-person.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Одна роль, полностью</h3></div>
         <p>Приём заявок, запись на услугу или первичная поддержка — выбираем одну функцию и доводим её до полного покрытия, без «получастичной» автоматизации.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Один или несколько каналов</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-bubbles3.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Один или несколько каналов</h3></div>
         <p>WhatsApp, Telegram, LINE, сайт или почта — AI-сотрудник ведёт диалог в тех каналах, где реально общаются ваши клиенты.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Самостоятельные диалоги</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-gearbubble.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Самостоятельные диалоги</h3></div>
         <p>Отвечает на вопросы, уточняет детали, считает стоимость, если нужно, и доводит клиента до записи или оплаты — без передачи человеку на полпути.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Запись в CRM</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-checklist.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Запись в CRM</h3></div>
         <p>Каждое обращение и его результат фиксируются в вашей CRM или таблице автоматически — история обращений не теряется и не дублируется вручную.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Передача сложных случаев</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-baton.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Передача сложных случаев</h3></div>
         <p>Если запрос выходит за рамки роли, AI-сотрудник аккуратно передаёт диалог человеку вместе с контекстом — не обрывает разговор и не отвечает наугад.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Донастройка после запуска</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-sliders.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Донастройка после запуска</h3></div>
         <p>Первые недели наблюдаем за реальными диалогами и донастраиваем сценарии под то, как на самом деле пишут ваши клиенты.</p>
       </div></div>
     </div>
@@ -1084,19 +1089,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic35.webp" alt="" width="52" height="52" loading="lazy"><b>Теряются заявки</b>
+        <img class="ic-ill" src="/img/g-boxleak.webp" alt="" width="52" height="52" loading="lazy"><b>Теряются заявки</b>
         <span>Клиенты пишут, а отвечают им с задержкой в часы, а иногда только на следующий день — часть уходит к тем, кто ответил быстрее.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic25.webp" alt="" width="52" height="52" loading="lazy"><b>Один человек — узкое место</b>
+        <img class="ic-ill" src="/img/g-funnel.webp" alt="" width="52" height="52" loading="lazy"><b>Один человек — узкое место</b>
         <span>Администратор или менеджер физически не успевает обрабатывать все обращения в пиковые часы.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic28.webp" alt="" width="52" height="52" loading="lazy"><b>Однотипные вопросы отнимают время</b>
+        <img class="ic-ill" src="/img/g-bubbles.webp" alt="" width="52" height="52" loading="lazy"><b>Однотипные вопросы отнимают время</b>
         <span>90% обращений — это одни и те же вопросы о цене, времени и наличии, которые можно закрыть без участия человека.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic68.webp" alt="" width="52" height="52" loading="lazy"><b>Нужен быстрый результат</b>
+        <img class="ic-ill" src="/img/g-stopwatch.webp" alt="" width="52" height="52" loading="lazy"><b>Нужен быстрый результат</b>
         <span>Не готовы ждать месяцы на комплексное внедрение — нужен понятный эффект в одной функции в разумный срок.</span>
       </div>
     </div>

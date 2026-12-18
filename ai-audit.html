@@ -796,7 +796,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 
 /* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
-.ic-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{display:block;width:68px;height:68px;border-radius:18px;object-fit:cover;background:#000;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
 .ic-ill{margin-bottom:14px}
 .terms-card:nth-child(2) .ic-ill{animation-delay:-1.4s}
 .terms-card:nth-child(3) .ic-ill{animation-delay:-2.8s}
@@ -811,6 +811,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .compare-card--after .cmp-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.5),0 0 18px rgba(var(--accent-rgb),.18)}
 @keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.ic-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ai-audit.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-audit.html">
@@ -991,27 +996,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Process map</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-flowchart.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Process map</h3></div>
         <p>We map the customer journey and the path an inquiry takes inside the company, from first touch to payment: what's manual, what's duplicated, and where it waits for a person instead of getting an instant reply.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Inquiry channel audit</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-inbox.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Inquiry channel audit</h3></div>
         <p>WhatsApp, Telegram, LINE, phone calls, website form, email: we look at each channel separately, how many inquiries come in, how many are lost, and what the current response time is.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Tools and CRM</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-toolbox.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Tools and CRM</h3></div>
         <p>We check what you already use (spreadsheets, CRM, messengers) and what can be connected to an AI employee without replacing your whole setup.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Impact and ROI estimate</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-coin.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Impact and ROI estimate</h3></div>
         <p>For every growth opportunity we find, we estimate the monthly savings in hours and money, so your implementation budget has something solid to rest on.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Prioritization</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-ranked.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Prioritization</h3></div>
         <p>Not everything needs to be automated at once: we rank the findings by impact versus implementation effort, what brings quick results and what can wait.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Final report</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-doc.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Final report</h3></div>
         <p>A clear document with a process map, leak points and a phased implementation plan. You can use it even if you decide to implement gradually and on your own.</p>
       </div></div>
     </div>
@@ -1028,19 +1033,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic49.webp" alt="" width="52" height="52" loading="lazy"><b>Not sure where to start</b>
+        <img class="ic-ill" src="/img/g-compass.webp" alt="" width="52" height="52" loading="lazy"><b>Not sure where to start</b>
         <span>There's a lot of routine, but it's unclear which function really costs you the most time and money. The audit shows it in numbers.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic31.webp" alt="" width="52" height="52" loading="lazy"><b>Tried automating piece by piece</b>
+        <img class="ic-ill" src="/img/g-puzzle.webp" alt="" width="52" height="52" loading="lazy"><b>Tried automating piece by piece</b>
         <span>You have a separate bot or a spreadsheet with formulas, but no overall picture. We bring everything into one frame of reference.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic77.webp" alt="" width="52" height="52" loading="lazy"><b>Need to justify the budget</b>
+        <img class="ic-ill" src="/img/g-calc.webp" alt="" width="52" height="52" loading="lazy"><b>Need to justify the budget</b>
         <span>Before approving spending on an AI employee internally, you need numbers and a clear plan: a calculation, not a hunch.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic24.webp" alt="" width="52" height="52" loading="lazy"><b>The business is growing faster than the team</b>
+        <img class="ic-ill" src="/img/i-grow.webp" alt="" width="52" height="52" loading="lazy"><b>The business is growing faster than the team</b>
         <span>Inquiry volume is already outpacing your team, and you need to know what can be covered without hiring right away.</span>
       </div>
     </div>

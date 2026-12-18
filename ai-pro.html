@@ -796,7 +796,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 
 /* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
-.ic-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{display:block;width:68px;height:68px;border-radius:18px;object-fit:cover;background:#000;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
 .ic-ill{margin-bottom:14px}
 .terms-card:nth-child(2) .ic-ill{animation-delay:-1.4s}
 .terms-card:nth-child(3) .ic-ill{animation-delay:-2.8s}
@@ -812,6 +812,11 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.ic-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 .price-support{margin-top:6px}.price-support b{font-size:clamp(1.15rem,2vw,1.4rem)}
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ai-pro.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-pro.html">
@@ -979,27 +984,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>2–4 roles in parallel</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-robots.webp" alt="" width="76" height="76" loading="lazy"></span><h3>2–4 roles in parallel</h3></div>
         <p>For example: the Hunter finds and qualifies leads, the Sales Rep runs the deal and checkout, the Assistant takes inquiries and books customers, and the Analyst tracks conversion and bottlenecks in real time. The whole department works at the same time, not in turns, and nobody waits on anyone.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Shared customer record</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-db.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Shared customer record</h3></div>
         <p>Every role sees the inquiry history: customers never have to repeat what they already told another AI employee in the department.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Hand-offs between roles</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-relay.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Hand-offs between roles</h3></div>
         <p>An inquiry that reaches payment is automatically passed to the documents role, with no manual switching between systems.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Unified department reporting</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-dash.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Unified department reporting</h3></div>
         <p>Metrics for every role (inquiries, conversion, response time) come together in one report instead of being scattered across tools.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Flexible role mix</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-modules.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Flexible role mix</h3></div>
         <p>The set of functions is chosen for your business: it doesn't have to be sales and service, it can be any 2–4 processes that need covering at once.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Management oversight</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/g-control.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Management oversight</h3></div>
         <p>You see the department's work as a whole: which roles handle things on their own and where you need to step in, without managing each AI employee separately.</p>
       </div></div>
     </div>
@@ -1015,19 +1020,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic37.webp" alt="" width="52" height="52" loading="lazy"><b>Several bottlenecks at once</b>
+        <img class="ic-ill" src="/img/g-map.webp" alt="" width="52" height="52" loading="lazy"><b>Several bottlenecks at once</b>
         <span>Sales stall before payment, support is overloaded, and documents are prepared by hand, all at the same time.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic59.webp" alt="" width="52" height="52" loading="lazy"><b>Starter is no longer enough</b>
+        <img class="ic-ill" src="/img/g-bulb.webp" alt="" width="52" height="52" loading="lazy"><b>Starter is no longer enough</b>
         <span>One covered role delivered results, and it became clear that 2–3 neighboring processes have the same problem.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic27.webp" alt="" width="52" height="52" loading="lazy"><b>Headcount can't keep up with growth</b>
+        <img class="ic-ill" src="/img/g-people.webp" alt="" width="52" height="52" loading="lazy"><b>Headcount can't keep up with growth</b>
         <span>Hiring a separate person for each function is expensive and slow, and the workload grows faster than the team.</span>
       </div>
       <div class="terms-card rv">
-        <img class="ic-ill" src="/img/ic48.webp" alt="" width="52" height="52" loading="lazy"><b>You need coordination between teams</b>
+        <img class="ic-ill" src="/img/g-gears.webp" alt="" width="52" height="52" loading="lazy"><b>You need coordination between teams</b>
         <span>Sales, support and back office work in silos, and customers have to explain their situation all over again to each one.</span>
       </div>
     </div>
