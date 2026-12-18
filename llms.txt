@@ -13,3 +13,9 @@
 
 ## Russian version
 - [Русская версия](https://metrawen.com/ru/)
+
+## Monthly support (fixed, optional after launch)
+- AI Employee Starter: 9,900 RUB/month ($129)
+- AI Employee Pro: 24,900 RUB/month ($329)
+- AI System Custom: from 49,900 RUB/month (from $690)
+- AI Opportunity Audit: one-off, no support fee
