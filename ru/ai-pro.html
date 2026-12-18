@@ -773,6 +773,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @media(min-width:640px){.adv-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.adv-grid{grid-template-columns:repeat(4,1fr)}}
 .adv-card{background:rgba(14,14,13,.55);border:1px solid var(--hair-2);border-radius:16px;padding:clamp(20px,2.2vw,26px)}
+/* иллюстрации преимуществ */
+.adv-card__ill{width:56px;height:56px;border-radius:15px;object-fit:cover;display:block;margin-bottom:12px;border:1px solid var(--hair-2);background:#000}
 .adv-card b{font-size:1.0625rem;font-weight:650;display:block}
 .adv-card span{font-size:.875rem;color:var(--text-dim);line-height:1.55;display:block;margin-top:8px}
 
@@ -789,6 +791,9 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .stat-row__label{margin-top:6px;font-size:.8125rem;color:var(--text-dim);line-height:1.4;display:block}
 
 .footer-bottom,.footer-bottom *{font-family:var(--font-body)!important;font-variant-numeric:tabular-nums}
+.price-from{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 4px}
+.price-from b{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;color:var(--accent-hi);letter-spacing:-.01em}
+.price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 </style>
 <link rel="canonical" href="https://metrawen.com/ru/ai-pro.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-pro.html">
@@ -880,6 +885,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="eyebrow rv">Формат 03 · Комплексно</p>
       <h1 class="h2 rv" id="h-hero" style="margin-top:20px;max-width:22ch">AI Employee Pro: целый AI-отдел вместо нескольких штатных ролей</h1>
       <p class="lede rv">Когда рутина размазана по нескольким процессам сразу — например, Хантер ищет клиентов, Продажник ведёт сделку, Аналитик считает метрики, — один AI-сотрудник не закрывает картину целиком. Pro — это несколько таких ролей, работающих параллельно как единый отдел: с общими данными и согласованными сценариями.</p>
+      <p class="price-from rv"><b>от 246 000 ₽</b><span>Точная стоимость считается после разбора под ваши задачи и объём.</span></p>
       <div class="hero-d__cta rv">
         <button class="btn btn--lg btn--shine" data-open-modal="pro-contact">Обсудить Pro
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -1100,14 +1106,22 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <h2 class="h2 rv" id="h-advs" style="margin-top:20px;text-align:center;margin-inline:auto;max-width:26ch">Заменяет не одну позицию, а несколько сразу</h2>
     <p class="lede rv" style="text-align:center;margin-inline:auto;max-width:70ch">AI-отдел Pro берёт на себя работу нескольких штатных ролей одновременно — со всеми преимуществами AI-сотрудника перед человеком в найме, помноженными на согласованность между ролями.</p>
     <div class="adv-grid">
-      <div class="adv-card rv"><b>Работает 24/7</b><span>Все роли отдела доступны в любое время, без ночных смен, выходных и отпусков по каждой позиции.</span></div>
-      <div class="adv-card rv"><b>Всегда лоялен и на пике</b><span>Не выгорает и не теряет мотивацию к концу дня — сотое обращение обслуживается так же внимательно, как первое.</span></div>
-      <div class="adv-card rv"><b>Обучается быстро</b><span>Новый регламент внедряется через донастройку сразу во всех ролях отдела за дни, а не недели.</span></div>
-      <div class="adv-card rv"><b>Точно следует правилам</b><span>Каждая роль выполняет инструкции без отклонений, даже когда нагрузка распределена между несколькими функциями.</span></div>
-      <div class="adv-card rv"><b>Говорит на любом языке</b><span>Все роли отдела ведут переписку и документы на языке клиента без переводчика и найма под каждый рынок.</span></div>
-      <div class="adv-card rv"><b>Гибко подстраивается</b><span>Меняем сценарии и состав ролей под ситуацию бизнеса без долгого переобучения команды.</span></div>
-      <div class="adv-card rv"><b>Работает в разы быстрее</b><span>Параллельная работа нескольких ролей ускоряет процесс целиком, а не только один его этап.</span></div>
-      <div class="adv-card rv"><b>Закрывает несколько позиций</b><span>Один AI-отдел Pro заменяет работу нескольких штатных сотрудников на разных функциях одновременно.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-night.webp" alt="" width="56" height="56" loading="lazy"><b>Работает 24/7</b><span>Все роли отдела доступны в любое время, без ночных смен, выходных и отпусков по каждой позиции.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-care.webp" alt="" width="56" height="56" loading="lazy"><b>Всегда лоялен и на пике</b><span>Не выгорает и не теряет мотивацию к концу дня — сотое обращение обслуживается так же внимательно, как первое.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-learn.webp" alt="" width="56" height="56" loading="lazy"><b>Обучается быстро</b><span>Новый регламент внедряется через донастройку сразу во всех ролях отдела за дни, а не недели.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-comply.webp" alt="" width="56" height="56" loading="lazy"><b>Точно следует правилам</b><span>Каждая роль выполняет инструкции без отклонений, даже когда нагрузка распределена между несколькими функциями.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-lang.webp" alt="" width="56" height="56" loading="lazy"><b>Говорит на любом языке</b><span>Все роли отдела ведут переписку и документы на языке клиента без переводчика и найма под каждый рынок.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-tune.webp" alt="" width="56" height="56" loading="lazy"><b>Гибко подстраивается</b><span>Меняем сценарии и состав ролей под ситуацию бизнеса без долгого переобучения команды.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-fast.webp" alt="" width="56" height="56" loading="lazy"><b>Работает в разы быстрее</b><span>Параллельная работа нескольких ролей ускоряет процесс целиком, а не только один его этап.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-seat.webp" alt="" width="56" height="56" loading="lazy"><b>Закрывает несколько позиций</b><span>Один AI-отдел Pro заменяет работу нескольких штатных сотрудников на разных функциях одновременно.</span></div>
     </div>
   </div>
 </section>
@@ -1134,7 +1148,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button">Сколько стоит Pro?<svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="faq-item__a"><p>Стоимость зависит от количества ролей и сложности связей между ними — фиксированного тарифа нет намеренно. Точную цифру называем после разбора задачи, а если не уверены, что нужно именно Pro — начните с <a href="ai-audit.html">AI Opportunity Audit</a>.</p></div>
+        <div class="faq-item__a"><p>Стоимость — от 246 000 ₽. Точная стоимость считается после разбора под ваши задачи и объём. Фиксированного тарифа нет намеренно: каждый проект считаем под клиента. Если сомневаетесь, начните с <a href="ai-audit.html">AI Opportunity Audit</a>.</p></div>
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button">Нужна ли отдельная CRM для Pro?<svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>

@@ -320,14 +320,21 @@
   window.__mwFetchWrapped = 1;
   var orig = window.fetch;
   window.fetch = function (input, init) {
+    var isLead = false, fid = '';
     try {
       var url = typeof input === 'string' ? input : (input && input.url) || '';
-      if (/\/api\/lead(\?|$)/.test(url) && init && /post/i.test(init.method || '') && window.mwTrack) {
-        var fid = '';
+      if (/\/api\/lead(\?|$)/.test(url) && init && /post/i.test(init.method || '')) {
+        isLead = true;
         try { fid = (JSON.parse(init.body).form) || ''; } catch (e) {}
-        window.mwTrack('form_submit', { form_id: fid, page_path: location.pathname });
       }
     } catch (e) {}
+    if (isLead) {
+      /* считаем заявку только после успешного ответа сервера */
+      return orig.apply(this, arguments).then(function (r) {
+        try { if (r && r.ok && window.mwTrack) window.mwTrack('form_submit', { form_id: fid, page_path: location.pathname }); } catch (e) {}
+        return r;
+      });
+    }
     return orig.apply(this, arguments);
   };
 })();

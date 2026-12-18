@@ -773,6 +773,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @media(min-width:640px){.adv-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.adv-grid{grid-template-columns:repeat(4,1fr)}}
 .adv-card{background:rgba(14,14,13,.55);border:1px solid var(--hair-2);border-radius:16px;padding:clamp(20px,2.2vw,26px)}
+/* иллюстрации преимуществ */
+.adv-card__ill{width:56px;height:56px;border-radius:15px;object-fit:cover;display:block;margin-bottom:12px;border:1px solid var(--hair-2);background:#000}
 .adv-card b{font-size:1.0625rem;font-weight:650;display:block}
 .adv-card span{font-size:.875rem;color:var(--text-dim);line-height:1.55;display:block;margin-top:8px}
 
@@ -789,6 +791,15 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .stat-row__label{margin-top:6px;font-size:.8125rem;color:var(--text-dim);line-height:1.4;display:block}
 
 .footer-bottom,.footer-bottom *{font-family:var(--font-body)!important;font-variant-numeric:tabular-nums}
+/* иллюстрации направлений */
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
+.price-from{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 4px}
+.price-from b{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;color:var(--accent-hi);letter-spacing:-.01em}
+.price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 </style>
 <link rel="canonical" href="https://metrawen.com/ai-custom.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-custom.html">
@@ -880,6 +891,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="eyebrow rv">Format 04 · Built to fit</p>
       <h1 class="h2 rv" id="h-hero" style="margin-top:20px;max-width:22ch">AI System (Custom): AI employees and AI departments built around your business structure</h1>
       <p class="lede rv">When several business lines are involved at once, or there are non-standard integration and security requirements, we put together AI employees (Hunter, Sales Rep, Analyst, Marketer, Content Manager and other roles) and AI departments individually, connecting them into one system instead of forcing the business into a ready-made template.</p>
+      <p class="price-from rv"><b>from $10,000</b><span>The exact price is set after a review, based on your tasks and scope.</span></p>
       <div class="hero-d__cta rv">
         <button class="btn btn--lg btn--shine" data-open-modal="custom-contact">Discuss Custom
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -958,27 +970,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Several AI departments</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-depts.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Several AI departments</h3></div>
         <p>Sales, marketing, service, operations: any combination of business lines, brought together into one coordinated system.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Non-standard integrations</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-plug.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Non-standard integrations</h3></div>
         <p>Connections to specialized CRMs, ERPs, internal systems or APIs that aren't covered by the standard toolset.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Security requirements</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-lock.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Security requirements</h3></div>
         <p>Custom data storage and processing terms if your business has special confidentiality or regulatory requirements.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Packaging and digital alongside</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-pack.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Packaging and digital alongside</h3></div>
         <p>If needed, we add a website, brand identity and other digital services so the system looks and works as one whole.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>System-wide reporting</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-report.webp" alt="" width="76" height="76" loading="lazy"></span><h3>System-wide reporting</h3></div>
         <p>Metrics from every AI department come together in one overview, so management sees the whole system, not separate pieces.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Phased growth</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-grow.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Phased growth</h3></div>
         <p>The system doesn't have to launch all at once: we build it line by line, adding AI departments as you're ready and results come in.</p>
       </div></div>
     </div>
@@ -1104,14 +1116,22 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <h2 class="h2 rv" id="h-advs" style="margin-top:20px;text-align:center;margin-inline:auto;max-width:26ch">It replaces your hiring structure across the whole company</h2>
     <p class="lede rv" style="text-align:center;margin-inline:auto;max-width:70ch">Custom combines several AI departments into one system, applying the advantages of an AI employee over a human hire to your entire business structure, not just one function.</p>
     <div class="adv-grid">
-      <div class="adv-card rv"><b>Works 24/7</b><span>The whole system is available around the clock, from first contact with a customer to internal reporting.</span></div>
-      <div class="adv-card rv"><b>Always at its best</b><span>Every AI department in the system works consistently, regardless of workload or time of day.</span></div>
-      <div class="adv-card rv"><b>Learns fast</b><span>Changes in one business line roll out across the system in days, not months.</span></div>
-      <div class="adv-card rv"><b>Follows the rules precisely</b><span>All AI departments in the system follow instructions in sync, with no inconsistencies between business lines.</span></div>
-      <div class="adv-card rv"><b>Speaks any language</b><span>The whole system writes messages and documents in the customer's language, which matters for businesses in several markets at once.</span></div>
-      <div class="adv-card rv"><b>Adapts easily</b><span>The system can be restructured as your business changes, without stopping the parts that are already running.</span></div>
-      <div class="adv-card rv"><b>Works many times faster</b><span>Connected AI departments speed up end-to-end processes across the whole company.</span></div>
-      <div class="adv-card rv"><b>Covers the whole structure</b><span>Not a single position or department, but a set of roles and departments built around your entire business.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-night.webp" alt="" width="56" height="56" loading="lazy"><b>Works 24/7</b><span>The whole system is available around the clock, from first contact with a customer to internal reporting.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-care.webp" alt="" width="56" height="56" loading="lazy"><b>Always at its best</b><span>Every AI department in the system works consistently, regardless of workload or time of day.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-learn.webp" alt="" width="56" height="56" loading="lazy"><b>Learns fast</b><span>Changes in one business line roll out across the system in days, not months.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-comply.webp" alt="" width="56" height="56" loading="lazy"><b>Follows the rules precisely</b><span>All AI departments in the system follow instructions in sync, with no inconsistencies between business lines.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-lang.webp" alt="" width="56" height="56" loading="lazy"><b>Speaks any language</b><span>The whole system writes messages and documents in the customer's language, which matters for businesses in several markets at once.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-tune.webp" alt="" width="56" height="56" loading="lazy"><b>Adapts easily</b><span>The system can be restructured as your business changes, without stopping the parts that are already running.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-fast.webp" alt="" width="56" height="56" loading="lazy"><b>Works many times faster</b><span>Connected AI departments speed up end-to-end processes across the whole company.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-seat.webp" alt="" width="56" height="56" loading="lazy"><b>Covers the whole structure</b><span>Not a single position or department, but a set of roles and departments built around your entire business.</span></div>
     </div>
   </div>
 </section>
@@ -1138,7 +1158,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button">How much does Custom cost?<svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="faq-item__a"><p>Custom is always individual in scope and price; there's no fixed rate on purpose. We start with the <a href="ai-audit.html">AI Opportunity Audit</a> or a direct conversation about your business structure so we can propose the exact makeup of the system.</p></div>
+        <div class="faq-item__a"><p>The price is from $10,000. The exact price is set after a review, based on your tasks and scope. There is no fixed rate on purpose: every project is quoted for the client. If you are unsure, start with the <a href="ai-audit.html">AI Opportunity Audit</a>.</p></div>
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button">How do we know we need Custom specifically?<svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>

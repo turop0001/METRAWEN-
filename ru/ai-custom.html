@@ -773,6 +773,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 @media(min-width:640px){.adv-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.adv-grid{grid-template-columns:repeat(4,1fr)}}
 .adv-card{background:rgba(14,14,13,.55);border:1px solid var(--hair-2);border-radius:16px;padding:clamp(20px,2.2vw,26px)}
+/* иллюстрации преимуществ */
+.adv-card__ill{width:56px;height:56px;border-radius:15px;object-fit:cover;display:block;margin-bottom:12px;border:1px solid var(--hair-2);background:#000}
 .adv-card b{font-size:1.0625rem;font-weight:650;display:block}
 .adv-card span{font-size:.875rem;color:var(--text-dim);line-height:1.55;display:block;margin-top:8px}
 
@@ -789,6 +791,15 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .stat-row__label{margin-top:6px;font-size:.8125rem;color:var(--text-dim);line-height:1.4;display:block}
 
 .footer-bottom,.footer-bottom *{font-family:var(--font-body)!important;font-variant-numeric:tabular-nums}
+/* иллюстрации направлений */
+.industry-card__top{justify-content:flex-start;align-items:center;gap:16px}
+.industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;border:1px solid var(--hair-2);background:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
+@media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}}
+.price-from{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 4px}
+.price-from b{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;color:var(--accent-hi);letter-spacing:-.01em}
+.price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
 </style>
 <link rel="canonical" href="https://metrawen.com/ru/ai-custom.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-custom.html">
@@ -880,6 +891,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="eyebrow rv">Формат 04 · Под задачу</p>
       <h1 class="h2 rv" id="h-hero" style="margin-top:20px;max-width:22ch">AI System (Custom): комплекс AI-сотрудников и AI-отделов под структуру бизнеса</h1>
       <p class="lede rv">Когда речь о нескольких направлениях бизнеса сразу или нестандартных требованиях к интеграциям и безопасности — собираем AI-сотрудников (Хантер, Продажник, Аналитик, Маркетолог, Контент-менеджер и другие роли) и AI-отделы индивидуально, выстраивая их в единую систему, а не подгоняя бизнес под готовый шаблон.</p>
+      <p class="price-from rv"><b>от 590 000 ₽</b><span>Точная стоимость считается после разбора под ваши задачи и объём.</span></p>
       <div class="hero-d__cta rv">
         <button class="btn btn--lg btn--shine" data-open-modal="custom-contact">Обсудить Custom
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -958,27 +970,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="industries-grid">
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Несколько AI-отделов</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-depts.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Несколько AI-отделов</h3></div>
         <p>Продажи, маркетинг, сервис, операции — любое сочетание направлений бизнеса, собранное в одну согласованную систему.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Нестандартные интеграции</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-plug.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Нестандартные интеграции</h3></div>
         <p>Подключение к специфичным CRM, ERP, внутренним системам или API, которые не покрываются типовым набором инструментов.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Требования к безопасности</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-lock.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Требования к безопасности</h3></div>
         <p>Индивидуальные условия хранения и обработки данных, если у бизнеса есть особые требования к конфиденциальности или регуляторике.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Упаковка и digital рядом</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-pack.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Упаковка и digital рядом</h3></div>
         <p>При необходимости добавляем сайт, фирменный стиль и другие digital-услуги, чтобы система выглядела и работала как единое целое.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Общая отчётность по системе</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-report.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Общая отчётность по системе</h3></div>
         <p>Метрики всех AI-отделов сводятся в единый обзор — руководитель видит всю систему целиком, а не отдельные фрагменты.</p>
       </div></div>
       <div class="industry-card rv"><div class="industry-card__inner">
-        <div class="industry-card__top"><h3>Поэтапное развитие</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill"><img src="/img/i-grow.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Поэтапное развитие</h3></div>
         <p>Систему не обязательно запускать целиком сразу: собираем по направлениям, добавляя AI-отделы по мере готовности и результата.</p>
       </div></div>
     </div>
@@ -1104,14 +1116,22 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <h2 class="h2 rv" id="h-advs" style="margin-top:20px;text-align:center;margin-inline:auto;max-width:26ch">Заменяет структуру найма в масштабе всей компании</h2>
     <p class="lede rv" style="text-align:center;margin-inline:auto;max-width:70ch">Custom объединяет несколько AI-отделов в одну систему — с преимуществами AI-сотрудника перед человеком в найме, применёнными сразу ко всей структуре бизнеса, а не к одной функции.</p>
     <div class="adv-grid">
-      <div class="adv-card rv"><b>Работает 24/7</b><span>Вся система доступна круглосуточно — от первого контакта с клиентом до внутренней отчётности.</span></div>
-      <div class="adv-card rv"><b>Всегда лоялен и на пике</b><span>Каждый AI-отдел системы работает стабильно, независимо от нагрузки и времени суток.</span></div>
-      <div class="adv-card rv"><b>Обучается быстро</b><span>Изменения в одном направлении бизнеса внедряются в систему через донастройку за дни, а не месяцы.</span></div>
-      <div class="adv-card rv"><b>Точно следует правилам</b><span>Все AI-отделы системы выполняют инструкции согласованно, без расхождений между направлениями.</span></div>
-      <div class="adv-card rv"><b>Говорит на любом языке</b><span>Вся система ведёт переписку и документы на языке клиента — актуально для бизнеса на нескольких рынках сразу.</span></div>
-      <div class="adv-card rv"><b>Гибко подстраивается</b><span>Систему можно перестраивать под изменения в структуре бизнеса без остановки уже работающих направлений.</span></div>
-      <div class="adv-card rv"><b>Работает в разы быстрее</b><span>Связанные между собой AI-отделы ускоряют сквозные процессы через всю компанию.</span></div>
-      <div class="adv-card rv"><b>Закрывает структуру целиком</b><span>Не отдельная позиция и не отдел, а комплекс ролей и отделов, выстроенный под структуру всего бизнеса.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-night.webp" alt="" width="56" height="56" loading="lazy"><b>Работает 24/7</b><span>Вся система доступна круглосуточно — от первого контакта с клиентом до внутренней отчётности.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-care.webp" alt="" width="56" height="56" loading="lazy"><b>Всегда лоялен и на пике</b><span>Каждый AI-отдел системы работает стабильно, независимо от нагрузки и времени суток.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-learn.webp" alt="" width="56" height="56" loading="lazy"><b>Обучается быстро</b><span>Изменения в одном направлении бизнеса внедряются в систему через донастройку за дни, а не месяцы.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-comply.webp" alt="" width="56" height="56" loading="lazy"><b>Точно следует правилам</b><span>Все AI-отделы системы выполняют инструкции согласованно, без расхождений между направлениями.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-lang.webp" alt="" width="56" height="56" loading="lazy"><b>Говорит на любом языке</b><span>Вся система ведёт переписку и документы на языке клиента — актуально для бизнеса на нескольких рынках сразу.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-tune.webp" alt="" width="56" height="56" loading="lazy"><b>Гибко подстраивается</b><span>Систему можно перестраивать под изменения в структуре бизнеса без остановки уже работающих направлений.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-fast.webp" alt="" width="56" height="56" loading="lazy"><b>Работает в разы быстрее</b><span>Связанные между собой AI-отделы ускоряют сквозные процессы через всю компанию.</span></div>
+      <div class="adv-card rv">
+        <img class="adv-card__ill" src="/img/v-seat.webp" alt="" width="56" height="56" loading="lazy"><b>Закрывает структуру целиком</b><span>Не отдельная позиция и не отдел, а комплекс ролей и отделов, выстроенный под структуру всего бизнеса.</span></div>
     </div>
   </div>
 </section>
@@ -1138,7 +1158,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button">Сколько стоит Custom?<svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="faq-item__a"><p>Custom всегда индивидуален по составу и стоимости — фиксированного тарифа нет намеренно. Начинаем с <a href="ai-audit.html">AI Opportunity Audit</a> или прямого разговора о структуре бизнеса, чтобы предложить точный состав системы.</p></div>
+        <div class="faq-item__a"><p>Стоимость — от 590 000 ₽. Точная стоимость считается после разбора под ваши задачи и объём. Фиксированного тарифа нет намеренно: каждый проект считаем под клиента. Если сомневаетесь, начните с <a href="ai-audit.html">AI Opportunity Audit</a>.</p></div>
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button">Как понять, что нам нужен именно Custom?<svg viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
