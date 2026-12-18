@@ -798,6 +798,26 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 4px}
 .price-from b{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;color:var(--accent-hi);letter-spacing:-.01em}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
+
+/* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
+.ic-ill,.step-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{margin-bottom:14px}
+.step-ill{width:58px;height:58px;margin-top:16px}
+.terms-card:nth-child(2) .ic-ill,.process-step:nth-of-type(2) .step-ill{animation-delay:-1.4s}
+.terms-card:nth-child(3) .ic-ill,.process-step:nth-of-type(3) .step-ill{animation-delay:-2.8s}
+.terms-card:nth-child(4) .ic-ill,.process-step:nth-of-type(4) .step-ill{animation-delay:-4.2s}
+.process-step:nth-of-type(5) .step-ill{animation-delay:-5.4s}
+.terms-card{transition:transform .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease)}
+.terms-card:hover{transform:translateY(-4px);border-color:rgba(var(--accent-rgb),.45);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 28px rgba(var(--accent-rgb),.10)}
+.terms-card:hover .ic-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.6),0 0 24px rgba(var(--accent-rgb),.28)}
+.compare-item.has-ic{display:grid;grid-template-columns:48px 1fr;column-gap:14px;align-items:start}
+.compare-item.has-ic .cmp-ill{grid-row:1/3;width:44px;height:44px;border-radius:12px;background:#12100d;box-shadow:0 0 0 1px var(--hair-2);margin-top:2px;animation:icFloat 7s ease-in-out infinite}
+.compare-item.has-ic b,.compare-item.has-ic span{grid-column:2}
+.compare-card--before .cmp-ill{filter:saturate(.55) brightness(.85)}
+.compare-card--after .cmp-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.5),0 0 18px rgba(var(--accent-rgb),.18)}
+.process-step.in .step-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.55),0 0 26px rgba(var(--accent-rgb),.22)}
+@keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.ic-ill,.step-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ru/ai-starter.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-starter.html">
@@ -1065,19 +1085,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <b>Теряются заявки</b>
+        <img class="ic-ill" src="/img/ic35.webp" alt="" width="52" height="52" loading="lazy"><b>Теряются заявки</b>
         <span>Клиенты пишут, а отвечают им с задержкой в часы, а иногда только на следующий день — часть уходит к тем, кто ответил быстрее.</span>
       </div>
       <div class="terms-card rv">
-        <b>Один человек — узкое место</b>
+        <img class="ic-ill" src="/img/ic25.webp" alt="" width="52" height="52" loading="lazy"><b>Один человек — узкое место</b>
         <span>Администратор или менеджер физически не успевает обрабатывать все обращения в пиковые часы.</span>
       </div>
       <div class="terms-card rv">
-        <b>Однотипные вопросы отнимают время</b>
+        <img class="ic-ill" src="/img/ic28.webp" alt="" width="52" height="52" loading="lazy"><b>Однотипные вопросы отнимают время</b>
         <span>90% обращений — это одни и те же вопросы о цене, времени и наличии, которые можно закрыть без участия человека.</span>
       </div>
       <div class="terms-card rv">
-        <b>Нужен быстрый результат</b>
+        <img class="ic-ill" src="/img/ic68.webp" alt="" width="52" height="52" loading="lazy"><b>Нужен быстрый результат</b>
         <span>Не готовы ждать месяцы на комплексное внедрение — нужен понятный эффект в одной функции в разумный срок.</span>
       </div>
     </div>
@@ -1111,18 +1131,18 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="compare-wrap">
       <div class="compare-card compare-card--before rv">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✕</span><b>Без AI-сотрудника</b></div>
-        <div class="compare-item"><b>Ответ с задержкой</b><span>Клиент пишет в любое время, а отвечают ему только в рабочие часы, если сотрудник свободен.</span></div>
-        <div class="compare-item"><b>Однотипные вопросы отнимают день</b><span>Большая часть рабочего времени уходит на одни и те же вопросы о цене и наличии — вместо продаж, контента или роста.</span></div>
-        <div class="compare-item"><b>Записи теряются</b><span>Часть заявок фиксируется в блокноте или не фиксируется вовсе — история обращений неполная.</span></div>
-        <div class="compare-item"><b>Найм и обучение на позицию</b><span>Поиск, адаптация и текучка на рутинной позиции — отдельная статья времени и денег.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic36.webp" alt="" width="44" height="44" loading="lazy"><b>Ответ с задержкой</b><span>Клиент пишет в любое время, а отвечают ему только в рабочие часы, если сотрудник свободен.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic28.webp" alt="" width="44" height="44" loading="lazy"><b>Однотипные вопросы отнимают день</b><span>Большая часть рабочего времени уходит на одни и те же вопросы о цене и наличии — вместо продаж, контента или роста.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic26.webp" alt="" width="44" height="44" loading="lazy"><b>Записи теряются</b><span>Часть заявок фиксируется в блокноте или не фиксируется вовсе — история обращений неполная.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic74.webp" alt="" width="44" height="44" loading="lazy"><b>Найм и обучение на позицию</b><span>Поиск, адаптация и текучка на рутинной позиции — отдельная статья времени и денег.</span></div>
       </div>
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div class="compare-card compare-card--after rv">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✓</span><b>С AI Employee Starter</b></div>
-        <div class="compare-item"><b>Отвечает мгновенно</b><span>Клиент получает ответ сразу, в любое время суток, без ожидания рабочих часов.</span></div>
-        <div class="compare-item"><b>Рутинные вопросы — не нагрузка</b><span>AI-сотрудник закрывает повторяющиеся вопросы сам, а человек включается только в нестандартных случаях.</span></div>
-        <div class="compare-item"><b>Каждое обращение зафиксировано</b><span>Запись, статус и контакт автоматически попадают в CRM — история обращений полная и без дублей.</span></div>
-        <div class="compare-item"><b>Позиция закрыта с первого дня</b><span>Не нужно нанимать и обучать человека под одну функцию — AI-сотрудник выходит на полную мощность сразу после запуска.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic68.webp" alt="" width="44" height="44" loading="lazy"><b>Отвечает мгновенно</b><span>Клиент получает ответ сразу, в любое время суток, без ожидания рабочих часов.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic67.webp" alt="" width="44" height="44" loading="lazy"><b>Рутинные вопросы — не нагрузка</b><span>AI-сотрудник закрывает повторяющиеся вопросы сам, а человек включается только в нестандартных случаях.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic18.webp" alt="" width="44" height="44" loading="lazy"><b>Каждое обращение зафиксировано</b><span>Запись, статус и контакт автоматически попадают в CRM — история обращений полная и без дублей.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic79.webp" alt="" width="44" height="44" loading="lazy"><b>Позиция закрыта с первого дня</b><span>Не нужно нанимать и обучать человека под одну функцию — AI-сотрудник выходит на полную мощность сразу после запуска.</span></div>
       </div>
     </div>
   </div>
@@ -1138,27 +1158,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="process-list" id="how-list">
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
-        <div class="process-step__n">01</div>
+        <div class="process-step__n">01</div><img class="step-ill" src="/img/ic58.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Выбор роли</h3>
         <p>Определяем, какую одну функцию закрываем в первую очередь — на основе аудита или вашего понимания приоритета.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">02</div>
+        <div class="process-step__n">02</div><img class="step-ill" src="/img/ic67.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Сценарии диалогов</h3>
         <p>Прописываем, как AI-сотрудник отвечает на реальные вопросы клиентов в этой роли, включая нестандартные случаи.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">03</div>
+        <div class="process-step__n">03</div><img class="step-ill" src="/img/ic14.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Подключение каналов и CRM</h3>
         <p>Настраиваем связь с мессенджерами, сайтом и вашей CRM или таблицей, куда попадают результаты диалогов.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">04</div>
+        <div class="process-step__n">04</div><img class="step-ill" src="/img/ic72.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Тестовый период</h3>
         <p>Запускаем в ограниченном режиме, смотрим на реальные диалоги и донастраиваем формулировки и сценарии.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">05</div>
+        <div class="process-step__n">05</div><img class="step-ill" src="/img/ic15.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Полный запуск</h3>
         <p>Переводим AI-сотрудника в постоянный режим работы и передаём инструкцию, как следить за результатами.</p>
       </div>

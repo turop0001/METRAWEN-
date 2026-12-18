@@ -794,6 +794,26 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 4px}
 .price-from b{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;color:var(--accent-hi);letter-spacing:-.01em}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
+
+/* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
+.ic-ill,.step-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{margin-bottom:14px}
+.step-ill{width:58px;height:58px;margin-top:16px}
+.terms-card:nth-child(2) .ic-ill,.process-step:nth-of-type(2) .step-ill{animation-delay:-1.4s}
+.terms-card:nth-child(3) .ic-ill,.process-step:nth-of-type(3) .step-ill{animation-delay:-2.8s}
+.terms-card:nth-child(4) .ic-ill,.process-step:nth-of-type(4) .step-ill{animation-delay:-4.2s}
+.process-step:nth-of-type(5) .step-ill{animation-delay:-5.4s}
+.terms-card{transition:transform .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease)}
+.terms-card:hover{transform:translateY(-4px);border-color:rgba(var(--accent-rgb),.45);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 28px rgba(var(--accent-rgb),.10)}
+.terms-card:hover .ic-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.6),0 0 24px rgba(var(--accent-rgb),.28)}
+.compare-item.has-ic{display:grid;grid-template-columns:48px 1fr;column-gap:14px;align-items:start}
+.compare-item.has-ic .cmp-ill{grid-row:1/3;width:44px;height:44px;border-radius:12px;background:#12100d;box-shadow:0 0 0 1px var(--hair-2);margin-top:2px;animation:icFloat 7s ease-in-out infinite}
+.compare-item.has-ic b,.compare-item.has-ic span{grid-column:2}
+.compare-card--before .cmp-ill{filter:saturate(.55) brightness(.85)}
+.compare-card--after .cmp-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.5),0 0 18px rgba(var(--accent-rgb),.18)}
+.process-step.in .step-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.55),0 0 26px rgba(var(--accent-rgb),.22)}
+@keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.ic-ill,.step-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ai-audit.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-audit.html">
@@ -1011,19 +1031,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <b>Not sure where to start</b>
+        <img class="ic-ill" src="/img/ic49.webp" alt="" width="52" height="52" loading="lazy"><b>Not sure where to start</b>
         <span>There's a lot of routine, but it's unclear which function really costs you the most time and money. The audit shows it in numbers.</span>
       </div>
       <div class="terms-card rv">
-        <b>Tried automating piece by piece</b>
+        <img class="ic-ill" src="/img/ic31.webp" alt="" width="52" height="52" loading="lazy"><b>Tried automating piece by piece</b>
         <span>You have a separate bot or a spreadsheet with formulas, but no overall picture. We bring everything into one frame of reference.</span>
       </div>
       <div class="terms-card rv">
-        <b>Need to justify the budget</b>
+        <img class="ic-ill" src="/img/ic77.webp" alt="" width="52" height="52" loading="lazy"><b>Need to justify the budget</b>
         <span>Before approving spending on an AI employee internally, you need numbers and a clear plan: a calculation, not a hunch.</span>
       </div>
       <div class="terms-card rv">
-        <b>The business is growing faster than the team</b>
+        <img class="ic-ill" src="/img/ic24.webp" alt="" width="52" height="52" loading="lazy"><b>The business is growing faster than the team</b>
         <span>Inquiry volume is already outpacing your team, and you need to know what can be covered without hiring right away.</span>
       </div>
     </div>
@@ -1057,16 +1077,16 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="compare-wrap">
       <div class="compare-card compare-card--before rv">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✕</span><b>Without an audit</b></div>
-        <div class="compare-item"><b>They automate whatever's most visible</b><span>A bot goes on the first channel that comes to mind, while the most time-consuming function stays manual.</span></div>
-        <div class="compare-item"><b>The budget goes to trial and error</b><span>Things get implemented and redone because nobody calculated the impact of each change up front.</span></div>
-        <div class="compare-item"><b>Hard to explain the decision to the team</b><span>There are no numbers, just "it seems like this would be better", which makes it hard to justify the choice to colleagues or partners.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic34.webp" alt="" width="44" height="44" loading="lazy"><b>They automate whatever's most visible</b><span>A bot goes on the first channel that comes to mind, while the most time-consuming function stays manual.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic35.webp" alt="" width="44" height="44" loading="lazy"><b>The budget goes to trial and error</b><span>Things get implemented and redone because nobody calculated the impact of each change up front.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic39.webp" alt="" width="44" height="44" loading="lazy"><b>Hard to explain the decision to the team</b><span>There are no numbers, just "it seems like this would be better", which makes it hard to justify the choice to colleagues or partners.</span></div>
       </div>
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div class="compare-card compare-card--after rv">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✓</span><b>With the AI Opportunity Audit</b></div>
-        <div class="compare-item"><b>We implement what makes an impact</b><span>The process with the biggest savings in time and money gets automated first, not the one that's easiest to do.</span></div>
-        <div class="compare-item"><b>The budget follows a plan</b><span>Priorities and impact estimates are set up front, so every next step is backed by numbers.</span></div>
-        <div class="compare-item"><b>The decision is easy to explain</b><span>A report with a process map and impact estimates can be shown to partners, investors or your team without retelling it.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic46.webp" alt="" width="44" height="44" loading="lazy"><b>We implement what makes an impact</b><span>The process with the biggest savings in time and money gets automated first, not the one that's easiest to do.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic45.webp" alt="" width="44" height="44" loading="lazy"><b>The budget follows a plan</b><span>Priorities and impact estimates are set up front, so every next step is backed by numbers.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic47.webp" alt="" width="44" height="44" loading="lazy"><b>The decision is easy to explain</b><span>A report with a process map and impact estimates can be shown to partners, investors or your team without retelling it.</span></div>
       </div>
     </div>
   </div>
@@ -1082,27 +1102,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="process-list" id="how-list">
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
-        <div class="process-step__n">01</div>
+        <div class="process-step__n">01</div><img class="step-ill" src="/img/ic16.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Getting to know your business</h3>
         <p>A short intro in whatever format suits you, by call or by chat: what the business does, which inquiry channels you have and what you've already tried to automate.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">02</div>
+        <div class="process-step__n">02</div><img class="step-ill" src="/img/ic66.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Data collection</h3>
         <p>We review your chats, CRM, reports and metrics with read-only access, without interfering with day-to-day work.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">03</div>
+        <div class="process-step__n">03</div><img class="step-ill" src="/img/ic51.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Analysis and estimates</h3>
         <p>We build a process map, find the leak points and estimate the impact of automating each one.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">04</div>
+        <div class="process-step__n">04</div><img class="step-ill" src="/img/ic56.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Prioritization</h3>
         <p>We rank the findings by impact and implementation effort and put together a plan: what goes first, what goes second, and what can be left alone.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">05</div>
+        <div class="process-step__n">05</div><img class="step-ill" src="/img/ic55.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Report presentation</h3>
         <p>We walk you through the plan in whatever format suits you, by call or by chat, answer questions and, if needed, discuss the implementation format right away: Starter, Pro or Custom.</p>
       </div>

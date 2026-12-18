@@ -800,6 +800,26 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .price-from{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:18px 0 4px}
 .price-from b{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;color:var(--accent-hi);letter-spacing:-.01em}
 .price-from span{font-size:.875rem;color:var(--text-dim);line-height:1.5;max-width:46ch}
+
+/* ---- иконки блоков: Для кого / Сравнение / Как работаем ---- */
+.ic-ill,.step-ill{display:block;width:52px;height:52px;border-radius:14px;object-fit:cover;background:#12100d;box-shadow:0 0 0 1px var(--hair-2),0 10px 26px rgba(0,0,0,.38);animation:icFloat 6.5s ease-in-out infinite}
+.ic-ill{margin-bottom:14px}
+.step-ill{width:58px;height:58px;margin-top:16px}
+.terms-card:nth-child(2) .ic-ill,.process-step:nth-of-type(2) .step-ill{animation-delay:-1.4s}
+.terms-card:nth-child(3) .ic-ill,.process-step:nth-of-type(3) .step-ill{animation-delay:-2.8s}
+.terms-card:nth-child(4) .ic-ill,.process-step:nth-of-type(4) .step-ill{animation-delay:-4.2s}
+.process-step:nth-of-type(5) .step-ill{animation-delay:-5.4s}
+.terms-card{transition:transform .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease)}
+.terms-card:hover{transform:translateY(-4px);border-color:rgba(var(--accent-rgb),.45);box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 28px rgba(var(--accent-rgb),.10)}
+.terms-card:hover .ic-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.6),0 0 24px rgba(var(--accent-rgb),.28)}
+.compare-item.has-ic{display:grid;grid-template-columns:48px 1fr;column-gap:14px;align-items:start}
+.compare-item.has-ic .cmp-ill{grid-row:1/3;width:44px;height:44px;border-radius:12px;background:#12100d;box-shadow:0 0 0 1px var(--hair-2);margin-top:2px;animation:icFloat 7s ease-in-out infinite}
+.compare-item.has-ic b,.compare-item.has-ic span{grid-column:2}
+.compare-card--before .cmp-ill{filter:saturate(.55) brightness(.85)}
+.compare-card--after .cmp-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.5),0 0 18px rgba(var(--accent-rgb),.18)}
+.process-step.in .step-ill{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.55),0 0 26px rgba(var(--accent-rgb),.22)}
+@keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.ic-ill,.step-ill,.compare-item.has-ic .cmp-ill{animation:none}.terms-card:hover{transform:none}}
 </style>
 <link rel="canonical" href="https://metrawen.com/ai-custom.html">
 <link rel="alternate" hreflang="en" href="https://metrawen.com/ai-custom.html">
@@ -1006,19 +1026,19 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     </div>
     <div class="terms-grid">
       <div class="terms-card rv">
-        <b>Several business lines</b>
+        <img class="ic-ill" src="/img/ic21.webp" alt="" width="52" height="52" loading="lazy"><b>Several business lines</b>
         <span>The routine isn't in one department but in several: sales, marketing, operations and support all at once.</span>
       </div>
       <div class="terms-card rv">
-        <b>Non-standard infrastructure</b>
+        <img class="ic-ill" src="/img/ic22.webp" alt="" width="52" height="52" loading="lazy"><b>Non-standard infrastructure</b>
         <span>You use your own CRM, ERP or internal systems that need a custom integration.</span>
       </div>
       <div class="terms-card rv">
-        <b>Special security requirements</b>
+        <img class="ic-ill" src="/img/ic23.webp" alt="" width="52" height="52" loading="lazy"><b>Special security requirements</b>
         <span>The business works with sensitive data and needs custom terms for storing and processing information.</span>
       </div>
       <div class="terms-card rv">
-        <b>You've outgrown Pro</b>
+        <img class="ic-ill" src="/img/ic43.webp" alt="" width="52" height="52" loading="lazy"><b>You've outgrown Pro</b>
         <span>A Pro AI department is already running, but the business is expanding and it needs to connect with other areas into one system.</span>
       </div>
     </div>
@@ -1052,18 +1072,18 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="compare-wrap">
       <div class="compare-card compare-card--before rv">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✕</span><b>Separate rollouts by business line</b></div>
-        <div class="compare-item"><b>Different contractors and logic</b><span>Each area is automated separately, with no shared architecture or standards.</span></div>
-        <div class="compare-item"><b>Data isn't connected</b><span>Sales, marketing and operations each see only their part of the picture, with no end-to-end analytics.</span></div>
-        <div class="compare-item"><b>Hard to scale</b><span>Adding a new business line means rebuilding existing integrations.</span></div>
-        <div class="compare-item"><b>No single owner of the system</b><span>Each piece has its own contractor, so when something breaks it's unclear who fixes it and how fast.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic31.webp" alt="" width="44" height="44" loading="lazy"><b>Different contractors and logic</b><span>Each area is automated separately, with no shared architecture or standards.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic33.webp" alt="" width="44" height="44" loading="lazy"><b>Data isn't connected</b><span>Sales, marketing and operations each see only their part of the picture, with no end-to-end analytics.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic32.webp" alt="" width="44" height="44" loading="lazy"><b>Hard to scale</b><span>Adding a new business line means rebuilding existing integrations.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic38.webp" alt="" width="44" height="44" loading="lazy"><b>No single owner of the system</b><span>Each piece has its own contractor, so when something breaks it's unclear who fixes it and how fast.</span></div>
       </div>
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div class="compare-card compare-card--after rv">
         <div class="compare-card__head"><span class="compare-card__ico" aria-hidden="true">✓</span><b>With AI System Custom</b></div>
-        <div class="compare-item"><b>One architecture</b><span>All AI departments are built on shared principles and connect to one frame of reference.</span></div>
-        <div class="compare-item"><b>End-to-end analytics</b><span>Data from every business line is collected in one place, so you see how the whole company works, not just individual departments.</span></div>
-        <div class="compare-item"><b>Easy to expand</b><span>A new business line plugs into the existing system instead of being built from scratch.</span></div>
-        <div class="compare-item"><b>One partner for the whole setup</b><span>One team is responsible for the architecture, support and growth of the entire system.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic41.webp" alt="" width="44" height="44" loading="lazy"><b>One architecture</b><span>All AI departments are built on shared principles and connect to one frame of reference.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic42.webp" alt="" width="44" height="44" loading="lazy"><b>End-to-end analytics</b><span>Data from every business line is collected in one place, so you see how the whole company works, not just individual departments.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic43.webp" alt="" width="44" height="44" loading="lazy"><b>Easy to expand</b><span>A new business line plugs into the existing system instead of being built from scratch.</span></div>
+        <div class="compare-item has-ic"><img class="cmp-ill" src="/img/ic44.webp" alt="" width="44" height="44" loading="lazy"><b>One partner for the whole setup</b><span>One team is responsible for the architecture, support and growth of the entire system.</span></div>
       </div>
     </div>
   </div>
@@ -1079,27 +1099,27 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="process-list" id="how-list">
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
-        <div class="process-step__n">01</div>
+        <div class="process-step__n">01</div><img class="step-ill" src="/img/ic11.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Reviewing your business structure</h3>
         <p>We look at the company as a whole: business lines, the processes between them, and integration and security requirements.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">02</div>
+        <div class="process-step__n">02</div><img class="step-ill" src="/img/ic12.webp" alt="" width="58" height="58" loading="lazy">
         <h3>System architecture</h3>
         <p>We design which AI departments and AI employees make up the system and how they connect to each other and to your data.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">03</div>
+        <div class="process-step__n">03</div><img class="step-ill" src="/img/ic13.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Phased build</h3>
         <p>We build the system line by line, starting with what delivers the biggest impact first.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">04</div>
+        <div class="process-step__n">04</div><img class="step-ill" src="/img/ic14.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Integration and testing</h3>
         <p>We connect the system to your infrastructure and test the links between AI departments on real scenarios.</p>
       </div>
       <div class="process-step">
-        <div class="process-step__n">05</div>
+        <div class="process-step__n">05</div><img class="step-ill" src="/img/ic15.webp" alt="" width="58" height="58" loading="lazy">
         <h3>Launch and ongoing support</h3>
         <p>We move the system into permanent operation and support its growth, adding new business lines as the company expands.</p>
       </div>
