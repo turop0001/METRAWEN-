@@ -778,20 +778,25 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .calc2__seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .calc2__cat{border:1px solid var(--hair-2);border-radius:18px;background:rgba(14,14,13,.5);
   padding:clamp(20px,2.2vw,26px);margin-bottom:16px}
-.calc2__cat-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.calc2__cat-h b{font-size:1.0625rem;font-weight:650;letter-spacing:-.01em}
-.calc2__cat-h span{font-size:.8125rem;color:var(--text-faint)}
-.calc2__list{margin-top:16px;display:grid;gap:8px}
+.calc2__cat-h{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;margin:-6px -6px 0;border-radius:14px;
+  background:linear-gradient(90deg,rgba(var(--accent-rgb),.16),rgba(var(--accent-rgb),.03) 72%);border:1px solid rgba(var(--accent-rgb),.26)}
+.calc2__ci{width:44px;height:44px;flex:none;border-radius:13px;display:grid;place-items:center;color:var(--accent-hi);
+  background:rgba(var(--accent-rgb),.14);border:1px solid rgba(var(--accent-rgb),.42)}
+.calc2__ci svg{width:23px;height:23px}
+.calc2__ct{display:flex;flex-direction:column;gap:2px;min-width:0}
+.calc2__ct b{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;color:var(--text)}
+.calc2__ct span{font-size:.875rem;color:var(--text-dim)}
+.calc2__list{margin-top:18px;display:grid;gap:8px}
 .calc2__opt{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:start;gap:12px;
-  padding:13px 15px;border:1px solid var(--hair-2);border-radius:13px;cursor:pointer;
+  padding:15px 17px;border:1px solid var(--hair-2);border-radius:13px;cursor:pointer;
   transition:border-color .2s,background .2s}
 .calc2__opt:hover{border-color:var(--hair-3)}
 .calc2__opt.on{border-color:rgba(var(--accent-rgb),.5);background:rgba(var(--accent-rgb),.06)}
 .calc2__opt input{margin-top:3px;accent-color:var(--accent);flex:none}
 .calc2__txt{display:flex;flex-direction:column;gap:3px;min-width:0}
-.calc2__txt b{font-size:.9062rem;font-weight:600;color:var(--text)}
-.calc2__txt span{font-size:.8125rem;color:var(--text-dim);line-height:1.5}
-.calc2__amt{font-family:var(--font-mono);font-size:.875rem;color:var(--text);white-space:nowrap;padding-top:1px}
+.calc2__txt b{font-size:1.0625rem;font-weight:650;color:var(--text);line-height:1.35}
+.calc2__txt span{font-size:.9375rem;color:rgba(var(--text-rgb),.78);line-height:1.55}
+.calc2__amt{font-family:var(--font-mono);font-size:1.0625rem;font-weight:600;color:var(--text);white-space:nowrap;padding-top:1px}
 .calc2__info{width:20px;height:20px;flex:none;border-radius:50%;border:1px solid var(--hair-3);background:transparent;
   color:var(--text-faint);font-size:.6875rem;line-height:1;cursor:pointer;transition:border-color .2s,color .2s}
 .calc2__info:hover{border-color:var(--accent);color:var(--accent)}
@@ -1287,7 +1292,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="24" r="8"/><path d="M24 24h18M36 24v7M42 24v5"/><circle cx="16" cy="24" r="2.5"/></svg></span><h3>Недвижимость · агентства</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c6.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Недвижимость · агентства</h3></div>
         <p class="case-line case-line--was"><b>Было</b><span>заявки с разных площадок и соцсетей теряются, агент вручную сверяет, кто уже смотрел объект.</span></p>
         <p class="case-line case-line--now"><b>Стало</b><span>бот квалифицирует лида, подбирает подходящие объекты и сразу записывает на просмотр.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/realty-landing.html" target="_blank" rel="noopener"><i></i>Лендинг с квизом и ипотекой</a></div>
@@ -1303,7 +1308,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="5"/><path d="M7 19h34M16 6v8M32 6v8"/><path d="M17 30l5 5 9-10"/></svg></span><h3>Эксперт · частная практика</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c8.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Эксперт · частная практика</h3></div>
         <p class="case-line case-line--was"><b>Было</b><span>заявки перемешаны с личной перепиской, нет истории обращений и статуса каждой.</span></p>
         <p class="case-line case-line--now"><b>Стало</b><span>бот уточняет запрос, считает стоимость и сразу уведомляет специалиста.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/expert-landing.html?v=base" target="_blank" rel="noopener"><i></i>Лендинг Базовый</a><a class="case-tag" href="demo/expert-landing.html?v=pro" target="_blank" rel="noopener"><i></i>Лендинг PRO</a></div>
@@ -1539,7 +1544,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="footer-bottom">
       <span>© 2026 METRAWEN</span>
       <span class="legal-links"><a href="/ru/privacy.html">Конфиденциальность</a><a href="/ru/terms.html">Условия</a></span>
-      <span>Прототип, русская версия</span>
     </div>
   </div>
 </footer>
@@ -1944,14 +1948,18 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
         popBody(o) + '</label>';
     }
 
+    var CAT_ICON={"site": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"3\"/><path d=\"M3 9h18M8 14h8M8 17h5\"/>", "bots": "<rect x=\"4\" y=\"8\" width=\"16\" height=\"11\" rx=\"4\"/><path d=\"M12 8V4.5M9 13h.01M15 13h.01M9.5 16h5\"/>", "sales": "<path d=\"M4 19V5M4 19h16\"/><path d=\"M8 15l4-4 3 3 5-6\"/>", "promo": "<path d=\"M4 10v4h3l8 4V6L7 10z\"/><path d=\"M18.5 9.5a3.5 3.5 0 010 5\"/>", "widgets": "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"2\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"2\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"2\"/><path d=\"M16.5 13v7M13 16.5h7\"/>", "month": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"3\"/><path d=\"M4 10h16M9 3v4M15 3v4M9 15h6\"/>", "terms": "<path d=\"M5 7h9M18 7h1M5 17h1M10 17h9\"/><circle cx=\"16\" cy=\"7\" r=\"2\"/><circle cx=\"8\" cy=\"17\" r=\"2\"/>"};
+    function catHead(id,nm,note){
+      return '<div class="calc2__cat-h"><span class="calc2__ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(CAT_ICON[id]||'')+'</svg></span><div class="calc2__ct"><b>'+esc(nm)+'</b><span>'+esc(note)+'</span></div></div>';
+    }
     function render(){
       var html = '';
       CATS.forEach(function(c){
-        html += '<div class="calc2__cat"><div class="calc2__cat-h"><b>' + esc(c.nm) + '</b><span>' + esc(c.note) + '</span></div>' +
+        html += '<div class="calc2__cat">' + catHead(c.id, c.nm, c.note) +
                 '<div class="calc2__list">' + c.items.map(function(o){ return optHTML('checkbox','add',o,''); }).join('') + '</div></div>';
       });
 
-      html += '<div class="calc2__cat"><div class="calc2__cat-h"><b>Ежемесячно</b><span>Считается отдельной строкой, не входит в разовую сумму</span></div><div class="calc2__list">';
+      html += '<div class="calc2__cat">' + catHead('month','Ежемесячно','Считается отдельной строкой, не входит в разовую сумму') + '<div class="calc2__list">';
       html += CONTENT.map(function(c){
         return '<div class="calc2__row" data-cid="' + c.id + '">' +
           '<span class="calc2__txt"><b>' + esc(c.nm) + '</b><span>' + esc(c.sol) + ' · ' + money(c.rub) + ' за штуку</span></span>' +
@@ -1965,7 +1973,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       html += MONTHLY.map(function(o){ return optHTML('checkbox','mon',o,' / мес'); }).join('');
       html += '</div></div>';
 
-      html += '<div class="calc2__cat"><div class="calc2__cat-h"><b>Условия</b><span>Влияют только на разовые работы, не на подписки</span></div>' +
+      html += '<div class="calc2__cat">' + catHead('terms','Условия','Влияют только на разовые работы, не на подписки') + '' +
               '<div class="calc2__list">' + CONDS.map(function(o){ return optHTML('checkbox','cond',o,''); }).join('') + '</div></div>';
 
       main.innerHTML = html;
