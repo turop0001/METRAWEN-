@@ -881,6 +881,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .industry-card__ill{flex:none;width:76px;height:76px;border-radius:20px;display:grid;place-items:center;color:var(--accent-hi);
   border:1px solid var(--hair-2);background:radial-gradient(circle at 30% 25%,rgba(var(--accent-rgb),.22),rgba(var(--accent-rgb),.04) 62%),rgba(255,255,255,.015);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:transform .4s var(--ease),border-color .3s var(--ease)}
+.industry-card__ill img{width:100%;height:100%;object-fit:cover;display:block}
+.industry-card__ill{overflow:hidden}
 .industry-card__ill svg{width:46px;height:46px;stroke-width:1.4}
 .industry-card__inner:hover .industry-card__ill{transform:translateY(-2px) rotate(-3deg);border-color:var(--accent)}
 @media (max-width:640px){.industry-card__ill{width:52px;height:52px;border-radius:15px}.industry-card__ill svg{width:30px;height:30px}}
@@ -1245,7 +1247,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="industries-grid">
       <div class="industry-card rv" id="cases-crm">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 31a16 16 0 0 1 32 0z"/><path d="M5 31h38v5H5z"/><path d="M24 15v16M16 19v12M32 19v12" stroke-width="1.3"/></svg></span><h3>Renovation studio · contractors</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c1.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Renovation studio · contractors</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>leads, measurements and estimates are scattered across messengers and spreadsheets, and some clients are forgotten after the quote.</span></p>
         <p class="case-line case-line--now"><b>Now</b><span>a pipeline from lead to payment on one screen, estimate and contract from templates, and the manager gets a task when an estimate stalls.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/crm-renovation.html" target="_blank" rel="noopener"><i></i>CRM demo: renovation</a></div>
@@ -1253,7 +1255,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8c-4 0-7 4-6 10 1 5 3 9 4 14 1 5 3 8 5 8 3 0 2-9 8-9s5 9 8 9c2 0 4-3 5-8 1-5 3-9 4-14 1-6-2-10-6-10-4 0-6 2-11 2s-7-2-11-2z"/></svg></span><h3>Clinic · dental practice</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c2.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Clinic · dental practice</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>bookings live in a journal and messengers, patients do not return for check-ups, and visit history is hard to find.</span></p>
         <p class="case-line case-line--now"><b>Now</b><span>a patient card with visit history, booking reminders and check-up invitations created automatically.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/crm-clinic.html" target="_blank" rel="noopener"><i></i>CRM demo: clinic</a></div>
@@ -1261,7 +1263,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 24l9-5 9 5v10l-9 5-9-5z"/><path d="M5 24l9 5 9-5M14 29v10"/><path d="M25 14l9-5 9 5v10l-9 5-9-5z"/><path d="M25 14l9 5 9-5M34 19v10"/></svg></span><h3>Wholesale · distribution</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c3.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Wholesale · distribution</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>orders, prices and shipments live in different spreadsheets, and receivables are counted by hand.</span></p>
         <p class="case-line case-line--now"><b>Now</b><span>quotes from the price list, shipment and payment status for every order, revenue by manager and a signal for overdue payments.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/crm-wholesale.html" target="_blank" rel="noopener"><i></i>CRM demo: wholesale</a></div>
@@ -1269,7 +1271,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-13-11-13-21a13 13 0 0 1 26 0c0 10-13 21-13 21z"/><path d="M18 24l6-5 6 5v5h-12z"/></svg></span><h3>Real estate agency · listings and viewings</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c4.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Real estate agency · listings and viewings</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>clients, listings and viewings are scattered across chats, and nobody knows who was sent what.</span></p>
         <p class="case-line case-line--now"><b>Now</b><span>a lead from the bot lands in the card at once, with a listing shortlist, viewings with reminders, and deposit and commission in the deal record.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/crm-realty.html" target="_blank" rel="noopener"><i></i>CRM demo: real estate</a></div>
@@ -1277,7 +1279,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h26v9a12 12 0 0 1-12 12h-2A12 12 0 0 1 9 27z"/><path d="M35 21h3a5 5 0 0 1 0 10h-4"/><path d="M16 6c-2 2 2 3 0 6M23 6c-2 2 2 3 0 6M30 6c-2 2 2 3 0 6" stroke-width="1.3"/></svg></span><h3>Cafés and restaurants</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c5.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Cafés and restaurants</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>reservations and menu questions come in all mixed up through DMs and phone calls, and tables get double-booked or lost.</span></p>
         <p class="case-line case-line--now"><b>After</b><span>the bot takes reservations, answers questions about the menu and specials, and confirms the table instantly, any time of day.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/cafe-bot.html" target="_blank" rel="noopener"><i></i>Open the reservation bot demo</a></div>
@@ -1293,7 +1295,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="35" r="5"/><circle cx="35" cy="35" r="5"/><path d="M17 31L36 8M31 31L12 8"/></svg></span><h3>Beauty salon · barbershop</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c7.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Beauty salon · barbershop</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>clients DM at night, bookings are kept in a notebook, and some people are lost before morning.</span></p>
         <p class="case-line case-line--now"><b>After</b><span>the bot runs the conversation itself: service, stylist, time, and the confirmation arrives instantly.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/lume-bot.html" target="_blank" rel="noopener"><i></i>Booking bot</a><a class="case-tag" href="demo/lume-landing.html?v=base" target="_blank" rel="noopener"><i></i>Basic landing page</a><a class="case-tag" href="demo/lume-landing.html?v=pro" target="_blank" rel="noopener"><i></i>PRO landing page</a></div>
@@ -1309,7 +1311,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14h22v16H6z"/><path d="M28 20h8l6 6v4H28z"/><circle cx="14" cy="34" r="4"/><circle cx="35" cy="34" r="4"/><path d="M2 20h6M0 25h5" stroke-width="1.3"/></svg></span><h3>Delivery · local services</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c9.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Delivery · local services</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>orders are taken by phone, and at peak hours the manager physically can't keep up.</span></p>
         <p class="case-line case-line--now"><b>After</b><span>the bot takes the order, calculates the total and confirms the address around the clock, with no waiting on the line.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/wokroll-bot.html" target="_blank" rel="noopener"><i></i>Open the bot demo</a></div>
@@ -1317,7 +1319,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 25L24 6h17v17L23 41z"/><circle cx="33" cy="15" r="2.5"/><path d="M17 31l7-7" stroke-width="1.3"/></svg></span><h3>Online retail · marketplaces</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c10.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Online retail · marketplaces</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>competitor prices are tracked by hand in a spreadsheet, and decisions are made blind.</span></p>
         <p class="case-line case-line--now"><b>After</b><span>a dashboard collects competitor prices and positions automatically and updates on a schedule.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/price-dashboard.html" target="_blank" rel="noopener"><i></i>Demo: competitor prices</a><a class="case-tag" href="demo/content-dashboard.html" target="_blank" rel="noopener"><i></i>Demo: Instagram analytics</a><a class="case-tag" href="demo/marketplace-dashboard.html" target="_blank" rel="noopener"><i></i>Amazon &amp; Walmart dashboard</a></div>
@@ -1325,7 +1327,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v8M11 15v18M37 15v18M43 20v8M11 24h26"/></svg></span><h3>Fitness club · studio</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c11.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Fitness club · studio</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>the front desk keeps bookings in a notebook, and double-bookings and forgotten classes are common.</span></p>
         <p class="case-line case-line--now"><b>After</b><span>the bot shows the schedule and open spots and sends class reminders on its own.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/fitness-bot.html" target="_blank" rel="noopener"><i></i>Bot with memberships</a></div>
@@ -1333,7 +1335,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="industry-card rv">
         <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l21-10 21 10-21 10z"/><path d="M13 24v9c0 3 5 6 11 6s11-3 11-6v-9"/><path d="M45 19v12" stroke-width="1.3"/></svg></span><h3>Online school · courses</h3></div>
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/c12.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Online school · courses</h3></div>
         <p class="case-line case-line--was"><b>Before</b><span>questions about courses and payment go to personal DMs, and replies take hours.</span></p>
         <p class="case-line case-line--now"><b>After</b><span>the bot answers common questions, collects the application and passes it to a manager.</span></p>
         <div class="case-tags"><a class="case-tag" href="demo/school-landing.html" target="_blank" rel="noopener"><i></i>Landing page with quiz</a><a class="case-tag" href="demo/school-bot.html" target="_blank" rel="noopener"><i></i>Student bot</a></div>
