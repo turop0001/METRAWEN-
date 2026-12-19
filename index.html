@@ -404,6 +404,17 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .dir-card:hover{background:#1B1712;border-color:var(--accent);transform:translateY(-6px);
   box-shadow:0 28px 48px -18px rgba(0,0,0,.65),0 0 0 1px rgba(var(--accent-rgb),.25) inset}
 .dir-card__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+/* illustrations in direction / reasons cards */
+.dir-card__ill{width:92px;height:92px;flex:none;margin:-10px 0 -8px -8px;transition:transform .4s var(--ease)}
+.dir-card__ill img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:lighten}
+.dir-card:hover .dir-card__ill{transform:scale(1.08) rotate(-2deg)}
+.dir4__card{position:relative}
+.dir4__ill{position:absolute;top:10px;right:10px;width:72px;height:72px;pointer-events:none;opacity:.55;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.dir4__ill img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:lighten}
+.dir4__card.on .dir4__ill{opacity:1;transform:scale(1.06)}
+.dir4__card .dir4__tag{padding-right:78px}
+@media(max-width:520px){.dir4__ill{width:56px;height:56px}.dir4__card .dir4__tag{padding-right:60px}}
 .dir-card__icon{width:46px;height:46px;border-radius:12px;background:rgba(var(--accent-rgb),.14);color:var(--accent-hi);
   display:flex;align-items:center;justify-content:center;flex:none;transition:background .3s var(--ease),transform .3s var(--ease),color .3s var(--ease)}
 .dir-card__icon svg{width:22px;height:22px}
@@ -1036,6 +1047,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="lede rv" style="max-width:none">An AI employee or a whole AI team takes over a real share of daily work, from finding customers to reporting.</p>
     </div>
 
+    <figure class="vband rv" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/crm.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Everything in one clear picture</b><span>Replies, data and reports stop living in five places and show up where you can use them.</span></figcaption></figure>
+
     <div class="compare-wrap">
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 
@@ -1118,9 +1131,9 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
           <p class="lede rv">Several AI employees work in parallel: they find customers and reach out first, run follow-ups and upsells, answer inquiries and update the CRM, and compile reports. Anything outside the rules goes to a person with full context.</p>
           <ol class="steps" id="sys-steps">
             <li data-s="0"><span class="ix">01</span><div><span class="dir-tag">Lead generation</span><h3>Find customers and reach out first</h3><p>They find prospects that match your criteria and make first contact, with no manual searching or cold messaging.</p></div></li>
-            <li data-s="1"><span class="ix">02</span><div><span class="dir-tag">Sales</span><h3>Run follow-ups and upsells</h3><p>They segment your customer base, write messages, send them on schedule and remind customers to reorder, with no manual work every week.</p></div></li>
-            <li data-s="2"><span class="ix">03</span><div><span class="dir-tag">Customer service</span><h3>Handle inquiries and respond</h3><p>WhatsApp, Telegram, LINE, email, website form, phone: one inbox instead of five windows. They understand the request and act on it: book, place the order or update the CRM record.</p></div></li>
-            <li data-s="3"><span class="ix">04</span><div><span class="dir-tag">Operations</span><h3>Prepare documents and compile reports</h3><p>They prepare invoices or confirmations, send payment reminders and compile the day's numbers every evening, with no one involved.</p></div></li>
+            <li data-s="1"><span class="ix">02</span><div><span class="dir-tag">Sales</span><h3>Run follow-ups and upsells</h3><p>They segment your base, write the messages, send them on schedule and remind customers to reorder.</p></div></li>
+            <li data-s="2"><span class="ix">03</span><div><span class="dir-tag">Customer service</span><h3>Handle inquiries and respond</h3><p>One inbox instead of five windows: they understand the request and act, from a booking to a CRM update.</p></div></li>
+            <li data-s="3"><span class="ix">04</span><div><span class="dir-tag">Operations</span><h3>Prepare documents and compile reports</h3><p>They prepare invoices, send payment reminders and compile the day's numbers every evening.</p></div></li>
           </ol>
         </div>
 
@@ -1128,19 +1141,23 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
           <p class="dir4__lead">Why an AI employee instead of another person on staff</p>
           <div class="dir4" id="dir4">
             <div class="dir4__card" data-n="0">
+              <span class="dir4__ill" aria-hidden="true"><img src="/img/v-night.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span>
               <span class="dir4__tag">24/7 · 365</span>
               <p>They work nights, weekends and holidays: a customer in another time zone gets an answer right away, not on Monday morning.</p>
             </div>
             <div class="dir4__card" data-n="1">
+              <span class="dir4__ill" aria-hidden="true"><img src="/img/a-now.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span>
               <span class="dir4__tag">Seconds, not hours</span>
               <p>They reply within seconds on any channel, while the lead is still warm and before the customer goes to whoever answered first.</p>
               <p class="dir4__mini"><span>Intake</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Understanding</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Action</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Result</span></p>
             </div>
             <div class="dir4__card" data-n="2">
+              <span class="dir4__ill" aria-hidden="true"><img src="/img/i-depts.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span>
               <span class="dir4__tag">Scale without hiring</span>
               <p>Ten requests or a thousand in peak season: the workload grows, your headcount and payroll stay the same.</p>
             </div>
             <div class="dir4__card" data-n="3">
+              <span class="dir4__ill" aria-hidden="true"><img src="/img/v-tune.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span>
               <span class="dir4__tag">Consistent quality</span>
               <p>They don't burn out, forget procedures or leave with the know-how: the rules are set once and work the same way every day.</p>
             </div>
@@ -1163,6 +1180,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   </div>
 
   <div class="wrap">
+    <figure class="vband rv vband--r" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/data.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Hours you free up become growth</b><span>Time that used to go on routine goes to customers, offers and new directions.</span></figcaption></figure>
     <div class="growth-chain rv">
       <p class="growth-chain__lead">The hours you free up aren't downtime, they're a resource: time goes into growth instead of routine. Here's how that adds up:</p>
       <div class="growth-chain__row">
@@ -1207,7 +1225,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="dir-grid">
       <div class="dir-card rv">
         <div class="dir-card__top">
-          <div class="dir-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4.5l1.5 3h6l1.5-3H21M3 12v6a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-6M3 12l2.6-6.5A1 1 0 0 1 6.5 5h11a1 1 0 0 1 .93.63L21 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="dir-card__ill" aria-hidden="true"><img src="/img/i-plug.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
           <span class="tag">LINE / WhatsApp / Telegram / website</span>
         </div>
         <h3>Intake from every channel</h3>
@@ -1215,7 +1233,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="dir-card rv">
         <div class="dir-card__top">
-          <div class="dir-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="M20 20l-4.4-4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="11" cy="11" r="2.2" fill="currentColor"/></svg></div>
+          <div class="dir-card__ill" aria-hidden="true"><img src="/img/a-who.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
           <span class="tag">Prospecting and lead generation</span>
         </div>
         <h3>Finding and winning customers</h3>
@@ -1223,7 +1241,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="dir-card rv">
         <div class="dir-card__top">
-          <div class="dir-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8A2.5 2.5 0 0 1 17.5 16H10l-4.5 4v-4H6.5A2.5 2.5 0 0 1 4 13.5v-8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.6 8.7a2.4 2.4 0 1 1 3.4 2.18c-.7.34-1 .74-1 1.32" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="14.7" r=".2" fill="currentColor" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <div class="dir-card__ill" aria-hidden="true"><img src="/img/a-ai.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
           <span class="tag">FAQs</span>
         </div>
         <h3>Answers to common questions</h3>
@@ -1231,7 +1249,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="dir-card rv">
         <div class="dir-card__top">
-          <div class="dir-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3h9.4L19 6.1V20a1 1 0 0 1-1 1H6.5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12h6M9 15.5h6M9 8.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <div class="dir-card__ill" aria-hidden="true"><img src="/img/i-report.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
           <span class="tag">Documents and reporting</span>
         </div>
         <h3>Documents, invoices and reporting</h3>
@@ -1239,7 +1257,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="dir-card rv">
         <div class="dir-card__top">
-          <div class="dir-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19h16M4 19V7l6-4 6 4v12M9 19v-6h4v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11h.01M14 11h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <div class="dir-card__ill" aria-hidden="true"><img src="/img/i-grow.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
           <span class="tag">Marketing / Sales</span>
         </div>
         <h3>Deal management and upsells</h3>
@@ -1247,7 +1265,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <div class="dir-card rv">
         <div class="dir-card__top">
-          <div class="dir-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 20.5c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14.5 9.5l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="dir-card__ill" aria-hidden="true"><img src="/img/h2.webp" width="320" height="320" loading="lazy" decoding="async" alt=""></div>
           <span class="tag">Team / Operations</span>
         </div>
         <h3>Internal operations and escalation</h3>
