@@ -27,7 +27,7 @@
       var on = m ? SET[m] : [role];
       [tl, ln].forEach(function(g){ g.forEach(function(x){ x.classList.toggle('on', on.indexOf(+x.dataset.i) > -1); }); });
       o.dataset.m = m; tb.forEach(function(x,i){ x.setAttribute('aria-pressed', String(i === m)); });
-      core.textContent = M[m].c; p.textContent = M[m].x; a.href = M[m].u; a.firstChild.textContent = M[m].p;
+      core.textContent = M[m].c; p.textContent = M[m].x; a.href = M[m].u;
     }
     tb.forEach(function(x,i){ x.addEventListener('click', function(){ auto = false; m = i; paint(); }); });
     tl.forEach(function(x){ x.addEventListener('mouseenter', function(){ if(m === 0){ role = +x.dataset.i; paint(); } }); });
@@ -41,6 +41,24 @@
       if(k === 0 || k === 4){ m = k ? 0 : 2; role = 1; } else if(k < 8 && k > 4) role = [1,4,0,3][k - 4]; else if(k === 8) m = 1; else return;
       paint();
     }, 1500);
+  });
+
+  /* примеры: стрелки по бокам, на узких экранах под карточками */
+  $$('.demos__row').forEach(function(row){
+    var ru = document.documentElement.lang === 'ru', box = document.createElement('div'); box.className = 'demos__rail';
+    row.parentNode.insertBefore(box, row); box.appendChild(row);
+    var mk = function(dir, label, d){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'demos__nav demos__nav--' + (dir < 0 ? 'prev' : 'next'); b.setAttribute('aria-label', label);
+      b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>';
+      b.addEventListener('click', function(){
+        var c = row.children, step = c[1].offsetLeft - c[0].offsetLeft, n = Math.max(1, Math.floor((row.clientWidth + 20) / step));
+        row.scrollBy({left: dir * step * n, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+      });
+      box.appendChild(b); return b;
+    };
+    var prev = mk(-1, ru ? 'Предыдущие примеры' : 'Previous examples', 'M15 5l-7 7 7 7'), next = mk(1, ru ? 'Следующие примеры' : 'Next examples', 'M9 5l7 7-7 7');
+    var upd = function(){ var max = row.scrollWidth - row.clientWidth; box.classList.toggle('is-fit', max < 8); prev.disabled = row.scrollLeft < 8; next.disabled = row.scrollLeft > max - 8; };
+    row.addEventListener('scroll', upd, {passive:true}); window.addEventListener('resize', upd); window.addEventListener('load', upd); upd();
   });
 
   /* видео: файл загружается только после нажатия */
