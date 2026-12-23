@@ -10,13 +10,24 @@
     if(window.mwOpenChat) window.mwOpenChat(q.getAttribute('data-ask') || '');
   }, true);
 
-  /* сменяющиеся экраны */
+  /* сменяющиеся экраны: листаются сами, после нажатия на вкладку ждут 9 секунд и продолжают */
   $$('.stack').forEach(function(s){
-    var a = $$('.stack__v a', s), b = $$('.stack__t button', s), i = 0, t;
-    function go(n){ i = n; a.forEach(function(x,k){ x.classList.toggle('on', k === n); x.tabIndex = k === n ? 0 : -1; x.setAttribute('aria-hidden', k === n ? 'false' : 'true'); }); b.forEach(function(x,k){ x.setAttribute('aria-pressed', String(k === n)); }); }
-    b.forEach(function(x,k){ x.addEventListener('click', function(){ clearInterval(t); go(k); }); });
-    go(0);
-    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){ t = setInterval(function(){ if(!document.hidden && !s.matches(':hover')) go((i + 1) % a.length); }, 4200); }
+    var v = s.querySelector('.stack__v'), a = $$('a', v), b = $$('.stack__t button', s), i = 0, t, seen = true, STEP = 3800;
+    var auto = a.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var bar = document.createElement('i'); bar.className = 'stack__bar'; bar.setAttribute('aria-hidden', 'true'); if(auto) v.appendChild(bar);
+    function go(n){
+      a.forEach(function(x,k){ x.classList.toggle('was', k === i && k !== n); x.classList.toggle('on', k === n); x.tabIndex = k === n ? 0 : -1; x.setAttribute('aria-hidden', k === n ? 'false' : 'true'); });
+      b.forEach(function(x,k){ x.setAttribute('aria-pressed', String(k === n)); }); i = n;
+      var nx = a[(n + 1) % a.length].querySelector('img'); if(nx) nx.loading = 'eager';
+    }
+    function plan(ms){
+      clearTimeout(t); if(!auto) return;
+      bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = 'stb ' + ms + 'ms linear both';
+      t = setTimeout(function(){ if(!document.hidden && seen && !s.contains(document.activeElement && document.activeElement.matches(':focus-visible') ? document.activeElement : null)) go((i + 1) % a.length); plan(STEP); }, ms);
+    }
+    b.forEach(function(x,k){ x.addEventListener('click', function(){ go(k); plan(9000); }); });
+    if(window.IntersectionObserver) new IntersectionObserver(function(e){ seen = e[0].isIntersecting; }).observe(v);
+    go(0); plan(STEP);
   });
 
   /* первый экран: сотрудник -> отдел -> система */
@@ -42,6 +53,23 @@
       paint();
     }, 1500);
   });
+
+  /* роли AI-сотрудников: вкладки */
+  (function(){
+    var w = document.getElementById('wf'); if(!w) return;
+    var t = $$('[role=tab]', w), p = $$('[role=tabpanel]', w);
+    function pick(i, f){ t.forEach(function(x, k){ x.setAttribute('aria-selected', String(k === i)); x.tabIndex = k === i ? 0 : -1; p[k].hidden = k !== i; }); if(f) t[i].focus(); }
+    t.forEach(function(x, i){
+      x.addEventListener('click', function(){ pick(i); });
+      x.addEventListener('keydown', function(e){ var d = {ArrowDown:1, ArrowRight:1, ArrowUp:-1, ArrowLeft:-1}[e.key]; if(d){ e.preventDefault(); pick((i + d + t.length) % t.length, true); } });
+    });
+  })();
+  /* рабочий день: задачи появляются по ходу дня, когда блок виден */
+  (function(){
+    var d = document.getElementById('wd'); if(!d || !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    d.classList.add('is-wait');
+    new IntersectionObserver(function(e, o){ if(e[0].isIntersecting){ d.classList.remove('is-wait'); d.classList.add('is-go'); o.disconnect(); } }, {threshold:.3}).observe(d);
+  })();
 
   /* примеры: стрелки по бокам, на узких экранах под карточками */
   $$('.demos__row').forEach(function(row){
