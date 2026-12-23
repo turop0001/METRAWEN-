@@ -840,6 +840,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .hero-c .legal .lede{max-width:60ch}
 </style>
 <style id="mw-fcenter">.footer-bottom{justify-content:center!important;text-align:center;gap:10px 28px!important}.footer-bottom .legal-links{justify-content:center}</style>
+<link rel="stylesheet" href="/boost.css">
 </head>
 <body>
 
@@ -864,9 +865,9 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <div class="navitem">
         <a href="digital.html">Digital-услуги <svg viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="dropdown">
-          <a href="digital.html#svc-sites">Сайты и лендинги</a>
-          <a href="digital.html#svc-bots">Telegram / LINE / WhatsApp боты</a>
-          <a href="digital.html#svc-crm">Персональные CRM-системы</a>
+          <a href="website.html">Сайты и лендинги</a>
+          <a href="chatbot.html">Telegram / LINE / WhatsApp боты</a>
+          <a href="crm.html">Персональные CRM-системы</a>
           <a href="digital.html#svc-data">Дашборды и аналитика</a>
           <a href="digital.html#cases">Примеры применений</a>
           <a href="digital.html#calculator">Калькулятор стоимости</a>
@@ -876,7 +877,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <a href="index.html#s-sys">Как мы работаем</a>
       <a href="about.html">О компании</a>
     </nav>
-    <a class="btn btn--sm btn--shine" href="index.html#open-booking">Бесплатная сессия</a>
+    <a class="btn btn--sm btn--shine" href="index.html#open-booking">Бесплатный разбор</a>
     <a class="lang-sw" href="/ai-pro.html" hreflang="en" lang="en" title="English version">EN</a>
     <button class="mnav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav-panel">
       <span></span><span></span><span></span>
@@ -897,7 +898,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <a href="about.html">О компании</a>
   </nav>
   <a class="lang-sw" href="/ai-pro.html" hreflang="en" lang="en" title="English version">EN</a>
-  <a class="btn btn--lg" href="index.html#open-booking" style="width:100%;justify-content:center">Бесплатная сессия</a>
+  <a class="btn btn--lg" href="index.html#open-booking" style="width:100%;justify-content:center">Бесплатный разбор</a>
 </div>
 
 <main>
@@ -1049,7 +1050,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <div class="stat-row">
       <div class="stat-row__item rv"><span class="stat-row__num">2-4</span><span class="stat-row__label">роли работают параллельно как единый AI-отдел</span></div>
       <div class="stat-row__item rv"><span class="stat-row__num">40-80 ч</span><span class="stat-row__label">потенциальной экономии времени команды в месяц</span></div>
-      <div class="stat-row__item rv"><span class="stat-row__num">до 20-30%</span><span class="stat-row__label">рост эффективности процессов за счёт согласованной работы ролей</span></div>
+      <div class="stat-row__item rv"><span class="stat-row__num">без разрывов</span><span class="stat-row__label">роли передают друг другу клиента вместе с историей, ничего не теряется</span></div>
       <div class="stat-row__item rv"><span class="stat-row__num">4-6 нед.</span><span class="stat-row__label">типичный срок запуска AI-отдела из нескольких ролей</span></div>
     </div>
     <p class="note" style="margin-top:16px">Цифры ориентировочные: точный эффект зависит от количества ролей и объёма процессов.</p>
@@ -1216,7 +1217,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
         <ul>
           <li><a href="about.html">О компании</a></li>
           <li><a href="#faq">Частые вопросы</a></li>
-          <li><a href="index.html#open-booking">Бесплатная сессия</a></li>
+          <li><a href="index.html#open-booking">Бесплатный разбор</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1343,8 +1344,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
         var utm = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']
           .map(function(k){ var v = params.get(k); return v ? k + '=' + v : null; })
           .filter(Boolean).join(' ');
-        try{
-          fetch('/api/lead', {
+        var req = fetch('/api/lead', {
             method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify({
@@ -1359,12 +1359,8 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
               utm: utm
             }),
             keepalive: true
-          }).then(function(r){
-            if(!r.ok) console.error('lead: сервер вернул', r.status);
-          }).catch(function(err){ console.error('lead: отправка не прошла', err); });
-        }catch(err){ console.error('lead: отправка не прошла', err); }
-        formState.hidden = true;
-        successState.hidden = false;
+          });
+        window.mwLead(form, req, function(){ formState.hidden = true; successState.hidden = false; }, function(){ formState.hidden = false; successState.hidden = true; });
       });
     })();
   })();
@@ -1602,9 +1598,9 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     {t:'Отрасли', h:'index.html#s-industries'},
     {t:'Digital-услуги', h:'digital.html', page:'digital.html', sub:[
       ['Все digital-услуги','digital.html#services'],
-      ['Сайты и лендинги','digital.html#svc-sites'],
-      ['Чат-боты','digital.html#svc-bots'],
-      ['Персональные CRM-системы','digital.html#svc-crm'],
+      ['Сайты и лендинги','website.html'],
+      ['Чат-боты','chatbot.html'],
+      ['Персональные CRM-системы','crm.html'],
       ['Автоматизация процессов','digital.html#svc-automation'],
       ['Аналитика и дашборды','digital.html#svc-data'],
       ['Примеры применений','digital.html#cases'],
@@ -1684,6 +1680,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 })();
 </script>
 <!-- mw-shared:end -->
+<script src="/boost.js" defer></script>
 <script src="/contact-widget.js" defer></script>
 </body>
 </html>

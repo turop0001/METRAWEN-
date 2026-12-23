@@ -66,7 +66,7 @@
       '.mw-contact.open .mw-toggle .mw-lbl{display:block}' +
       '.mw-contact.open .mw-toggle .mw-cl{display:block}' +
       '@media (max-width:768px){.mw-contact .mw-toggle{height:54px;padding:4px;gap:0;max-width:62px;overflow:visible;opacity:1}.mw-contact .mw-toggle .mw-lbl{display:block;max-width:0;opacity:0;overflow:hidden;transition:max-width .35s,opacity .25s}.mw-contact .mw-toggle.exp{max-width:280px;padding:4px 18px 4px 4px;gap:10px}.mw-contact .mw-toggle.exp .mw-lbl{max-width:210px;opacity:1}.mw-contact.open .mw-toggle .mw-lbl{display:block}.mw-contact .mw-cl{display:none!important}.mw-av2,.mw-av2 img{width:44px;height:44px}}' +
-      '@media (prefers-reduced-motion:reduce){.mw-av2 i{animation:none}.mw-contact .mw-toggle{transition:none}}' +
+      '@media (max-width:768px){.mw-contact{transition:bottom .3s,opacity .25s}body.mw-cta-on .mw-contact{opacity:0;pointer-events:none}}.mw-contact{transition:bottom .3s,opacity .25s}body.mw-live-on .mw-contact{opacity:0;pointer-events:none}@media (prefers-reduced-motion:reduce){.mw-av2 i{animation:none}.mw-contact .mw-toggle{transition:none}}' +
       /* чат */
       '.mwc{position:fixed;right:16px;bottom:16px;z-index:950;width:min(370px,calc(100vw - 24px));height:min(500px,calc(100vh - 32px));display:none;flex-direction:column;background:#151411;color:#f2ede4;border:1px solid #C4A165;border-radius:18px;box-shadow:0 20px 50px -18px rgba(0,0,0,.8);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}' +
       '.mwc-h{display:flex;align-items:center;gap:11px;padding:11px 12px;background:#1d1b17;border-bottom:1px solid rgba(196,161,101,.35)}' +
@@ -293,6 +293,8 @@
       clearInterval(timer); timer = setInterval(sync, 3000);
       if (!('ontouchstart' in window)) setTimeout(function () { input.focus(); }, 50);
     }
+    /* открыть чат с готовым вопросом: отправляет сам посетитель */
+    window.mwOpenChat = function (text) { openChat(); if (text) input.value = text; setTimeout(function () { input.focus(); }, 60); };
   } catch (e) { /* ничего */ }
 })();
 

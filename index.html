@@ -875,6 +875,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .hero-c .legal .lede{max-width:60ch}
 </style>
 <style id="mw-fcenter">.footer-bottom{justify-content:center!important;text-align:center;gap:10px 28px!important}.footer-bottom .legal-links{justify-content:center}</style>
+<link rel="stylesheet" href="/boost.css">
 </head>
 <body>
 
@@ -916,9 +917,9 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <div class="navitem">
         <a href="digital.html">Digital services <svg viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="dropdown">
-          <a href="digital.html#svc-sites">Websites and landing pages</a>
-          <a href="digital.html#svc-bots">Telegram / LINE / WhatsApp bots</a>
-          <a href="digital.html#svc-crm">Custom CRM systems</a>
+          <a href="website.html">Websites and landing pages</a>
+          <a href="chatbot.html">Telegram / LINE / WhatsApp bots</a>
+          <a href="crm.html">Custom CRM systems</a>
           <a href="digital.html#svc-data">Dashboards and analytics</a>
           <a href="digital.html#cases">Use-case examples</a>
           <a href="digital.html#calculator">Price calculator</a>
@@ -927,7 +928,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <a href="#s-sys">How we work</a><a href="about.html">About</a>
     </nav>
-    <button class="btn btn--sm btn--shine" data-open-modal="booking">Free session</button>
+    <button class="btn btn--sm btn--shine" data-open-modal="booking">Free review</button>
     <a class="lang-sw" href="/ru/" hreflang="ru" lang="ru" title="Русская версия">RU</a>
     <button class="mnav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav-panel">
       <span></span><span></span><span></span>
@@ -944,28 +945,59 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <a href="about.html">About</a>
   </nav>
   <a class="lang-sw" href="/ru/" hreflang="ru" lang="ru" title="Русская версия">RU</a>
-  <button class="btn btn--lg" data-open-modal="booking" style="width:100%;justify-content:center">Free session</button>
+  <button class="btn btn--lg" data-open-modal="booking" style="width:100%;justify-content:center">Free review</button>
 </div>
 
 <main>
 
 <!-- ========== 01 · HERO — sonar ground, centered ========== -->
-<section class="hero" aria-labelledby="h-hero">
+<section class="hero hero--live" aria-labelledby="h-hero">
   <div class="hero__canvas" aria-hidden="true"><canvas id="sonar"></canvas></div>
   <div class="hero__wash" aria-hidden="true"></div>
 
-  <div class="hero__in">
-    <p class="eyebrow rv">AI employees and AI departments for business</p>
-    <h1 id="h-hero" class="rv">We automate the routine work in your business <em>so you can focus on growth.</em></h1>
-    <p class="lede hero__lede rv">AI employees and AI teams take over inquiries, sales, lead generation, marketing, support and reporting, from first contact to result. You make the key decisions. AI does the work.</p>
+  <div class="hero__in"><div>
+    <p class="eyebrow rv">AI employees, departments and systems</p>
+    <h1 id="h-hero" class="rv">We automate the routine work in your business <em>so you can focus on growth</em></h1>
+    <p class="lede hero__lede rv">We build AI employees, whole AI departments and systems that run lead generation, sales, marketing, support, documents and reporting. You make the key decisions, AI does the work.</p>
     <div class="hero__actions rv">
-      <button class="btn btn--lg" data-open-modal="booking">Book a free strategy session
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
-      <a class="btn-quiet" href="#s-day">See how it works</a>
+      <button class="btn btn--lg" data-open-modal="booking">Get a free process review<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <a class="btn-quiet" href="#film" data-film>Watch the video, 60 seconds</a>
     </div>
-    <p class="hero__micro rv"><span>15 minutes</span><span>a review of your processes</span><span>no sales pitch</span></p>
+    <ul class="facts rv"><li><b>6 areas</b>from first contact to report</li><li><b>from $1,490</b>for one AI employee</li><li><b>2-3 weeks</b>typical launch time</li></ul><p class="newc rv"><b>20% off</b>the first project for new clients</p>
+  </div>
+    <div class="os rv" data-m="2" data-os='[{"c": "1 role", "x": "Covers one role completely: pick the most painful routine and start there.", "p": "from $1,490", "u": "ai-starter.html"}, {"c": "3 roles", "x": "Several roles work together and hand the client over with full history.", "p": "from $3,900", "u": "ai-pro.html"}, {"c": "System", "x": "Departments, CRM, documents and reports in one system built for your business.", "p": "from $10,000", "u": "ai-custom.html"}]'>
+      <div class="os__tabs" role="group" aria-label="What you can automate: from one role to a whole system"><button type="button" aria-pressed="false">AI employee</button><button type="button" aria-pressed="false">AI department</button><button type="button" aria-pressed="true">AI system</button></div>
+      <div class="os__b"><svg class="os__l" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true"><path d="M300 210 C230 210 200 70 130 70" pathLength="100" data-i="0"/><path d="M300 210 C230 210 200 210 130 210" pathLength="100" data-i="1"/><path d="M300 210 C230 210 200 350 130 350" pathLength="100" data-i="2"/><path d="M300 210 C370 210 400 70 470 70" pathLength="100" data-i="3"/><path d="M300 210 C370 210 400 210 470 210" pathLength="100" data-i="4"/><path d="M300 210 C370 210 400 350 470 350" pathLength="100" data-i="5"/></svg>
+        <div class="os__c"><span class="os__t" data-i="0"><img src="/img/os/g-funnel.webp" width="192" height="192" alt="" decoding="async"><b>Lead gen</b><small>reaches out first</small></span><span class="os__t" data-i="1"><img src="/img/os/g-handshake.webp" width="192" height="192" alt="" decoding="async"><b>Sales</b><small>runs the deal</small></span><span class="os__t" data-i="2"><img src="/img/os/g-megaphone.webp" width="192" height="192" alt="" decoding="async"><b>Marketing</b><small>prepares content</small></span></div>
+        <div class="os__core"><img src="/img/os/a-ai.webp" width="256" height="256" alt=""><b>System</b></div>
+        <div class="os__c"><span class="os__t" data-i="3"><img src="/img/os/g-lifebuoy.webp" width="192" height="192" alt="" decoding="async"><b>Support</b><small>replies 24/7</small></span><span class="os__t" data-i="4"><img src="/img/os/g-doc.webp" width="192" height="192" alt="" decoding="async"><b>Documents</b><small>invoices, payments</small></span><span class="os__t" data-i="5"><img src="/img/os/g-chart.webp" width="192" height="192" alt="" decoding="async"><b>Analytics</b><small>daily report</small></span></div></div>
+      <div class="os__f" aria-live="off"><p>Departments, CRM, documents and reports in one system built for your business.</p><a href="ai-custom.html"><b>from $10,000</b><span>Learn more</span></a></div>
+    </div>
   </div>
 </section>
+
+
+<section class="film" id="film" aria-labelledby="h-film"><div class="wrap">
+  <div class="film__v" data-hd="/video/intro-en-1080.mp4" data-sd="/video/intro-en-720.mp4" data-cc="/video/intro-en.vtt"><img src="/video/intro-en.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <button class="film__p" type="button"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></i><span><b id="h-film">METRAWEN in 60 seconds</b><small>How six areas of a business come together in one system</small></span></button></div>
+</div><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "METRAWEN in 60 seconds", "description": "How six areas of a business come together in one system", "thumbnailUrl": "https://metrawen.com/video/intro-en.jpg", "uploadDate": "2026-12-23", "duration": "PT60S", "contentUrl": "https://metrawen.com/video/intro-en-1080.mp4"}</script></section>
+
+<section class="demos" id="demos" aria-labelledby="h-demos">
+  <div class="wrap">
+    <div class="demos__head"><h2 id="h-demos">Don't take our word for it, open one and try</h2><p>Working examples of our systems. Press the buttons, make a booking, move a deal.</p></div>
+    <div class="demos__row" tabindex="0" role="region" aria-labelledby="h-demos"><a class="shot" href="demo/cafe-bot.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-cafe-bot.webp" width="900" height="563" loading="lazy" decoding="async" alt="Table booking bot"></span><span class="shot__b"><b>Table booking bot</b><span>A guest books in a minute, the staff gets the request</span><em>Open the example</em></span></a><a class="shot" href="demo/crm-clinic.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-crm-clinic.webp" width="900" height="563" loading="lazy" decoding="async" alt="CRM for a clinic"></span><span class="shot__b"><b>CRM for a clinic</b><span>Bookings, treatment plans and reminders on one screen</span><em>Open the example</em></span></a><a class="shot" href="demo/realty-landing.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-realty-landing.webp" width="900" height="563" loading="lazy" decoding="async" alt="Real estate website"></span><span class="shot__b"><b>Real estate website</b><span>Home matching, mortgage and viewing requests</span><em>Open the example</em></span></a><a class="shot" href="demo/lume-bot.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-lume-bot.webp" width="900" height="563" loading="lazy" decoding="async" alt="Salon booking bot"></span><span class="shot__b"><b>Salon booking bot</b><span>Service, stylist and time with no front desk</span><em>Open the example</em></span></a><a class="shot" href="demo/marketplace-dashboard.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-marketplace-dashboard.webp" width="900" height="563" loading="lazy" decoding="async" alt="Marketplace sales"></span><span class="shot__b"><b>Marketplace sales</b><span>See what each product really earns</span><em>Open the example</em></span></a><a class="shot" href="demo/crm-renovation.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-crm-renovation.webp" width="900" height="563" loading="lazy" decoding="async" alt="CRM for a renovation studio"></span><span class="shot__b"><b>CRM for a renovation studio</b><span>From measurement to payment, no estimate gets lost</span><em>Open the example</em></span></a><a class="shot" href="demo/lume-landing.html?v=pro" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-lume-landing.webp" width="900" height="563" loading="lazy" decoding="async" alt="Beauty salon landing page"></span><span class="shot__b"><b>Beauty salon landing page</b><span>Services, prices and booking on one page</span><em>Open the example</em></span></a><a class="shot" href="demo/price-dashboard.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/en-price-dashboard.webp" width="900" height="563" loading="lazy" decoding="async" alt="Competitor prices"></span><span class="shot__b"><b>Competitor prices</b><span>Price comparison and hints on where you lose sales</span><em>Open the example</em></span></a></div>
+    <p class="demos__note">These are demos: the companies and data in them are fictional.</p>
+  </div>
+</section>
+
+<section class="sec meet" id="meet" aria-labelledby="h-meet"><div class="wrap meet__g"><div><h2 class="h2 rv" id="h-meet">Talk to an AI employee right now</h2><p class="lede rv">Nicole answers visitors of this site: she explains services, estimates costs and hands complex questions to a person. It is one of the many roles we build.</p></div>
+    <aside class="live rv" aria-label="Nicole, METRAWEN AI manager · online">
+      <div class="live__h"><span class="live__av"><img src="/chat-en.jpg" width="200" height="200" alt=""><i></i></span><div><b>Nicole</b><span>METRAWEN AI manager · online</span></div></div>
+      <div class="live__b"><p class="live__m">Hi! I'm Nicole, METRAWEN's AI manager. I answer questions, estimate costs and suggest the right setup.</p><button class="live__q" type="button" data-ask="How much does an AI employee cost for my business?">How much does an AI employee cost for my business?</button><button class="live__q" type="button" data-ask="What should we automate first?">What should we automate first?</button><button class="live__q" type="button" data-ask="I need a bot that takes inquiries">I need a bot that takes inquiries</button>
+        <button class="live__in" type="button" data-ask="">Type your own question<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <p class="live__f">This isn't a mock-up: it's the kind of AI employee we build for clients. Put it to the test.</p></div>
+    </aside>
+  </div></section>
 
 <!-- ========== industries strip — moved below hero ========== -->
 <section class="industries">
@@ -978,15 +1010,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   </div>
 </section>
 
-<!-- ========== stats strip — global AI adoption, sourced ========== -->
-<section class="stat-strip" style="padding-block:clamp(48px,6vw,72px)">
-  <div class="wrap">
-    <p class="chips__t rv" style="margin-bottom:24px">Businesses around the world already use automation</p>
-  </div>
-  <div class="marquee rv" id="statsmarquee">
-    <div class="marquee__track" id="statrow" style="--dur:56s;--dir:normal"></div>
-  </div>
-</section>
 
 <!-- ========== 02 · WHERE THE DAY GOES ========== -->
 <section class="sec stage" id="s-day" aria-labelledby="h-day">
@@ -1023,17 +1046,13 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
               <span>Highlighted in gold: repeats</span>
             </div>
           </div>
-          <div class="figs">
-            <div><b class="mono" id="f1">0</b><p>of the workday goes to repetitive tasks</p><small>estimate from process reviews</small></div>
-            <div><b class="mono" id="f2">0</b><p>tasks and requests a day go through one person</p><small>service business, average shift</small></div>
-            <div><b class="mono" id="f3">0</b><p>hours a week spent compiling reports by hand</p><small>without a single data system</small></div>
-          </div>
           <p class="note">Illustrative numbers: we calculate the real ones when we review your business.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
+
 
 <!-- ========== 06 · BEFORE / AFTER ========== -->
 <div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/chaos.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Tangled threads turning into one line"><figcaption><b>Routine becomes one clean process</b><span>Threads of tasks, reminders and chats merge into a single line that AI keeps in order.</span></figcaption></figure></div>
@@ -1046,7 +1065,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="lede rv" style="max-width:none">An AI employee or a whole AI team takes over a real share of daily work, from finding customers to reporting.</p>
     </div>
 
-    <figure class="vband rv" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/crm.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Everything in one clear picture</b><span>Replies, data and reports stop living in five places and show up where you can use them.</span></figcaption></figure>
+    <figure class="vband rv m-hide" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/crm.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Everything in one clear picture</b><span>Replies, data and reports stop living in five places and show up where you can use them.</span></figcaption></figure>
 
     <div class="compare-wrap">
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -1089,33 +1108,34 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
         </div>
         <div class="compare-item">
           <b>Replies in seconds, any time of day</b>
-          <span>The AI employee responds right away, day or night, weekends included, which typically means up to 30% fewer leads lost to a slow first reply.</span>
+          <span>The AI employee replies right away: day, night and weekends. Customers have no time to leave for a faster competitor.</span>
         </div>
         <div class="compare-item">
           <b>The customer record updates itself</b>
-          <span>Every inquiry lands in the CRM without manual copying, saving an average admin 5–10 hours of data entry a month.</span>
+          <span>Every inquiry lands in the CRM on its own, with no manual copying or typos.</span>
         </div>
         <div class="compare-item">
           <b>Reminders go out on schedule</b>
-          <span>The AI employee sends visit reminders and chases unpaid invoices on time, which in practice cuts no-shows and late payments by 15–25%.</span>
+          <span>The AI employee sends visit and unpaid invoice reminders on schedule.</span>
         </div>
         <div class="compare-item">
           <b>The report is ready in real time</b>
-          <span>The day's numbers are visible immediately, decisions happen today instead of at the end of the week, and it saves hours of manual spreadsheet reconciliation every week.</span>
+          <span>The day's numbers are visible immediately, so decisions happen today, not at the end of the week.</span>
         </div>
         <div class="compare-item">
           <b>An AI employee looks for customers nonstop</b>
-          <span>Outreach runs in the background every day, not only when a manager has a spare minute, which in practice means 20–40% more leads handled per month without a new hire.</span>
+          <span>Outreach runs every day, not only when a manager has a spare minute.</span>
         </div>
         <div class="compare-item">
           <b>An AI department covers several roles at once</b>
-          <span>Sales, support and paperwork run in parallel, and a person steps in where a decision is needed, which is usually worth 1–3 full-time salaries a month.</span>
+          <span>Sales, support and paperwork run in parallel, and a person steps in where a decision is needed.</span>
         </div>
       </div>
     </div>
 
   </div>
 </section>
+
 
 <!-- ========== 03 · WHAT METRAWEN TAKES ON ========== -->
 <div class="wrap vband-wrap"><figure class="vband rv vband--r"><img src="/img/team.webp" width="1600" height="900" loading="lazy" decoding="async" alt="AI team at the desk"><figcaption><b>An AI team that works beside yours</b><span>Employees and departments plug into your channels and data instead of replacing them.</span></figcaption></figure></div>
@@ -1138,7 +1158,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
         <div>
           <p class="dir4__lead">Why an AI employee instead of another person on staff</p>
-          <div class="dir4" id="dir4">
+          <div class="dir4 m-rail" id="dir4">
             <div class="dir4__card" data-n="0">
               <span class="dir4__ill" aria-hidden="true"><img src="/img/v-night.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span>
               <span class="dir4__tag">24/7 · 365</span>
@@ -1167,11 +1187,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
             <div class="branch__c branch__c--hum"><b>A person decides</b>
               <p>Special terms, large deals, conflicts, exceptions: they reach a person already organized, with history and a proposed next step.</p></div>
           </div>
-          <div class="figs">
-            <div><b class="mono" id="g1">0</b><p>of routine tasks handled without a person</p><small>once the rules are set up</small></div>
-            <div><b class="mono" id="g2">0</b><p>seconds to the first reply, any time of day</p><small>including nights and weekends</small></div>
-            <div><b class="mono" id="g3">0</b><p>hours a week handed back to the team for work with people</p><small>illustrative estimate</small></div>
-          </div>
         </div>
       </div>
 
@@ -1180,37 +1195,384 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
   <div class="wrap">
     <figure class="vband rv vband--r" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/data.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Hours you free up become growth</b><span>Time that used to go on routine goes to customers, offers and new directions.</span></figcaption></figure>
-    <div class="growth-chain rv">
-      <p class="growth-chain__lead">The hours you free up aren't downtime, they're a resource: time goes into growth instead of routine. Here's how that adds up:</p>
-      <div class="growth-chain__row">
-        <span class="growth-chain__item">20–40 hours saved a month</span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item">70–80% of that time goes into growth</span>
-        </span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item">+20–30% process efficiency</span>
-        </span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item">+20–40% more inquiries and repeat orders</span>
-        </span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item growth-chain__item--final">15–30% profit growth</span>
-        </span>
-      </div>
-      <p class="note" style="margin-top:14px">Illustrative numbers: we calculate the real ones when we review your business.</p>
+    <div class="loss rv" id="loss" data-p='{"once": 1490, "month": 129, "ok": "AI Employee Starter pays for itself in about {n} if at least half of these customers come back.", "no": "At this volume an AI employee takes long to pay off. Start with a chatbot from $150 or an audit: we won&#39;t sell you more than you need."}'>
+      <div class="loss__l"><h3>Use your own numbers: what does a slow reply cost you?</h3><label><span>Inquiries a month<output id="o-n" for="l-n"></output></span><input type="range" id="l-n" min="10" max="1000" step="10" value="150"></label><label><span>Left without a fast reply<output id="o-m" for="l-m"></output></span><input type="range" id="l-m" min="5" max="80" step="5" value="25"></label><label><span>Of those, would have bought<output id="o-c" for="l-c"></output></span><input type="range" id="l-c" min="5" max="60" step="5" value="20"></label><label><span>Average order<output id="o-a" for="l-a"></output></span><input type="range" id="l-a" min="10" max="2000" step="10" value="150"></label></div>
+      <div class="loss__r"><p class="loss__k">Revenue you may be losing every month</p><p class="loss__v" id="l-v" aria-live="polite"></p><p class="loss__p" id="l-p"></p><p class="loss__n">Based on your numbers: inquiries × share without a fast reply × share who would buy × average order. Payback is counted on revenue if half of these customers come back.</p><button class="btn btn--lg btn--shine" data-open-modal="booking">Get a free process review<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
     </div>
-    <div class="ctaline">
-      <p>We'll review your processes and show you what can be handed to AI employees and what should stay with people.</p>
-      <button class="btn btn--lg" data-open-modal="contact">Book a free strategy session
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
-    </div>
-    <p class="note">Pricing: audit from $199, AI employee from $1,490, AI agents from $3,900, a system of several AI departments from $10,000. The exact price is set after the review, based on your tasks and scope, and comes as a separate proposal.</p>
+    <p class="note">Pricing: audit from $199, AI employee from $1,490, an AI department from $3,900, a system of several AI departments from $10,000. The exact price is set after the review, based on your tasks and scope, and comes as a separate proposal.</p>
   </div>
 </section>
+
+
+<section class="sec" id="s-formats" aria-labelledby="h-formats" style="padding-top:clamp(40px,4.5vw,72px)">
+  <div class="wrap">
+    <div class="dir-head">
+      <p class="eyebrow" style="justify-content:center">Implementation formats</p>
+      <h2 class="h2" id="h-formats" style="margin-top:20px;max-width:none">From a single AI employee to an entire department</h2>
+      <p class="lede" style="max-width:none">The format grows with your business: AI employee → AI team → AI department → full system. Start with one task and expand as results come in.</p>
+    </div>
+
+    <div class="formats-grid m-rail">
+      <a class="format-card rv" href="ai-audit.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">01</span>
+            <span class="format-card__badge">Quick start</span>
+          </div>
+          <h3>AI Opportunity Audit</h3>
+          <p>A full audit of your business processes and metrics: what to automate first and what to leave alone.</p>
+          <p class="fc-price"><b>from $199</b><span>one-time, 1-2 days</span></p>
+          <span class="format-card__more">More about the audit
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="fcScanGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="rgb(196,161,101)" stop-opacity="0"/>
+                <stop offset=".5" stop-color="rgb(196,161,101)" stop-opacity=".7"/>
+                <stop offset="1" stop-color="rgb(196,161,101)" stop-opacity="0"/>
+              </linearGradient>
+              <clipPath id="fcAuditClip"><rect x="14" y="14" width="130" height="100" rx="12"/></clipPath>
+            </defs>
+            <g class="art-float">
+              <rect class="art-panel" x="14" y="14" width="130" height="100" rx="12"/>
+              <g clip-path="url(#fcAuditClip)">
+                <rect class="art-bar" x="30" y="76" width="14" height="26" rx="3"/>
+                <rect class="art-bar--hi" x="54" y="56" width="14" height="46" rx="3"/>
+                <rect class="art-bar" x="78" y="66" width="14" height="36" rx="3"/>
+                <rect class="art-bar--hi" x="102" y="42" width="14" height="60" rx="3"/>
+                <rect class="art-bar" x="126" y="88" width="12" height="14" rx="3"/>
+                <rect class="art-scan" x="14" y="14" width="130" height="3" fill="url(#fcScanGrad)"/>
+              </g>
+              <text class="art-label" x="14" y="130">AUDIT</text>
+              <path class="art-line" d="M144 60 H188"/>
+              <circle class="art-pulse" cx="144" cy="60" r="3" style="--dx:44px;--dy:0px"/>
+              <circle class="art-panel--hi" cx="198" cy="60" r="18" fill="rgba(196,161,101,.12)" stroke="rgba(196,161,101,.5)"/>
+              <text class="art-label" x="198" y="64" text-anchor="middle" style="font-size:10px">100%</text>
+            </g>
+          </svg>
+        </div>
+      </a>
+
+      <a class="format-card format-card--hi rv" href="ai-starter.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">02</span>
+            <span class="format-card__badge">Most popular</span>
+          </div>
+          <h3>AI Employee · Starter</h3>
+          <p>One AI employee fully covers one role, such as inquiries, sales, booking, support or analytics, with no manual cleanup after it.</p>
+          <p class="fc-price"><b>from $1,490</b><span>+ $129 a month for support</span></p>
+          <span class="format-card__more">More about Starter
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="art-line" d="M50 75 H96"/>
+            <circle class="art-pulse" cx="50" cy="75" r="3" style="--dx:46px;--dy:0px"/>
+            <g class="art-float">
+              <rect class="art-panel" x="10" y="52" width="40" height="46" rx="12"/>
+              <path d="M22 88 v10 l14-10 z" fill="rgba(16,15,14,.72)" stroke="rgba(196,161,101,.45)" stroke-width="1"/>
+              <circle class="art-dot" cx="22" cy="68" r="3"/>
+              <circle class="art-dot" cx="34" cy="68" r="3"/>
+            </g>
+            <g class="art-float art-float--b">
+              <rect class="art-panel--hi" x="96" y="30" width="110" height="90" rx="14"/>
+              <circle cx="120" cy="56" r="12" fill="rgba(196,161,101,.16)" stroke="rgba(196,161,101,.55)"/>
+              <rect class="art-bar--hi" x="140" y="48" width="52" height="9" rx="4.5"/>
+              <rect class="art-bar" x="140" y="63" width="40" height="7" rx="3.5"/>
+              <rect class="art-bar" x="112" y="86" width="80" height="7" rx="3.5"/>
+              <rect class="art-bar" x="112" y="99" width="56" height="7" rx="3.5"/>
+              <text class="art-label" x="112" y="27" style="font-size:9px">1 ROLE</text>
+            </g>
+          </svg>
+        </div>
+      </a>
+
+      <a class="format-card rv" href="ai-pro.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">03</span>
+            <span class="format-card__badge">Full coverage</span>
+          </div>
+          <h3>AI Employee · Pro</h3>
+          <p>A whole AI department instead of several staff roles: sales, support and paperwork running in parallel.</p>
+          <p class="fc-price"><b>from $3,900</b><span>+ $329 a month for support</span></p>
+          <span class="format-card__more">More about Pro
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="art-line" d="M56 40 H100 V70"/>
+            <path class="art-line" d="M56 75 H100"/>
+            <path class="art-line" d="M56 110 H100 V80"/>
+            <circle class="art-pulse" cx="56" cy="40" r="3" style="--dx:44px;--dy:30px"/>
+            <circle class="art-pulse art-pulse--2" cx="56" cy="75" r="3" style="--dx:44px;--dy:0px"/>
+            <circle class="art-pulse art-pulse--3" cx="56" cy="110" r="3" style="--dx:44px;--dy:-30px"/>
+            <g class="art-float">
+              <rect class="art-panel" x="10" y="26" width="46" height="28" rx="10"/>
+              <circle class="art-swatch" cx="26" cy="40" r="7" fill="rgb(196,161,101)"/>
+              <text class="art-label" x="38" y="44" style="font-size:9px">Sales</text>
+            </g>
+            <g class="art-float art-float--b">
+              <rect class="art-panel" x="10" y="61" width="46" height="28" rx="10"/>
+              <circle class="art-swatch" cx="26" cy="75" r="7" fill="rgba(242,236,223,.55)"/>
+              <text class="art-label" x="38" y="79" style="font-size:9px">Service</text>
+            </g>
+            <g class="art-float art-float--c">
+              <rect class="art-panel" x="10" y="96" width="46" height="28" rx="10"/>
+              <circle class="art-swatch" cx="26" cy="110" r="7" fill="rgb(143,194,164)"/>
+              <text class="art-label" x="38" y="114" style="font-size:9px">Documents</text>
+            </g>
+            <g class="art-float">
+              <rect class="art-panel--hi" x="100" y="34" width="106" height="82" rx="14"/>
+              <text class="art-label" x="112" y="58" style="font-size:11px">AI DEPT</text>
+              <rect class="art-bar--hi" x="112" y="70" width="82" height="8" rx="4"/>
+              <rect class="art-bar" x="112" y="86" width="60" height="7" rx="3.5"/>
+              <rect class="art-bar" x="112" y="99" width="70" height="7" rx="3.5"/>
+            </g>
+          </svg>
+        </div>
+      </a>
+
+      <a class="format-card rv" href="ai-custom.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">04</span>
+            <span class="format-card__badge">Built to fit</span>
+          </div>
+          <h3>AI System (Custom)</h3>
+          <p>A set of AI employees and AI departments combined into one system shaped around how your business is structured.</p>
+          <p class="fc-price"><b>from $10,000</b><span>+ from $690 a month for support</span></p>
+          <span class="format-card__more">More about Custom
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="art-line" d="M110 75 L44 30"/>
+            <path class="art-line" d="M110 75 L44 75"/>
+            <path class="art-line" d="M110 75 L44 120"/>
+            <path class="art-line" d="M110 75 L176 30"/>
+            <path class="art-line" d="M110 75 L176 120"/>
+            <circle class="art-pulse" cx="110" cy="75" r="3" style="--dx:-58px;--dy:-38px"/>
+            <circle class="art-pulse art-pulse--2" cx="110" cy="75" r="3" style="--dx:58px;--dy:-38px"/>
+            <circle class="art-pulse art-pulse--3" cx="110" cy="75" r="3" style="--dx:0px;--dy:44px"/>
+            <g class="art-float">
+              <circle class="art-swatch" cx="44" cy="30" r="12" fill="rgba(196,161,101,.7)"/>
+              <circle class="art-swatch" cx="44" cy="75" r="12" fill="rgba(242,236,223,.5)"/>
+              <circle class="art-swatch" cx="44" cy="120" r="12" fill="rgba(143,194,164,.7)"/>
+              <circle class="art-swatch" cx="176" cy="30" r="12" fill="rgba(196,161,101,.4)"/>
+              <circle class="art-swatch" cx="176" cy="120" r="12" fill="rgba(242,236,223,.35)"/>
+            </g>
+            <g class="art-float art-float--b">
+              <circle class="art-panel--hi" cx="110" cy="75" r="26" fill="rgba(196,161,101,.14)" stroke="rgba(196,161,101,.55)"/>
+              <text class="art-label" x="92" y="79" style="font-size:10px">SYSTEM</text>
+            </g>
+          </svg>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" id="trust" aria-label="Who is responsible for your project">
+  <div class="wrap"><div class="trust rv">
+    <div class="trust__p"><img src="/img/founder.webp" width="200" height="200" loading="lazy" alt="Dmitry Barinov"><div><b>Dmitry Barinov</b><span>Founder of METRAWEN. I personally lead the key stages of every project, from review to launch.</span></div></div>
+    <ul class="trust__l"><li><b>Pay as the work progresses</b><span>30% to start, 40% after you see a working version, 30% on delivery.</span></li><li><b>Price and deadline in the contract</b><span>The estimate doesn't change unless the task does. A delay that is our fault is compensated.</span></li><li><b>Everything stays yours</b><span>We hand over access, source files and clear instructions.</span></li><li><b>Revisions included</b><span>Review the working version and send comments: 2-3 rounds are in the price.</span></li></ul>
+  </div></div>
+</section>
+
+<!-- ========== 04a · INDUSTRIES: numbers and specifics ========== -->
+<section class="sec bg-textured" id="s-industries" aria-labelledby="h-industries" style="padding-top:clamp(40px,4.5vw,72px);padding-bottom:clamp(40px,4.5vw,72px)">
+  <div class="wrap">
+    <div class="dir-head">
+      <p class="eyebrow" style="justify-content:center">Industries</p>
+      <h2 class="h2" id="h-industries" style="margin-top:20px;max-width:none">What AI employees and AI departments solve in your industry</h2>
+      <p class="lede" style="max-width:none">Every industry has its own tasks, so we build the solution around you, not from a template. Here is how it looks from the first message to the report.</p>
+    </div>
+
+    <div class="industries-grid m-rail">
+      <div class="industry-card rv" id="ind-hotels">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-hotels.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Hotels and villas</h3></div>
+        <p>The AI employee answers booking and check-in questions around the clock while your team takes care of guests on site.</p>
+        <p class="dir4__mini"><span>Check-in question at night</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Guest gets an answer and a price</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Booking confirmed</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Confirmation sent by email</span></p>
+        <div class="industry-card__stats">
+          <div><b>24/7</b><span>booking replies, with no night shift on the phone</span></div>
+          <div><b>instantly</b><span>the guest gets an answer and doesn't look for another hotel</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Hotels and villas">Discuss for hotels and villas<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-restaurants">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-restaurants.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Restaurants and cafés</h3></div>
+        <p>The AI employee takes table reservations and delivery orders and answers questions about the menu and hours while the dining room and kitchen are busy with guests.</p>
+        <p class="dir4__mini"><span>Delivery order comes in at 9:15 PM</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Customer gets a confirmation and the total</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Order sent to the kitchen and the courier</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Delivery status updates itself</span></p>
+        <div class="industry-card__stats">
+          <div><b>24/7</b><span>table reservations and delivery orders with no host needed</span></div>
+          <div><b>fewer</b><span>lost orders and reservations during rush hours</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Restaurants and cafés">Discuss for restaurants and cafés<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-clinics">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-clinics.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Clinics and dental practices</h3></div>
+        <p>The AI employee books appointments and answers common patient questions so your front desk can focus on patients, not the phone.</p>
+        <p class="dir4__mini"><span>Appointment request on a weekend</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Patient gets a time slot</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Record created in the CRM</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Reminder sent the day before the visit</span></p>
+        <div class="industry-card__stats">
+          <div><b>a day before</b><span>the patient gets a visit reminder</span></div>
+          <div><b>minutes</b><span>average reply time instead of hours</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Clinics and dental practices">Discuss for clinics and dental practices<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-beauty">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-beauty.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Beauty salons and spas</h3></div>
+        <p>The AI employee books appointments and sends visit reminders, cutting forgotten appointments and taking load off the front desk.</p>
+        <p class="dir4__mini"><span>A client messages on Instagram in the evening</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>An open slot is offered right away</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Appointment added to the calendar</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Reminder sent the day before the visit</span></p>
+        <div class="industry-card__stats">
+          <div><b>a day before</b><span>the client gets a reminder and can reschedule</span></div>
+          <div><b>24/7</b><span>booking with no front desk involvement</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Beauty salons and spas">Discuss for beauty salons and spas<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-agencies">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-agencies.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Agencies and B2B</h3></div>
+        <p>An AI sales department qualifies incoming leads and handles the first conversation while your team focuses on negotiations and closing.</p>
+        <p class="dir4__mini"><span>Website inquiry arrives overnight</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Lead receives qualifying questions</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Answers land in the CRM with a priority</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>A manager gets the lead with full context</span></p>
+        <div class="industry-card__stats">
+          <div><b>faster</b><span>first reply to the lead, before they go to a competitor</span></div>
+          <div><b>more</b><span>inquiries handled by the same team</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Agencies and B2B">Discuss for agencies and B2B<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-shops">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-shops.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Online stores</h3></div>
+        <p>An AI support agent answers questions about orders, shipping and stock, taking the bulk of routine tickets off your support team.</p>
+        <p class="dir4__mini"><span>"Where's my order?" question in chat</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Status and tracking number sent right away</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Details checked against the carrier</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Reply sent with no agent involved</span></p>
+        <div class="industry-card__stats">
+          <div><b>24/7</b><span>answers for shoppers any time, including peak sales</span></div>
+          <div><b>less</b><span>support workload on routine questions</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Online stores">Discuss for online stores<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-realestate">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-realestate.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Real estate (sales and rentals)</h3></div>
+        <p>The AI employee handles incoming listing inquiries and schedules showings while the agent focuses on closing deals.</p>
+        <p class="dir4__mini"><span>Listing inquiry comes in the evening</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Client gets photos and the price right away</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Showing added to the agent's calendar</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Agent gets a brief before the meeting</span></p>
+        <div class="industry-card__stats">
+          <div><b>faster</b><span>replies about a property while the buyer's interest is still fresh</span></div>
+          <div><b>more</b><span>showings without losing incoming leads</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Real estate and rentals">Discuss for real estate and rentals<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <p class="industries-more">Don't see your industry? <a href="#" data-open-modal="contact">Request a consultation</a> and we'll look at your specific case.</p>
+  </div>
+</section>
+
+
+<!-- ========== 04b · Digital services (short teaser, details on the digital page) ========== -->
+<section class="sec pack" id="s-pack" aria-labelledby="h-pack">
+  <div class="wrap" style="text-align:center">
+    <p class="eyebrow rv" style="justify-content:center">Digital services</p>
+    <h2 class="h2 rv" id="h-pack" style="margin-top:20px;margin-inline:auto;max-width:26ch">Website, brand and presentation: the foundation automation is built on</h2>
+    <p class="lede rv" style="margin-top:16px;margin-inline:auto;max-width:56ch">Websites, bots, custom CRM systems, competitor analytics and business packaging: we help with these too, before setting up what runs on the inside.</p>
+    <div class="demos__row" style="justify-content:safe center;text-align:left;margin-top:30px"><a class="shot" href="website.html"><span class="shot__img"><img src="/img/shots/en-realty-landing.webp" width="900" height="563" loading="lazy" decoding="async" alt=""></span><span class="shot__b"><b>Websites and landing pages</b><span>from $200, a landing page in 3-6 days</span><em>Details and prices</em></span></a><a class="shot" href="chatbot.html"><span class="shot__img"><img src="/img/shots/en-cafe-bot.webp" width="900" height="563" loading="lazy" decoding="async" alt=""></span><span class="shot__b"><b>Chatbots for inquiries</b><span>from $150, live in 3-6 days</span><em>Details and prices</em></span></a><a class="shot" href="crm.html"><span class="shot__img"><img src="/img/shots/en-crm-clinic.webp" width="900" height="563" loading="lazy" decoding="async" alt=""></span><span class="shot__b"><b>Custom CRM</b><span>from $850, connection to yours from $120</span><em>Details and prices</em></span></a></div>
+    <a class="btn btn--lg btn--shine rv" href="digital.html" style="margin-top:32px">See digital services
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+
+<!-- ========== 05c · AI EMPLOYEE VS HUMAN ========== -->
+<div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/night.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Glowing chat window at night"><figcaption><b>Customers get an answer at night too</b><span>While the office is closed, AI replies in messengers and logs the lead in your CRM.</span></figcaption></figure></div>
+
+<section class="sec bg-textured" id="s-aiadv" aria-labelledby="h-aiadv">
+  <div class="wrap">
+    <div class="dir-head">
+      <p class="eyebrow rv" style="justify-content:center">AI employee vs. a new hire</p>
+      <h2 class="h2 rv" id="h-aiadv" style="margin-top:20px;max-width:none">We don't just take routine off your plate: in many cases an AI employee covers an entire staff position</h2>
+      <p class="lede rv" style="max-width:none">AI employees and AI departments replace one specialist, several, or a whole department where it pays off, and they never get sick, quit or forget.</p>
+    </div>
+
+    <div class="aiadv-sim rv" id="aiadv-sim">
+      <div class="aiadv-sim__head"><b>Client writes at</b><output id="sim-t" for="sim-r">03:00</output></div>
+      <p class="aiadv-sim__hint">Move the slider to see what the client gets at that hour</p>
+      <input type="range" id="sim-r" min="0" max="23" value="3" step="1" aria-label="Time the client writes">
+      <div class="aiadv-sim__row"><span>Staff employee</span><div class="aiadv-sim__track" title="workday 9:00-18:00"><i class="aiadv-sim__fill aiadv-sim__fill--w"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state" id="sim-s"></p></div>
+      <div class="aiadv-sim__row"><span>AI employee</span><div class="aiadv-sim__track" title="works 24/7"><i class="aiadv-sim__fill aiadv-sim__fill--a"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state is-on">replies instantly, any hour, in the client's language</p></div>
+      <div class="aiadv-sim__ticks"><span></span><i><em style="font-style:normal">0:00</em><em style="font-style:normal">6:00</em><em style="font-style:normal">12:00</em><em style="font-style:normal">18:00</em><em style="font-style:normal">24:00</em></i></div>
+    </div>
+    <script>(function(){var r=document.getElementById('sim-r');if(!r)return;var box=document.getElementById('aiadv-sim'),o=document.getElementById('sim-t'),s=document.getElementById('sim-s');var ON='online, replies during working hours',OFF='replies at 09:00, in {n} h';
+function u(){var h=+r.value;box.style.setProperty('--h',(h+.5)/24);o.textContent=(h<10?'0':'')+h+':00';if(h>=9&&h<18){s.textContent=ON;s.className='aiadv-sim__state is-on'}else{s.textContent=OFF.replace('{n}',(9-h+24)%24);s.className='aiadv-sim__state is-off'}}
+r.addEventListener('input',u);u()})();</script>
+
+    <div class="aiadv-grid m-rail">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-night.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">24/7</span>
+        <h3>Works around the clock</h3>
+        <p>Replies to a customer at 3 AM as fast as at lunchtime, with no night shifts or overtime.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-door.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">365</span>
+        <h3>No weekends or vacations</h3>
+        <p>Holidays, sick days and vacations don't leave gaps in customer service or internal processes.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-team.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">steady</span>
+        <h3>Always at its best</h3>
+        <p>Doesn't burn out, doesn't lose motivation late in the shift, and gives the hundredth request of the day the same attention as the first.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-steps.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">1</span>
+        <h3>Trained in days, not months</h3>
+        <p>A new scenario, script or procedure is rolled out by adjusting settings, not through weeks of onboarding and repeated explanations.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-brand.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">∞</span>
+        <h3>Speaks your customer's language</h3>
+        <p>Writes messages and prepares documents in the customer's language instantly, with no translator and no separate hire for each market.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-data.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">minutes</span>
+        <h3>Gets tasks done faster</h3>
+        <p>Prepares a reply, document or summary in minutes and hands complex cases to a person with full context.</p>
+      </div>
+    </div>
+
+    <div class="aiadv-cta">
+      <p class="aiadv-note rv">The format, whether one AI employee per function or an entire AI department instead of several roles, is chosen during the AI Opportunity Audit based on your needs.</p>
+      <a class="btn btn--lg btn--shine rv" href="#" data-open-modal="contact">Talk about what fits you
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </div>
+  </div>
+</section>
+
 
 <!-- ========== 04 · AUTOMATION AREAS ========== -->
 <section class="sec" id="s-directions" aria-labelledby="h-directions" style="padding-bottom:clamp(40px,4.5vw,72px)">
@@ -1221,7 +1583,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="lede" style="max-width:none">Not only incoming messages: AI covers lead generation, sales and operations. The Hunter finds customers, the Sales Rep runs upsells, the Analyst tracks metrics, the Content Manager prepares materials. We shape the roles around your business.</p>
     </div>
 
-    <div class="dir-grid">
+    <div class="dir-grid m-rail">
       <div class="dir-card rv">
         <div class="dir-card__top">
           <div class="dir-card__ill" aria-hidden="true"><img src="/img/i-plug.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
@@ -1274,359 +1636,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   </div>
 </section>
 
-<!-- ========== 04a · INDUSTRIES: numbers and specifics ========== -->
-<section class="sec bg-textured" id="s-industries" aria-labelledby="h-industries" style="padding-top:clamp(40px,4.5vw,72px);padding-bottom:clamp(40px,4.5vw,72px)">
-  <div class="wrap">
-    <div class="dir-head">
-      <p class="eyebrow" style="justify-content:center">Industries</p>
-      <h2 class="h2" id="h-industries" style="margin-top:20px;max-width:none">What AI employees and AI departments solve in your industry</h2>
-      <p class="lede" style="max-width:none">Every industry has its own tasks, so we build the solution around you, not from a template. Here is how it looks from the first message to the report.</p>
-    </div>
-
-    <div class="industries-grid">
-      <div class="industry-card rv" id="ind-hotels">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-hotels.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Hotels and villas</h3></div>
-        <p>The AI employee answers booking and check-in questions around the clock while your team takes care of guests on site.</p>
-        <p class="dir4__mini"><span>Check-in question at night</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Guest gets an answer and a price</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Booking confirmed</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Confirmation sent by email</span></p>
-        <div class="industry-card__stats">
-          <div><b>24/7</b><span>booking replies, with no night shift on the phone</span></div>
-          <div><b>up to 30%</b><span>fewer bookings lost to slow replies</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Hotels and villas">Discuss for hotels and villas<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-restaurants">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-restaurants.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Restaurants and cafés</h3></div>
-        <p>The AI employee takes table reservations and delivery orders and answers questions about the menu and hours while the dining room and kitchen are busy with guests.</p>
-        <p class="dir4__mini"><span>Delivery order comes in at 9:15 PM</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Customer gets a confirmation and the total</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Order sent to the kitchen and the courier</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Delivery status updates itself</span></p>
-        <div class="industry-card__stats">
-          <div><b>24/7</b><span>table reservations and delivery orders with no host needed</span></div>
-          <div><b>fewer</b><span>lost orders and reservations during rush hours</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Restaurants and cafés">Discuss for restaurants and cafés<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-clinics">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-clinics.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Clinics and dental practices</h3></div>
-        <p>The AI employee books appointments and answers common patient questions so your front desk can focus on patients, not the phone.</p>
-        <p class="dir4__mini"><span>Appointment request on a weekend</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Patient gets a time slot</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Record created in the CRM</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Reminder sent the day before the visit</span></p>
-        <div class="industry-card__stats">
-          <div><b>up to 25%</b><span>fewer missed appointments thanks to reminders</span></div>
-          <div><b>minutes</b><span>average reply time instead of hours</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Clinics and dental practices">Discuss for clinics and dental practices<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-beauty">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-beauty.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Beauty salons and spas</h3></div>
-        <p>The AI employee books appointments and sends visit reminders, cutting forgotten appointments and taking load off the front desk.</p>
-        <p class="dir4__mini"><span>A client messages on Instagram in the evening</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>An open slot is offered right away</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Appointment added to the calendar</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Reminder sent the day before the visit</span></p>
-        <div class="industry-card__stats">
-          <div><b>up to 20%</b><span>fewer no-shows thanks to automatic reminders</span></div>
-          <div><b>24/7</b><span>booking with no front desk involvement</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Beauty salons and spas">Discuss for beauty salons and spas<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-agencies">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-agencies.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Agencies and B2B</h3></div>
-        <p>An AI sales department qualifies incoming leads and handles the first conversation while your team focuses on negotiations and closing.</p>
-        <p class="dir4__mini"><span>Website inquiry arrives overnight</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Lead receives qualifying questions</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Answers land in the CRM with a priority</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>A manager gets the lead with full context</span></p>
-        <div class="industry-card__stats">
-          <div><b>faster</b><span>first reply to the lead, before they go to a competitor</span></div>
-          <div><b>more</b><span>inquiries handled by the same team</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Agencies and B2B">Discuss for agencies and B2B<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-shops">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-shops.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Online stores</h3></div>
-        <p>An AI support agent answers questions about orders, shipping and stock, taking the bulk of routine tickets off your support team.</p>
-        <p class="dir4__mini"><span>"Where's my order?" question in chat</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Status and tracking number sent right away</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Details checked against the carrier</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Reply sent with no agent involved</span></p>
-        <div class="industry-card__stats">
-          <div><b>24/7</b><span>answers for shoppers any time, including peak sales</span></div>
-          <div><b>less</b><span>support workload on routine questions</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Online stores">Discuss for online stores<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-realestate">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-realestate.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Real estate (sales and rentals)</h3></div>
-        <p>The AI employee handles incoming listing inquiries and schedules showings while the agent focuses on closing deals.</p>
-        <p class="dir4__mini"><span>Listing inquiry comes in the evening</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Client gets photos and the price right away</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Showing added to the agent's calendar</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Agent gets a brief before the meeting</span></p>
-        <div class="industry-card__stats">
-          <div><b>faster</b><span>replies about a property while the buyer's interest is still fresh</span></div>
-          <div><b>more</b><span>showings without losing incoming leads</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Real estate and rentals">Discuss for real estate and rentals<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-    </div>
-
-    <p class="industries-more">Don't see your industry? <a href="#" data-open-modal="contact">Request a consultation</a> and we'll look at your specific case.</p>
-  </div>
-</section>
-
-<section class="sec" id="s-formats" aria-labelledby="h-formats" style="padding-top:clamp(40px,4.5vw,72px)">
-  <div class="wrap">
-    <div class="dir-head">
-      <p class="eyebrow" style="justify-content:center">Implementation formats</p>
-      <h2 class="h2" id="h-formats" style="margin-top:20px;max-width:none">From a single AI employee to an entire department</h2>
-      <p class="lede" style="max-width:none">The format grows with your business: AI employee → AI team → AI department → full system. Start with one task and expand as results come in.</p>
-    </div>
-
-    <div class="formats-grid">
-      <a class="format-card rv" href="ai-audit.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">01</span>
-            <span class="format-card__badge">Quick start</span>
-          </div>
-          <h3>AI Opportunity Audit</h3>
-          <p>A full audit of your business processes and metrics: what to automate first and what to leave alone.</p>
-          <span class="format-card__more">More about the audit
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="fcScanGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="rgb(196,161,101)" stop-opacity="0"/>
-                <stop offset=".5" stop-color="rgb(196,161,101)" stop-opacity=".7"/>
-                <stop offset="1" stop-color="rgb(196,161,101)" stop-opacity="0"/>
-              </linearGradient>
-              <clipPath id="fcAuditClip"><rect x="14" y="14" width="130" height="100" rx="12"/></clipPath>
-            </defs>
-            <g class="art-float">
-              <rect class="art-panel" x="14" y="14" width="130" height="100" rx="12"/>
-              <g clip-path="url(#fcAuditClip)">
-                <rect class="art-bar" x="30" y="76" width="14" height="26" rx="3"/>
-                <rect class="art-bar--hi" x="54" y="56" width="14" height="46" rx="3"/>
-                <rect class="art-bar" x="78" y="66" width="14" height="36" rx="3"/>
-                <rect class="art-bar--hi" x="102" y="42" width="14" height="60" rx="3"/>
-                <rect class="art-bar" x="126" y="88" width="12" height="14" rx="3"/>
-                <rect class="art-scan" x="14" y="14" width="130" height="3" fill="url(#fcScanGrad)"/>
-              </g>
-              <text class="art-label" x="14" y="130">AUDIT</text>
-              <path class="art-line" d="M144 60 H188"/>
-              <circle class="art-pulse" cx="144" cy="60" r="3" style="--dx:44px;--dy:0px"/>
-              <circle class="art-panel--hi" cx="198" cy="60" r="18" fill="rgba(196,161,101,.12)" stroke="rgba(196,161,101,.5)"/>
-              <text class="art-label" x="198" y="64" text-anchor="middle" style="font-size:10px">100%</text>
-            </g>
-          </svg>
-        </div>
-      </a>
-
-      <a class="format-card format-card--hi rv" href="ai-starter.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">02</span>
-            <span class="format-card__badge">Most popular</span>
-          </div>
-          <h3>AI Employee · Starter</h3>
-          <p>One AI employee fully covers one role, such as inquiries, sales, booking, support or analytics, with no manual cleanup after it.</p>
-          <span class="format-card__more">More about Starter
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="art-line" d="M50 75 H96"/>
-            <circle class="art-pulse" cx="50" cy="75" r="3" style="--dx:46px;--dy:0px"/>
-            <g class="art-float">
-              <rect class="art-panel" x="10" y="52" width="40" height="46" rx="12"/>
-              <path d="M22 88 v10 l14-10 z" fill="rgba(16,15,14,.72)" stroke="rgba(196,161,101,.45)" stroke-width="1"/>
-              <circle class="art-dot" cx="22" cy="68" r="3"/>
-              <circle class="art-dot" cx="34" cy="68" r="3"/>
-            </g>
-            <g class="art-float art-float--b">
-              <rect class="art-panel--hi" x="96" y="30" width="110" height="90" rx="14"/>
-              <circle cx="120" cy="56" r="12" fill="rgba(196,161,101,.16)" stroke="rgba(196,161,101,.55)"/>
-              <rect class="art-bar--hi" x="140" y="48" width="52" height="9" rx="4.5"/>
-              <rect class="art-bar" x="140" y="63" width="40" height="7" rx="3.5"/>
-              <rect class="art-bar" x="112" y="86" width="80" height="7" rx="3.5"/>
-              <rect class="art-bar" x="112" y="99" width="56" height="7" rx="3.5"/>
-              <text class="art-label" x="112" y="27" style="font-size:9px">1 ROLE</text>
-            </g>
-          </svg>
-        </div>
-      </a>
-
-      <a class="format-card rv" href="ai-pro.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">03</span>
-            <span class="format-card__badge">Full coverage</span>
-          </div>
-          <h3>AI Employee · Pro</h3>
-          <p>A whole AI department instead of several staff roles: sales, support and paperwork running in parallel.</p>
-          <span class="format-card__more">More about Pro
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="art-line" d="M56 40 H100 V70"/>
-            <path class="art-line" d="M56 75 H100"/>
-            <path class="art-line" d="M56 110 H100 V80"/>
-            <circle class="art-pulse" cx="56" cy="40" r="3" style="--dx:44px;--dy:30px"/>
-            <circle class="art-pulse art-pulse--2" cx="56" cy="75" r="3" style="--dx:44px;--dy:0px"/>
-            <circle class="art-pulse art-pulse--3" cx="56" cy="110" r="3" style="--dx:44px;--dy:-30px"/>
-            <g class="art-float">
-              <rect class="art-panel" x="10" y="26" width="46" height="28" rx="10"/>
-              <circle class="art-swatch" cx="26" cy="40" r="7" fill="rgb(196,161,101)"/>
-              <text class="art-label" x="38" y="44" style="font-size:9px">Sales</text>
-            </g>
-            <g class="art-float art-float--b">
-              <rect class="art-panel" x="10" y="61" width="46" height="28" rx="10"/>
-              <circle class="art-swatch" cx="26" cy="75" r="7" fill="rgba(242,236,223,.55)"/>
-              <text class="art-label" x="38" y="79" style="font-size:9px">Service</text>
-            </g>
-            <g class="art-float art-float--c">
-              <rect class="art-panel" x="10" y="96" width="46" height="28" rx="10"/>
-              <circle class="art-swatch" cx="26" cy="110" r="7" fill="rgb(143,194,164)"/>
-              <text class="art-label" x="38" y="114" style="font-size:9px">Documents</text>
-            </g>
-            <g class="art-float">
-              <rect class="art-panel--hi" x="100" y="34" width="106" height="82" rx="14"/>
-              <text class="art-label" x="112" y="58" style="font-size:11px">AI DEPT</text>
-              <rect class="art-bar--hi" x="112" y="70" width="82" height="8" rx="4"/>
-              <rect class="art-bar" x="112" y="86" width="60" height="7" rx="3.5"/>
-              <rect class="art-bar" x="112" y="99" width="70" height="7" rx="3.5"/>
-            </g>
-          </svg>
-        </div>
-      </a>
-
-      <a class="format-card rv" href="ai-custom.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">04</span>
-            <span class="format-card__badge">Built to fit</span>
-          </div>
-          <h3>AI System (Custom)</h3>
-          <p>A set of AI employees and AI departments combined into one system shaped around how your business is structured.</p>
-          <span class="format-card__more">More about Custom
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="art-line" d="M110 75 L44 30"/>
-            <path class="art-line" d="M110 75 L44 75"/>
-            <path class="art-line" d="M110 75 L44 120"/>
-            <path class="art-line" d="M110 75 L176 30"/>
-            <path class="art-line" d="M110 75 L176 120"/>
-            <circle class="art-pulse" cx="110" cy="75" r="3" style="--dx:-58px;--dy:-38px"/>
-            <circle class="art-pulse art-pulse--2" cx="110" cy="75" r="3" style="--dx:58px;--dy:-38px"/>
-            <circle class="art-pulse art-pulse--3" cx="110" cy="75" r="3" style="--dx:0px;--dy:44px"/>
-            <g class="art-float">
-              <circle class="art-swatch" cx="44" cy="30" r="12" fill="rgba(196,161,101,.7)"/>
-              <circle class="art-swatch" cx="44" cy="75" r="12" fill="rgba(242,236,223,.5)"/>
-              <circle class="art-swatch" cx="44" cy="120" r="12" fill="rgba(143,194,164,.7)"/>
-              <circle class="art-swatch" cx="176" cy="30" r="12" fill="rgba(196,161,101,.4)"/>
-              <circle class="art-swatch" cx="176" cy="120" r="12" fill="rgba(242,236,223,.35)"/>
-            </g>
-            <g class="art-float art-float--b">
-              <circle class="art-panel--hi" cx="110" cy="75" r="26" fill="rgba(196,161,101,.14)" stroke="rgba(196,161,101,.55)"/>
-              <text class="art-label" x="92" y="79" style="font-size:10px">SYSTEM</text>
-            </g>
-          </svg>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ========== 04b · Digital services (short teaser, details on the digital page) ========== -->
-<section class="sec pack" id="s-pack" aria-labelledby="h-pack">
-  <div class="wrap" style="text-align:center">
-    <p class="eyebrow rv" style="justify-content:center">Digital services</p>
-    <h2 class="h2 rv" id="h-pack" style="margin-top:20px;margin-inline:auto;max-width:26ch">Website, brand and presentation: the foundation automation is built on</h2>
-    <p class="lede rv" style="margin-top:16px;margin-inline:auto;max-width:56ch">Websites, bots, custom CRM systems, competitor analytics and business packaging: we help with these too, before setting up what runs on the inside.</p>
-    <a class="btn btn--lg btn--shine rv" href="digital.html" style="margin-top:32px">See digital services
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-</section>
-
-<!-- ========== 05c · AI EMPLOYEE VS HUMAN ========== -->
-<div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/night.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Glowing chat window at night"><figcaption><b>Customers get an answer at night too</b><span>While the office is closed, AI replies in messengers and logs the lead in your CRM.</span></figcaption></figure></div>
-
-<section class="sec bg-textured" id="s-aiadv" aria-labelledby="h-aiadv">
-  <div class="wrap">
-    <div class="dir-head">
-      <p class="eyebrow rv" style="justify-content:center">AI employee vs. a new hire</p>
-      <h2 class="h2 rv" id="h-aiadv" style="margin-top:20px;max-width:none">We don't just take routine off your plate: in many cases an AI employee covers an entire staff position</h2>
-      <p class="lede rv" style="max-width:none">AI employees and AI departments replace one specialist, several, or a whole department where it pays off, and they never get sick, quit or forget.</p>
-    </div>
-
-    <div class="aiadv-sim rv" id="aiadv-sim">
-      <div class="aiadv-sim__head"><b>Client writes at</b><output id="sim-t" for="sim-r">03:00</output></div>
-      <p class="aiadv-sim__hint">Move the slider to see what the client gets at that hour</p>
-      <input type="range" id="sim-r" min="0" max="23" value="3" step="1" aria-label="Time the client writes">
-      <div class="aiadv-sim__row"><span>Staff employee</span><div class="aiadv-sim__track" title="workday 9:00-18:00"><i class="aiadv-sim__fill aiadv-sim__fill--w"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state" id="sim-s"></p></div>
-      <div class="aiadv-sim__row"><span>AI employee</span><div class="aiadv-sim__track" title="works 24/7"><i class="aiadv-sim__fill aiadv-sim__fill--a"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state is-on">replies instantly, any hour, in the client's language</p></div>
-      <div class="aiadv-sim__ticks"><span></span><i><em style="font-style:normal">0:00</em><em style="font-style:normal">6:00</em><em style="font-style:normal">12:00</em><em style="font-style:normal">18:00</em><em style="font-style:normal">24:00</em></i></div>
-    </div>
-    <script>(function(){var r=document.getElementById('sim-r');if(!r)return;var box=document.getElementById('aiadv-sim'),o=document.getElementById('sim-t'),s=document.getElementById('sim-s');var ON='online, replies during working hours',OFF='replies at 09:00, in {n} h';
-function u(){var h=+r.value;box.style.setProperty('--h',(h+.5)/24);o.textContent=(h<10?'0':'')+h+':00';if(h>=9&&h<18){s.textContent=ON;s.className='aiadv-sim__state is-on'}else{s.textContent=OFF.replace('{n}',(9-h+24)%24);s.className='aiadv-sim__state is-off'}}
-r.addEventListener('input',u);u()})();</script>
-
-    <div class="aiadv-grid">
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-night.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">24/7</span>
-        <h3>Works around the clock</h3>
-        <p>Replies to a customer at 3 AM as fast as at lunchtime, with no night shifts or overtime.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-door.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">365</span>
-        <h3>No weekends or vacations</h3>
-        <p>Holidays, sick days and vacations don't leave gaps in customer service or internal processes.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-team.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">100%</span>
-        <h3>Always at its best</h3>
-        <p>Doesn't burn out, doesn't lose motivation late in the shift, and gives the hundredth request of the day the same attention as the first.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-steps.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">1</span>
-        <h3>Trained in days, not months</h3>
-        <p>A new scenario, script or procedure is rolled out by adjusting settings, not through weeks of onboarding and repeated explanations.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-brand.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">∞</span>
-        <h3>Speaks your customer's language</h3>
-        <p>Writes messages and prepares documents in the customer's language instantly, with no translator and no separate hire for each market.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-data.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">x5</span>
-        <h3>Gets tasks done faster</h3>
-        <p>Handles inquiries, documents and routine operations several times faster than a person, at the same quality.</p>
-      </div>
-    </div>
-
-    <div class="aiadv-cta">
-      <p class="aiadv-note rv">The format, whether one AI employee per function or an entire AI department instead of several roles, is chosen during the AI Opportunity Audit based on your needs.</p>
-      <a class="btn btn--lg btn--shine rv" href="#" data-open-modal="contact">Talk about what fits you
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
-    </div>
-  </div>
-</section>
 
 <!-- ========== 05b · WORKFLOW: FROM REVIEW TO ROLLOUT ========== -->
 <div class="wrap vband-wrap"><figure class="vband rv vband--r"><img src="/img/steps.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Stepping stones to a glowing door"><figcaption><b>The path from idea to launch is short</b><span>Audit, prototype, launch and support, with a clear result at every step.</span></figcaption></figure></div>
@@ -1639,7 +1648,7 @@ r.addEventListener('input',u);u()})();</script>
       <p class="lede rv" style="max-width:none">The same path for every format, from an audit to a full AI team: the scale changes, the approach doesn't.</p>
     </div>
 
-    <div class="process-list" id="process-list">
+    <div class="process-list m-rail" id="process-list">
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
         <div class="process-step__n">01</div>
@@ -1675,6 +1684,7 @@ r.addEventListener('input',u);u()})();</script>
   </div>
 </section>
 
+
 <!-- ========== 07 · FAQ ========== -->
 <section class="sec" id="s-faq" aria-labelledby="h-faq">
   <div class="wrap">
@@ -1688,7 +1698,7 @@ r.addEventListener('input',u);u()})();</script>
           <span>How much does automation cost?</span>
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
-        <div class="faq-item__a"><p>Pricing starts from $199 for an audit, $1,490 for an AI employee, $3,900 for AI agents and $10,000 for a system of several AI departments. We name the exact price after a free process review. It depends on the format (an audit, one AI employee or a system of several AI departments) and the scope of work. No fixed rate on purpose: you pay for real results.</p></div>
+        <div class="faq-item__a"><p>Pricing starts from $199 for an audit, $1,490 for an AI employee, $3,900 for an AI department and $10,000 for a system of several AI departments. We name the exact price after a free process review. It depends on the format (an audit, one AI employee or a system of several AI departments) and the scope of work. No fixed rate on purpose: you pay for real results.</p></div>
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button" aria-expanded="false">
@@ -1743,7 +1753,8 @@ r.addEventListener('input',u);u()})();</script>
   </div>
 </section>
 
-<section class="vcta" aria-labelledby="h-vcta"><div class="vcta__bg" aria-hidden="true"></div><div class="wrap"><h2 class="rv" id="h-vcta">Open the door to free time</h2><p class="rv">We will map what in your business an AI employee can take over, and show how it will work.</p><button class="btn btn--lg btn--shine rv" data-open-modal="booking">Book a free session<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div></section>
+
+<section class="vcta" aria-labelledby="h-vcta"><div class="vcta__bg" aria-hidden="true"></div><div class="wrap"><h2 class="rv" id="h-vcta">Open the door to free time</h2><p class="rv">We will map what in your business an AI employee can take over, and show how it will work.</p><button class="btn btn--lg btn--shine rv" data-open-modal="booking">Book a free review<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div></section>
 
 <!-- ========== footer ========== -->
 <footer class="site-footer">
@@ -1768,7 +1779,7 @@ r.addEventListener('input',u);u()})();</script>
         <ul>
           <li><a href="about.html">About</a></li>
           <li><a href="#s-faq">FAQ</a></li>
-          <li><a href="#" data-open-modal="booking">Free session</a></li>
+          <li><a href="#" data-open-modal="booking">Free review</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1803,7 +1814,7 @@ r.addEventListener('input',u);u()})();</script>
         Back to the request form
       </button>
       <p class="pill-tag"><i></i> Free · 15 minutes · no sales pitch</p>
-      <h3 id="booking-title" class="modal__h1">Book a strategy session</h3>
+      <h3 id="booking-title" class="modal__h1">Book your free review</h3>
       <p class="modal__lede">We'll look at where automation can have the biggest impact in your business. We'll meet in whatever format suits you, by call or by chat. No sales presentation.</p>
 
       <div class="book-grid" id="book-step-datetime">
@@ -1817,7 +1828,7 @@ r.addEventListener('input',u);u()})();</script>
           </div>
           <div class="book-cal__week" id="cal-weekdays"></div>
           <div class="book-cal__grid" id="cal-days"></div>
-          <p class="book-cal__note">Times are shown in Bangkok time (ICT, UTC+7).</p>
+          <p class="book-cal__note" id="cal-tz">Times are shown in your time zone.</p>
         </div>
         <div class="book-slots">
           <b id="slots-date-label">Choose a date on the calendar</b>
@@ -1897,7 +1908,7 @@ r.addEventListener('input',u);u()})();</script>
 
     <div class="modal__body modal__success" id="booking-success-state" hidden>
       <p class="eyebrow">Booking confirmed</p>
-      <h3>Thank you, your meeting is booked</h3>
+      <h3>Thank you, your call is booked</h3>
       <p class="modal__lede" id="booking-success-text">We'll send a confirmation with connection details to the contact you provided.</p>
       <button class="btn-quiet" data-close-modal style="margin-top:8px">Close window</button>
     </div>
@@ -1975,7 +1986,7 @@ r.addEventListener('input',u);u()})();</script>
           <p class="eyebrow" style="margin-top:26px">What happens next</p>
           <ol class="contact-steps">
             <li><b>1</b><span>We review your request and learn how your business works</span></li>
-            <li><b>2</b><span>We schedule a free strategy session</span></li>
+            <li><b>2</b><span>We schedule a free review: a call or a chat</span></li>
             <li><b>3</b><span>We show you exactly what can be automated and where to start</span></li>
             <li><b>4</b><span>The decision on next steps is yours</span></li>
           </ol>
@@ -2011,7 +2022,7 @@ r.addEventListener('input',u);u()})();</script>
 <!-- ========== sticky bottom CTA bar ========== -->
 <div class="stickybar" id="stickybar">
   <p>Ready to free your business from routine? We'll set up AI employees to take it over.</p>
-  <button class="btn btn--sm" data-open-modal="contact">Book a free strategy session</button>
+  <button class="btn btn--sm" data-open-modal="contact">Get a free process review</button>
 </div>
 
 <script>
@@ -2033,7 +2044,7 @@ r.addEventListener('input',u);u()})();</script>
   /* ---------- send the request to /api/lead ---------- */
   function sendLead(formKey, data){
     /* a locally opened file has nowhere to send to, the endpoint lives only on the server */
-    if(location.protocol === 'file:') return;
+    if(location.protocol === 'file:') return Promise.resolve({ok:true});
     var params = new URLSearchParams(location.search);
     var utm = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']
       .map(function(k){ var v = params.get(k); return v ? k + '=' + v : null; })
@@ -2045,16 +2056,12 @@ r.addEventListener('input',u);u()})();</script>
       utm: utm
     };
     Object.keys(data || {}).forEach(function(k){ if(data[k]) payload[k] = data[k]; });
-    try{
-      fetch('/api/lead', {
+    return fetch('/api/lead', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify(payload),
         keepalive: true
-      }).then(function(r){
-        if(!r.ok) console.error('lead: server returned', r.status);
-      }).catch(function(err){ console.error('lead: sending failed', err); });
-    }catch(err){ console.error('lead: sending failed', err); }
+      });
   }
   function fieldValue(form, selector){
     var el = form.querySelector(selector);
@@ -2279,6 +2286,21 @@ r.addEventListener('input',u);u()})();</script>
       if(prevBtn) prevBtn.addEventListener('click', function(){ if(monthOffset > 0){ monthOffset--; buildMonth(); } });
       if(nextBtn) nextBtn.addEventListener('click', function(){ if(monthOffset < 1){ monthOffset++; buildMonth(); } });
 
+      /* слоты заданы по Бангкоку (UTC+7), клиенту показываем его местное время */
+      function toLocal(d, t){ var p = t.split(':'); return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), +p[0] - 7, +p[1])); }
+      function hm(d){ return pad2(d.getHours()) + ':' + pad2(d.getMinutes()); }
+      function dayText(d){ return d.getDate() + ' ' + MONTHS[d.getMonth()]; }
+      function utc(d){ var o = -(d || new Date()).getTimezoneOffset(), a = Math.abs(o); return 'UTC' + (o < 0 ? '-' : '+') + Math.floor(a / 60) + (a % 60 ? ':' + pad2(a % 60) : ''); }
+      function slotClient(){
+        if(isManualTime) return dayText(selectedDate) + ', ' + selectedSlot + ' (your time)';
+        var l = toLocal(selectedDate, selectedSlot); return dayText(l) + ', ' + hm(l) + ' (your time)';
+      }
+      function slotOwner(){
+        if(isManualTime) return slotClient() + ', ' + utc(selectedDate);
+        return slotClient() + ', ' + utc(toLocal(selectedDate, selectedSlot)) + ' = ' + dayText(selectedDate) + ', ' + selectedSlot + ' (Bangkok time)';
+      }
+      var tzNote = document.getElementById('cal-tz'); if(tzNote) tzNote.textContent = 'Times are shown in your time zone: ' + utc() + '.';
+
       function selectDate(date){
         selectedDate = date; selectedSlot = null;
         slotsLabel.textContent = date.getDate() + ' ' + MONTHS[date.getMonth()];
@@ -2291,9 +2313,10 @@ r.addEventListener('input',u);u()})();</script>
           return;
         }
         var TIMES = ['10:00','11:00','13:00','14:30','16:00','17:30'];
-        TIMES.forEach(function(t){
+        TIMES.map(function(t){ return [t, toLocal(date, t)]; }).filter(function(x){ return x[1] > new Date(Date.now() + 36e5); }).forEach(function(x){
+          var t = x[0], loc = x[1];
           var b = document.createElement('button');
-          b.type = 'button'; b.className = 'slot-btn'; b.textContent = t + ' (ICT)';
+          b.type = 'button'; b.className = 'slot-btn'; b.textContent = hm(loc) + (loc.getDate() !== date.getDate() ? ' · ' + dayText(loc) : '');
           b.addEventListener('click', function(){
             slotsList.querySelectorAll('.slot-btn').forEach(function(x){ x.classList.remove('selected'); });
             b.classList.add('selected');
@@ -2381,13 +2404,12 @@ r.addEventListener('input',u);u()})();</script>
       function goToDetails(){
         if(!selectedDate || !selectedSlot) return;
         closeManualCal();
-        var tz = isManualTime ? ' (your time)' : ' (ICT)';
-        var slotText = selectedDate.getDate() + ' ' + MONTHS[selectedDate.getMonth()] + ', ' + selectedSlot + tz;
+        var slotText = slotClient();
         if(bookingFromContact){
           var cf = document.getElementById('contact-form');
           if(cf){
             var slotInput = cf.querySelector('[name="slot"]');
-            if(slotInput) slotInput.value = slotText;
+            if(slotInput) slotInput.value = slotOwner();
           }
           var slotSummary = document.getElementById('contact-slot-summary');
           if(slotSummary){ slotSummary.hidden = false; slotSummary.textContent = 'Selected time: ' + slotText + ' \u00b7 change'; }
@@ -2414,20 +2436,20 @@ r.addEventListener('input',u);u()})();</script>
       if(form) form.addEventListener('submit', function(e){
         e.preventDefault();
         var contact = form.querySelector('[name="contact"]').value;
-        var tz = isManualTime ? ' (your time)' : ' (ICT)';
-        sendLead('booking', {
+        var slotShown = slotClient();
+        var req = sendLead('booking', {
           name: fieldValue(form, '[name="name"]'),
           contact: contact,
           industry: fieldValue(form, '[name="industry"]'),
           message: fieldValue(form, '[name="note"]'),
           website: fieldValue(form, '[name="website"]'),
-          slot: selectedDate.getDate() + ' ' + MONTHS[selectedDate.getMonth()] + ', ' + selectedSlot + tz
+          slot: slotOwner()
         });
-        successText.textContent = 'Booked for ' + selectedDate.getDate() + ' ' + MONTHS[selectedDate.getMonth()] + ' at ' + selectedSlot + tz + '. We\'ll send a confirmation to ' + contact + '.';
-        stepDetails.hidden = true;
         var mainBookingBody = document.querySelector('#modal-booking .modal__body:not(.modal__success)');
-        if(mainBookingBody) mainBookingBody.hidden = true;
-        successState.hidden = false;
+        window.mwLead(form, req, function(){
+          successText.textContent = 'You are booked for ' + slotShown + '. We will send a confirmation to ' + contact + '.';
+          stepDetails.hidden = true; if(mainBookingBody) mainBookingBody.hidden = true; successState.hidden = false;
+        }, function(){ successState.hidden = true; if(mainBookingBody) mainBookingBody.hidden = false; stepDatetime.hidden = true; stepDetails.hidden = false; });
       });
 
       buildMonth();
@@ -2460,7 +2482,7 @@ r.addEventListener('input',u);u()})();</script>
       if(!form) return;
       form.addEventListener('submit', function(e){
         e.preventDefault();
-        sendLead('contact', {
+        var req = sendLead('contact', {
           name: fieldValue(form, '[name="name"]'),
           company: fieldValue(form, '[name="company"]'),
           contact: fieldValue(form, '[name="contact"]'),
@@ -2469,8 +2491,7 @@ r.addEventListener('input',u);u()})();</script>
           website: fieldValue(form, '[name="website"]'),
           slot: fieldValue(form, '[name="slot"]')
         });
-        formState.hidden = true;
-        successState.hidden = false;
+        window.mwLead(form, req, function(){ formState.hidden = true; successState.hidden = false; }, function(){ formState.hidden = false; successState.hidden = true; });
       });
       document.querySelectorAll('[data-close-modal]').forEach(function(el){
         el.addEventListener('click', function(){
@@ -2789,9 +2810,9 @@ r.addEventListener('input',u);u()})();</script>
     });
     dayPct.textContent = Math.round(ce*62);
     dayCnt.textContent = Math.round(ce*118);
-    F[0].textContent = Math.round(ce*62) + '%';
-    F[1].textContent = Math.round(ce*140);
-    F[2].textContent = (ce*6).toFixed(1);
+    if(F[0]) F[0].textContent = Math.round(ce*62) + '%';
+    if(F[1]) F[1].textContent = Math.round(ce*140);
+    if(F[2]) F[2].textContent = (ce*6).toFixed(1);
     daySteps.forEach(function(li,i){ li.classList.toggle('on', p > i*(0.42/Math.max(1,daySteps.length-1)) + 0.03); });
 
     /* — block 03 — */
@@ -2803,9 +2824,9 @@ r.addEventListener('input',u);u()})();</script>
        keep moving throughout the scroll instead of stalling at the start or
        freezing before the end of the pinned section */
     var qge = countEase(q);
-    G[0].textContent = Math.round(qge*78) + '%';
-    G[1].textContent = Math.round(qge*9 + (q>0.02?1:0));
-    G[2].textContent = Math.round(qge*28);
+    if(G[0]) G[0].textContent = Math.round(qge*78) + '%';
+    if(G[1]) G[1].textContent = Math.round(qge*9 + (q>0.02?1:0));
+    if(G[2]) G[2].textContent = Math.round(qge*28);
 
     if(q > 0.06){ els.forEach(function(el,i){ el.classList.toggle('gone', q > 0.06 + i*0.045); }); }
     else { els.forEach(function(el){ el.classList.remove('gone'); }); }
@@ -2912,9 +2933,9 @@ r.addEventListener('input',u);u()})();</script>
     {t:'Industries', h:'index.html#s-industries'},
     {t:'Digital services', h:'digital.html', page:'digital.html', sub:[
       ['All digital services','digital.html#services'],
-      ['Websites and landing pages','digital.html#svc-sites'],
-      ['Chatbots','digital.html#svc-bots'],
-      ['Custom CRM systems','digital.html#svc-crm'],
+      ['Websites and landing pages','website.html'],
+      ['Chatbots','chatbot.html'],
+      ['Custom CRM systems','crm.html'],
       ['Process automation','digital.html#svc-automation'],
       ['Analytics and dashboards','digital.html#svc-data'],
       ['Use-case examples','digital.html#cases'],
@@ -2994,6 +3015,7 @@ r.addEventListener('input',u);u()})();</script>
 })();
 </script>
 <!-- mw-shared:end -->
+<script src="/boost.js" defer></script>
 <script src="/contact-widget.js" defer></script>
 </body>
 </html>

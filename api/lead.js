@@ -4,7 +4,10 @@
 const FORM_LABELS = {
   booking: 'Бронирование стратегической сессии',
   contact: 'Заявка на разбор',
-  'digital-contact': 'Заявка на Digital-услуги'
+  'digital-contact': 'Заявка на Digital-услуги',
+  'lp-website': 'Заявка: сайт или лендинг',
+  'lp-crm': 'Заявка: CRM',
+  'lp-chatbot': 'Заявка: чат-бот'
 };
 
 const MAX_FIELD = 1500;

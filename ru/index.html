@@ -875,6 +875,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 .hero-c .legal .lede{max-width:60ch}
 </style>
 <style id="mw-fcenter">.footer-bottom{justify-content:center!important;text-align:center;gap:10px 28px!important}.footer-bottom .legal-links{justify-content:center}</style>
+<link rel="stylesheet" href="/boost.css">
 </head>
 <body>
 
@@ -916,9 +917,9 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <div class="navitem">
         <a href="digital.html">Digital-услуги <svg viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="dropdown">
-          <a href="digital.html#svc-sites">Сайты и лендинги</a>
-          <a href="digital.html#svc-bots">Telegram / LINE / WhatsApp боты</a>
-          <a href="digital.html#svc-crm">Персональные CRM-системы</a>
+          <a href="website.html">Сайты и лендинги</a>
+          <a href="chatbot.html">Telegram / LINE / WhatsApp боты</a>
+          <a href="crm.html">Персональные CRM-системы</a>
           <a href="digital.html#svc-data">Дашборды и аналитика</a>
           <a href="digital.html#cases">Примеры применений</a>
           <a href="digital.html#calculator">Калькулятор стоимости</a>
@@ -927,7 +928,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       </div>
       <a href="#s-sys">Как мы работаем</a><a href="about.html">О компании</a>
     </nav>
-    <button class="btn btn--sm btn--shine" data-open-modal="booking">Бесплатная сессия</button>
+    <button class="btn btn--sm btn--shine" data-open-modal="booking">Бесплатный разбор</button>
     <a class="lang-sw" href="/" hreflang="en" lang="en" title="English version">EN</a>
     <button class="mnav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav-panel">
       <span></span><span></span><span></span>
@@ -944,28 +945,59 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
     <a href="about.html">О компании</a>
   </nav>
   <a class="lang-sw" href="/" hreflang="en" lang="en" title="English version">EN</a>
-  <button class="btn btn--lg" data-open-modal="booking" style="width:100%;justify-content:center">Бесплатная сессия</button>
+  <button class="btn btn--lg" data-open-modal="booking" style="width:100%;justify-content:center">Бесплатный разбор</button>
 </div>
 
 <main>
 
 <!-- ========== 01 · HERO — sonar ground, centered ========== -->
-<section class="hero" aria-labelledby="h-hero">
+<section class="hero hero--live" aria-labelledby="h-hero">
   <div class="hero__canvas" aria-hidden="true"><canvas id="sonar"></canvas></div>
   <div class="hero__wash" aria-hidden="true"></div>
 
-  <div class="hero__in">
-    <p class="eyebrow rv">AI-сотрудники и AI-отделы для бизнеса</p>
-    <h1 id="h-hero" class="rv">Автоматизируем рутинные процессы бизнеса, <em>чтобы вы могли сосредоточиться на росте.</em></h1>
-    <p class="lede hero__lede rv">AI-сотрудники и AI-команды берут на себя: заявки, продажи, привлечение, маркетинг, поддержку и отчётность, от первого обращения до результата. Вы принимаете ключевые решения. AI выполняет работу.</p>
+  <div class="hero__in"><div>
+    <p class="eyebrow rv">AI-сотрудники, отделы и системы</p>
+    <h1 id="h-hero" class="rv">Автоматизируем рутинные процессы бизнеса, <em>чтобы вы могли сосредоточиться на росте</em></h1>
+    <p class="lede hero__lede rv">Создаём AI-сотрудников, целые AI-отделы и системы: они ведут привлечение, продажи, маркетинг, поддержку, документы и отчётность. Вы принимаете ключевые решения, AI выполняет работу.</p>
     <div class="hero__actions rv">
-      <button class="btn btn--lg" data-open-modal="booking">Забронировать бесплатную стратегическую сессию
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
-      <a class="btn-quiet" href="#s-day">Посмотреть, как это работает</a>
+      <button class="btn btn--lg" data-open-modal="booking">Получить бесплатный разбор<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <a class="btn-quiet" href="#film" data-film>Смотреть видео, 60 секунд</a>
     </div>
-    <p class="hero__micro rv"><span>15 минут</span><span>разбор ваших процессов</span><span>без презентации услуг</span></p>
+    <ul class="facts rv"><li><b>6 направлений</b>от первого контакта до отчёта</li><li><b>от 69 000 ₽</b>за одного AI-сотрудника</li><li><b>2-3 недели</b>типичный срок запуска</li></ul><p class="newc rv"><b>−20%</b>новым клиентам на первый проект</p>
+  </div>
+    <div class="os rv" data-m="2" data-os='[{"c": "1 роль", "x": "Закрывает одну роль целиком: выберите самую горячую рутину и начните с неё.", "p": "от 69 000 ₽", "u": "ai-starter.html"}, {"c": "3 роли", "x": "Несколько ролей работают вместе и передают друг другу клиента с историей.", "p": "от 246 000 ₽", "u": "ai-pro.html"}, {"c": "Система", "x": "Отделы, CRM, документы и отчёты собраны в одну систему под ваш бизнес.", "p": "от 590 000 ₽", "u": "ai-custom.html"}]'>
+      <div class="os__tabs" role="group" aria-label="Что можно автоматизировать: от одной роли до системы"><button type="button" aria-pressed="false">AI-сотрудник</button><button type="button" aria-pressed="false">AI-отдел</button><button type="button" aria-pressed="true">AI-система</button></div>
+      <div class="os__b"><svg class="os__l" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true"><path d="M300 210 C230 210 200 70 130 70" pathLength="100" data-i="0"/><path d="M300 210 C230 210 200 210 130 210" pathLength="100" data-i="1"/><path d="M300 210 C230 210 200 350 130 350" pathLength="100" data-i="2"/><path d="M300 210 C370 210 400 70 470 70" pathLength="100" data-i="3"/><path d="M300 210 C370 210 400 210 470 210" pathLength="100" data-i="4"/><path d="M300 210 C370 210 400 350 470 350" pathLength="100" data-i="5"/></svg>
+        <div class="os__c"><span class="os__t" data-i="0"><img src="/img/os/g-funnel.webp" width="192" height="192" alt="" decoding="async"><b>Привлечение</b><small>пишет первым</small></span><span class="os__t" data-i="1"><img src="/img/os/g-handshake.webp" width="192" height="192" alt="" decoding="async"><b>Продажи</b><small>ведёт сделку</small></span><span class="os__t" data-i="2"><img src="/img/os/g-megaphone.webp" width="192" height="192" alt="" decoding="async"><b>Маркетинг</b><small>готовит контент</small></span></div>
+        <div class="os__core"><img src="/img/os/a-ai.webp" width="256" height="256" alt=""><b>Система</b></div>
+        <div class="os__c"><span class="os__t" data-i="3"><img src="/img/os/g-lifebuoy.webp" width="192" height="192" alt="" decoding="async"><b>Поддержка</b><small>отвечает 24/7</small></span><span class="os__t" data-i="4"><img src="/img/os/g-doc.webp" width="192" height="192" alt="" decoding="async"><b>Документы</b><small>счета и оплаты</small></span><span class="os__t" data-i="5"><img src="/img/os/g-chart.webp" width="192" height="192" alt="" decoding="async"><b>Аналитика</b><small>отчёт за день</small></span></div></div>
+      <div class="os__f" aria-live="off"><p>Отделы, CRM, документы и отчёты собраны в одну систему под ваш бизнес.</p><a href="ai-custom.html"><b>от 590 000 ₽</b><span>Подробнее</span></a></div>
+    </div>
   </div>
 </section>
+
+
+<section class="film" id="film" aria-labelledby="h-film"><div class="wrap">
+  <div class="film__v" data-hd="/video/intro-ru-1080.mp4" data-sd="/video/intro-ru-720.mp4" data-cc="/video/intro-ru.vtt"><img src="/video/intro-ru.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <button class="film__p" type="button"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></i><span><b id="h-film">METRAWEN за 60 секунд</b><small>Как шесть направлений бизнеса складываются в одну систему</small></span></button></div>
+</div><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "METRAWEN за 60 секунд", "description": "Как шесть направлений бизнеса складываются в одну систему", "thumbnailUrl": "https://metrawen.com/video/intro-ru.jpg", "uploadDate": "2026-12-23", "duration": "PT60S", "contentUrl": "https://metrawen.com/video/intro-ru-1080.mp4"}</script></section>
+
+<section class="demos" id="demos" aria-labelledby="h-demos">
+  <div class="wrap">
+    <div class="demos__head"><h2 id="h-demos">Не верьте на слово, откройте и попробуйте</h2><p>Рабочие примеры наших систем. Нажимайте кнопки, записывайтесь, двигайте сделки.</p></div>
+    <div class="demos__row" tabindex="0" role="region" aria-labelledby="h-demos"><a class="shot" href="demo/cafe-bot.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-cafe-bot.webp" width="900" height="563" loading="lazy" decoding="async" alt="Бот брони столиков"></span><span class="shot__b"><b>Бот брони столиков</b><span>Гость бронирует за минуту, заявка уходит администратору</span><em>Открыть пример</em></span></a><a class="shot" href="demo/crm-clinic.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-crm-clinic.webp" width="900" height="563" loading="lazy" decoding="async" alt="CRM для клиники"></span><span class="shot__b"><b>CRM для клиники</b><span>Запись, план лечения и напоминания на одном экране</span><em>Открыть пример</em></span></a><a class="shot" href="demo/realty-landing.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-realty-landing.webp" width="900" height="563" loading="lazy" decoding="async" alt="Сайт агентства недвижимости"></span><span class="shot__b"><b>Сайт агентства недвижимости</b><span>Подбор квартиры, ипотека и запись на просмотр</span><em>Открыть пример</em></span></a><a class="shot" href="demo/lume-bot.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-lume-bot.webp" width="900" height="563" loading="lazy" decoding="async" alt="Бот записи в салон"></span><span class="shot__b"><b>Бот записи в салон</b><span>Услуга, мастер и время без администратора</span><em>Открыть пример</em></span></a><a class="shot" href="demo/marketplace-dashboard.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-marketplace-dashboard.webp" width="900" height="563" loading="lazy" decoding="async" alt="Продажи на WB и Ozon"></span><span class="shot__b"><b>Продажи на WB и Ozon</b><span>Видно, сколько зарабатывает каждый товар</span><em>Открыть пример</em></span></a><a class="shot" href="demo/crm-renovation.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-crm-renovation.webp" width="900" height="563" loading="lazy" decoding="async" alt="CRM для студии ремонта"></span><span class="shot__b"><b>CRM для студии ремонта</b><span>От замера до оплаты, ни одна смета не теряется</span><em>Открыть пример</em></span></a><a class="shot" href="demo/lume-landing.html?v=pro" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-lume-landing.webp" width="900" height="563" loading="lazy" decoding="async" alt="Лендинг салона красоты"></span><span class="shot__b"><b>Лендинг салона красоты</b><span>Услуги, цены и запись на одной странице</span><em>Открыть пример</em></span></a><a class="shot" href="demo/price-dashboard.html" target="_blank" rel="noopener"><span class="shot__img"><img src="/img/shots/ru-price-dashboard.webp" width="900" height="563" loading="lazy" decoding="async" alt="Цены конкурентов"></span><span class="shot__b"><b>Цены конкурентов</b><span>Сравнение цен и подсказки, где вы теряете продажи</span><em>Открыть пример</em></span></a></div>
+    <p class="demos__note">Это демонстрации: компании и данные в них вымышленные.</p>
+  </div>
+</section>
+
+<section class="sec meet" id="meet" aria-labelledby="h-meet"><div class="wrap meet__g"><div><h2 class="h2 rv" id="h-meet">Поговорите с AI‑сотрудником прямо сейчас</h2><p class="lede rv">Елена отвечает посетителям этого сайта: рассказывает об услугах, считает стоимость и передаёт сложные вопросы человеку. Это одна роль из многих, которые мы создаём.</p></div>
+    <aside class="live rv" aria-label="Елена, AI-менеджер METRAWEN · онлайн">
+      <div class="live__h"><span class="live__av"><img src="/chat-ru.jpg" width="200" height="200" alt=""><i></i></span><div><b>Елена</b><span>AI-менеджер METRAWEN · онлайн</span></div></div>
+      <div class="live__b"><p class="live__m">Здравствуйте! Я Елена, AI-менеджер METRAWEN. Отвечаю на вопросы, считаю стоимость и подбираю решение.</p><button class="live__q" type="button" data-ask="Сколько стоит AI-сотрудник для моего бизнеса?">Сколько стоит AI-сотрудник для моего бизнеса?</button><button class="live__q" type="button" data-ask="Что можно автоматизировать в первую очередь?">Что можно автоматизировать в первую очередь?</button><button class="live__q" type="button" data-ask="Нужен бот, который принимает заявки">Нужен бот, который принимает заявки</button>
+        <button class="live__in" type="button" data-ask="">Напишите свой вопрос<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <p class="live__f">Это не картинка: так работает AI-сотрудник, которого мы делаем для клиентов. Проверьте его в деле.</p></div>
+    </aside>
+  </div></section>
 
 <!-- ========== industries strip — moved below hero ========== -->
 <section class="industries">
@@ -978,15 +1010,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   </div>
 </section>
 
-<!-- ========== stats strip — global AI adoption, sourced ========== -->
-<section class="stat-strip" style="padding-block:clamp(48px,6vw,72px)">
-  <div class="wrap">
-    <p class="chips__t rv" style="margin-bottom:24px">Бизнес по всему миру уже применяет автоматизацию</p>
-  </div>
-  <div class="marquee rv" id="statsmarquee">
-    <div class="marquee__track" id="statrow" style="--dur:56s;--dir:normal"></div>
-  </div>
-</section>
 
 <!-- ========== 02 · КУДА УХОДИТ ДЕНЬ ========== -->
 <section class="sec stage" id="s-day" aria-labelledby="h-day">
@@ -1023,17 +1046,13 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
               <span>Выделено золотым: повтор</span>
             </div>
           </div>
-          <div class="figs">
-            <div><b class="mono" id="f1">0</b><p>рабочего дня уходит на повторяющиеся действия</p><small>оценка по разбору процессов</small></div>
-            <div><b class="mono" id="f2">0</b><p>задач и обращений в день проходит через одного человека</p><small>сервисный бизнес, средняя смена</small></div>
-            <div><b class="mono" id="f3">0</b><p>часов в неделю тратится на сбор отчётности руками</p><small>без единой системы данных</small></div>
-          </div>
           <p class="note">Цифры иллюстративные: реальные считаем на разборе вашего бизнеса.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
+
 
 <!-- ========== 06 · ДО / ПОСЛЕ ========== -->
 <div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/chaos.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Спутанные нити превращаются в одну линию"><figcaption><b>Рутина превращается в один ровный процесс</b><span>Нити задач, напоминаний и переписок собираются в одну линию, за которой следит AI.</span></figcaption></figure></div>
@@ -1046,7 +1065,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="lede rv" style="max-width:none">AI-сотрудник или целая AI-команда берёт на себя заметную часть ежедневной работы: от поиска клиентов до отчётов.</p>
     </div>
 
-    <figure class="vband rv" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/crm.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Всё в одной понятной картине</b><span>Ответы, данные и отчёты больше не живут в пяти местах, а собираются там, где ими удобно пользоваться.</span></figcaption></figure>
+    <figure class="vband rv m-hide" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/crm.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Всё в одной понятной картине</b><span>Ответы, данные и отчёты больше не живут в пяти местах, а собираются там, где ими удобно пользоваться.</span></figcaption></figure>
 
     <div class="compare-wrap">
       <div class="compare-mid" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -1089,33 +1108,34 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
         </div>
         <div class="compare-item">
           <b>Ответ за секунды, в любое время</b>
-          <span>AI-сотрудник отвечает сразу: днём, ночью, в выходной, без задержек, и это обычно до 30% меньше упущенных заявок из-за медленного первого ответа.</span>
+          <span>AI-сотрудник отвечает сразу: днём, ночью и в выходной. Клиент не успевает уйти к тому, кто ответил быстрее.</span>
         </div>
         <div class="compare-item">
           <b>Карточка клиента обновляется сама</b>
-          <span>Каждое обращение сразу попадает в CRM без переноса руками, что снимает 5–10 часов ручного ввода данных в месяц у среднего администратора.</span>
+          <span>Каждое обращение попадает в CRM само, без переноса руками и опечаток.</span>
         </div>
         <div class="compare-item">
           <b>Напоминания уходят по расписанию</b>
-          <span>AI-сотрудник сам напоминает о визите и догоняет неоплаченный счёт вовремя, что на практике снижает число неявок и просрочек на 15–25%.</span>
+          <span>AI-сотрудник сам напоминает о визите и о неоплаченном счёте в назначенное время.</span>
         </div>
         <div class="compare-item">
           <b>Отчёт готов в реальном времени</b>
-          <span>Цифры дня видны сразу, решения принимаются сегодня, а не в конце недели, и это экономит несколько часов ручной сверки таблиц каждую неделю.</span>
+          <span>Цифры дня видны сразу, поэтому решения принимаются сегодня, а не в конце недели.</span>
         </div>
         <div class="compare-item">
           <b>AI‑сотрудник ищет клиентов постоянно</b>
-          <span>Привлечение идёт фоном каждый день, а не только когда у менеджера есть свободная минута, что на практике даёт до 20–40% дополнительных обработанных лидов в месяц без нового найма.</span>
+          <span>Привлечение идёт каждый день, а не только когда у менеджера есть свободная минута.</span>
         </div>
         <div class="compare-item">
           <b>AI‑отдел закрывает работу нескольких ролей сразу</b>
-          <span>Продажи, поддержка и документы ведутся параллельно, а человек подключается там, где нужно решение, что по деньгам обычно эквивалентно 1–3 штатным ставкам в месяц.</span>
+          <span>Продажи, поддержка и документы ведутся параллельно, а человек подключается там, где нужно решение.</span>
         </div>
       </div>
     </div>
 
   </div>
 </section>
+
 
 <!-- ========== 03 · ЧТО БЕРЁТ НА СЕБЯ METRAWEN ========== -->
 <div class="wrap vband-wrap"><figure class="vband rv vband--r"><img src="/img/team.webp" width="1600" height="900" loading="lazy" decoding="async" alt="AI-команда за рабочим столом"><figcaption><b>AI-команда работает рядом с вашей</b><span>Сотрудники и отделы подключаются к вашим каналам и данным, а не заменяют их.</span></figcaption></figure></div>
@@ -1138,7 +1158,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
         <div>
           <p class="dir4__lead">Почему это AI-сотрудник, а не ещё один человек в штате</p>
-          <div class="dir4" id="dir4">
+          <div class="dir4 m-rail" id="dir4">
             <div class="dir4__card" data-n="0">
               <span class="dir4__ill" aria-hidden="true"><img src="/img/v-night.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span>
               <span class="dir4__tag">24/7 · 365</span>
@@ -1167,11 +1187,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
             <div class="branch__c branch__c--hum"><b>Человек решает</b>
               <p>Спецусловия, крупные сделки, конфликты, исключения: приходят к человеку уже собранными, с историей и предложением.</p></div>
           </div>
-          <div class="figs">
-            <div><b class="mono" id="g1">0</b><p>типовых задач закрывается без человека</p><small>после настройки правил</small></div>
-            <div><b class="mono" id="g2">0</b><p>секунд до первого ответа клиенту в любое время суток</p><small>включая ночь и выходные</small></div>
-            <div><b class="mono" id="g3">0</b><p>часов в неделю возвращается команде на работу с людьми</p><small>иллюстративная оценка</small></div>
-          </div>
         </div>
       </div>
 
@@ -1180,37 +1195,384 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
 
   <div class="wrap">
     <figure class="vband rv vband--r" style="margin-bottom:clamp(28px,4vw,48px)"><img src="/img/data.webp" width="1600" height="900" loading="lazy" decoding="async" alt=""><figcaption><b>Освободившиеся часы идут в рост</b><span>Время, которое уходило на рутину, достаётся клиентам, предложениям и новым направлениям.</span></figcaption></figure>
-    <div class="growth-chain rv">
-      <p class="growth-chain__lead">Освобождённые часы — это не пауза, а ресурс: время идёт в развитие, а не в рутину. Дальше это считается в цифрах:</p>
-      <div class="growth-chain__row">
-        <span class="growth-chain__item">Экономия 20–40 ч в месяц</span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item">70–80% этого времени — в развитие</span>
-        </span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item">+20–30% эффективности процессов</span>
-        </span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item">+20–40% заявок и повторных заказов</span>
-        </span>
-        <span class="growth-chain__pair">
-          <svg class="growth-chain__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
-          <span class="growth-chain__item growth-chain__item--final">Рост прибыли на 15–30%</span>
-        </span>
-      </div>
-      <p class="note" style="margin-top:14px">Цифры иллюстративные: реальные считаем на разборе вашего бизнеса.</p>
+    <div class="loss rv" id="loss" data-p='{"once": 69000, "month": 9900, "ok": "AI-сотрудник Starter вернёт вложения примерно за {n}, если вернётся хотя бы половина этих клиентов.", "no": "При таком объёме AI-сотрудник пока окупается долго. Начните с чат-бота от 12 200 ₽ или аудита: не продадим лишнего."}'>
+      <div class="loss__l"><h3>Посчитайте на своих цифрах, сколько стоит медленный ответ</h3><label><span>Заявок в месяц<output id="o-n" for="l-n"></output></span><input type="range" id="l-n" min="10" max="1000" step="10" value="150"></label><label><span>Остаются без быстрого ответа<output id="o-m" for="l-m"></output></span><input type="range" id="l-m" min="5" max="80" step="5" value="25"></label><label><span>Из них купили бы<output id="o-c" for="l-c"></output></span><input type="range" id="l-c" min="5" max="60" step="5" value="20"></label><label><span>Средний чек<output id="o-a" for="l-a"></output></span><input type="range" id="l-a" min="500" max="100000" step="500" value="8000"></label></div>
+      <div class="loss__r"><p class="loss__k">Выручка, которую вы можете терять каждый месяц</p><p class="loss__v" id="l-v" aria-live="polite"></p><p class="loss__p" id="l-p"></p><p class="loss__n">Расчёт по вашим цифрам: заявки × доля без быстрого ответа × доля покупателей × средний чек. Окупаемость считаем по выручке, если вернётся половина этих клиентов.</p><button class="btn btn--lg btn--shine" data-open-modal="booking">Получить бесплатный разбор<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
     </div>
-    <div class="ctaline">
-      <p>Разберём ваши процессы и покажем, что из этого можно передать AI-сотрудникам, а что должно остаться за людьми.</p>
-      <button class="btn btn--lg" data-open-modal="contact">Забронировать бесплатную стратегическую сессию
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button>
-    </div>
-    <p class="note">Стоимость: аудит от 16 300 ₽, AI-сотрудник от 69 000 ₽, AI-агенты от 246 000 ₽, система из нескольких AI-отделов от 590 000 ₽. Точная цена считается после разбора под ваши задачи и объём и приходит отдельным коммерческим предложением.</p>
+    <p class="note">Стоимость: аудит от 16 300 ₽, AI-сотрудник от 69 000 ₽, AI-отдел от 246 000 ₽, система из нескольких AI-отделов от 590 000 ₽. Точная цена считается после разбора под ваши задачи и объём и приходит отдельным коммерческим предложением.</p>
   </div>
 </section>
+
+
+<section class="sec" id="s-formats" aria-labelledby="h-formats" style="padding-top:clamp(40px,4.5vw,72px)">
+  <div class="wrap">
+    <div class="dir-head">
+      <p class="eyebrow" style="justify-content:center">Форматы внедрения</p>
+      <h2 class="h2" id="h-formats" style="margin-top:20px;max-width:none">От отдельного AI‑сотрудника до целого отдела</h2>
+      <p class="lede" style="max-width:none">Формат растёт с бизнесом: AI-сотрудник → AI-команда → AI-отдел → система. Можно начать с одной задачи и расширяться по мере результата.</p>
+    </div>
+
+    <div class="formats-grid m-rail">
+      <a class="format-card rv" href="ai-audit.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">01</span>
+            <span class="format-card__badge">Быстрый старт</span>
+          </div>
+          <h3>AI Opportunity Audit</h3>
+          <p>Полный аудит бизнес-процессов и метрик: что автоматизировать в первую очередь, а что не трогать.</p>
+          <p class="fc-price"><b>от 16 300 ₽</b><span>разово, 1-2 дня</span></p>
+          <span class="format-card__more">Подробнее об аудите
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="fcScanGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="rgb(196,161,101)" stop-opacity="0"/>
+                <stop offset=".5" stop-color="rgb(196,161,101)" stop-opacity=".7"/>
+                <stop offset="1" stop-color="rgb(196,161,101)" stop-opacity="0"/>
+              </linearGradient>
+              <clipPath id="fcAuditClip"><rect x="14" y="14" width="130" height="100" rx="12"/></clipPath>
+            </defs>
+            <g class="art-float">
+              <rect class="art-panel" x="14" y="14" width="130" height="100" rx="12"/>
+              <g clip-path="url(#fcAuditClip)">
+                <rect class="art-bar" x="30" y="76" width="14" height="26" rx="3"/>
+                <rect class="art-bar--hi" x="54" y="56" width="14" height="46" rx="3"/>
+                <rect class="art-bar" x="78" y="66" width="14" height="36" rx="3"/>
+                <rect class="art-bar--hi" x="102" y="42" width="14" height="60" rx="3"/>
+                <rect class="art-bar" x="126" y="88" width="12" height="14" rx="3"/>
+                <rect class="art-scan" x="14" y="14" width="130" height="3" fill="url(#fcScanGrad)"/>
+              </g>
+              <text class="art-label" x="14" y="130">АУДИТ</text>
+              <path class="art-line" d="M144 60 H188"/>
+              <circle class="art-pulse" cx="144" cy="60" r="3" style="--dx:44px;--dy:0px"/>
+              <circle class="art-panel--hi" cx="198" cy="60" r="18" fill="rgba(196,161,101,.12)" stroke="rgba(196,161,101,.5)"/>
+              <text class="art-label" x="198" y="64" text-anchor="middle" style="font-size:10px">100%</text>
+            </g>
+          </svg>
+        </div>
+      </a>
+
+      <a class="format-card format-card--hi rv" href="ai-starter.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">02</span>
+            <span class="format-card__badge">Популярный выбор</span>
+          </div>
+          <h3>AI Employee · Starter</h3>
+          <p>Один AI-сотрудник закрывает одну роль полностью — заявки, продажи, запись, поддержку, аналитику и другие функции — без ручной доработки за ним.</p>
+          <p class="fc-price"><b>от 69 000 ₽</b><span>+ 9 900 ₽ в месяц за сопровождение</span></p>
+          <span class="format-card__more">Подробнее о Starter
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="art-line" d="M50 75 H96"/>
+            <circle class="art-pulse" cx="50" cy="75" r="3" style="--dx:46px;--dy:0px"/>
+            <g class="art-float">
+              <rect class="art-panel" x="10" y="52" width="40" height="46" rx="12"/>
+              <path d="M22 88 v10 l14-10 z" fill="rgba(16,15,14,.72)" stroke="rgba(196,161,101,.45)" stroke-width="1"/>
+              <circle class="art-dot" cx="22" cy="68" r="3"/>
+              <circle class="art-dot" cx="34" cy="68" r="3"/>
+            </g>
+            <g class="art-float art-float--b">
+              <rect class="art-panel--hi" x="96" y="30" width="110" height="90" rx="14"/>
+              <circle cx="120" cy="56" r="12" fill="rgba(196,161,101,.16)" stroke="rgba(196,161,101,.55)"/>
+              <rect class="art-bar--hi" x="140" y="48" width="52" height="9" rx="4.5"/>
+              <rect class="art-bar" x="140" y="63" width="40" height="7" rx="3.5"/>
+              <rect class="art-bar" x="112" y="86" width="80" height="7" rx="3.5"/>
+              <rect class="art-bar" x="112" y="99" width="56" height="7" rx="3.5"/>
+              <text class="art-label" x="112" y="27" style="font-size:9px">1 РОЛЬ</text>
+            </g>
+          </svg>
+        </div>
+      </a>
+
+      <a class="format-card rv" href="ai-pro.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">03</span>
+            <span class="format-card__badge">Комплексно</span>
+          </div>
+          <h3>AI Employee · Pro</h3>
+          <p>Целый AI-отдел вместо нескольких штатных ролей: продажи, поддержка и документы работают параллельно.</p>
+          <p class="fc-price"><b>от 246 000 ₽</b><span>+ 24 900 ₽ в месяц за сопровождение</span></p>
+          <span class="format-card__more">Подробнее о Pro
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="art-line" d="M56 40 H100 V70"/>
+            <path class="art-line" d="M56 75 H100"/>
+            <path class="art-line" d="M56 110 H100 V80"/>
+            <circle class="art-pulse" cx="56" cy="40" r="3" style="--dx:44px;--dy:30px"/>
+            <circle class="art-pulse art-pulse--2" cx="56" cy="75" r="3" style="--dx:44px;--dy:0px"/>
+            <circle class="art-pulse art-pulse--3" cx="56" cy="110" r="3" style="--dx:44px;--dy:-30px"/>
+            <g class="art-float">
+              <rect class="art-panel" x="10" y="26" width="46" height="28" rx="10"/>
+              <circle class="art-swatch" cx="26" cy="40" r="7" fill="rgb(196,161,101)"/>
+              <text class="art-label" x="38" y="44" style="font-size:9px">Продажи</text>
+            </g>
+            <g class="art-float art-float--b">
+              <rect class="art-panel" x="10" y="61" width="46" height="28" rx="10"/>
+              <circle class="art-swatch" cx="26" cy="75" r="7" fill="rgba(242,236,223,.55)"/>
+              <text class="art-label" x="38" y="79" style="font-size:9px">Сервис</text>
+            </g>
+            <g class="art-float art-float--c">
+              <rect class="art-panel" x="10" y="96" width="46" height="28" rx="10"/>
+              <circle class="art-swatch" cx="26" cy="110" r="7" fill="rgb(143,194,164)"/>
+              <text class="art-label" x="38" y="114" style="font-size:9px">Документы</text>
+            </g>
+            <g class="art-float">
+              <rect class="art-panel--hi" x="100" y="34" width="106" height="82" rx="14"/>
+              <text class="art-label" x="112" y="58" style="font-size:11px">AI-ОТДЕЛ</text>
+              <rect class="art-bar--hi" x="112" y="70" width="82" height="8" rx="4"/>
+              <rect class="art-bar" x="112" y="86" width="60" height="7" rx="3.5"/>
+              <rect class="art-bar" x="112" y="99" width="70" height="7" rx="3.5"/>
+            </g>
+          </svg>
+        </div>
+      </a>
+
+      <a class="format-card rv" href="ai-custom.html">
+        <div>
+          <div class="format-card__top">
+            <span class="format-card__idx">04</span>
+            <span class="format-card__badge">Под задачу</span>
+          </div>
+          <h3>AI System (Custom)</h3>
+          <p>Комплекс из AI-сотрудников и AI-отделов, собранный в единую систему под структуру вашего бизнеса.</p>
+          <p class="fc-price"><b>от 590 000 ₽</b><span>+ от 49 900 ₽ в месяц за сопровождение</span></p>
+          <span class="format-card__more">Подробнее о Custom
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="format-card__art" aria-hidden="true">
+          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="art-line" d="M110 75 L44 30"/>
+            <path class="art-line" d="M110 75 L44 75"/>
+            <path class="art-line" d="M110 75 L44 120"/>
+            <path class="art-line" d="M110 75 L176 30"/>
+            <path class="art-line" d="M110 75 L176 120"/>
+            <circle class="art-pulse" cx="110" cy="75" r="3" style="--dx:-58px;--dy:-38px"/>
+            <circle class="art-pulse art-pulse--2" cx="110" cy="75" r="3" style="--dx:58px;--dy:-38px"/>
+            <circle class="art-pulse art-pulse--3" cx="110" cy="75" r="3" style="--dx:0px;--dy:44px"/>
+            <g class="art-float">
+              <circle class="art-swatch" cx="44" cy="30" r="12" fill="rgba(196,161,101,.7)"/>
+              <circle class="art-swatch" cx="44" cy="75" r="12" fill="rgba(242,236,223,.5)"/>
+              <circle class="art-swatch" cx="44" cy="120" r="12" fill="rgba(143,194,164,.7)"/>
+              <circle class="art-swatch" cx="176" cy="30" r="12" fill="rgba(196,161,101,.4)"/>
+              <circle class="art-swatch" cx="176" cy="120" r="12" fill="rgba(242,236,223,.35)"/>
+            </g>
+            <g class="art-float art-float--b">
+              <circle class="art-panel--hi" cx="110" cy="75" r="26" fill="rgba(196,161,101,.14)" stroke="rgba(196,161,101,.55)"/>
+              <text class="art-label" x="92" y="79" style="font-size:10px">СИСТЕМА</text>
+            </g>
+          </svg>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" id="trust" aria-label="Кто отвечает за проект">
+  <div class="wrap"><div class="trust rv">
+    <div class="trust__p"><img src="/img/founder.webp" width="200" height="200" loading="lazy" alt="Дмитрий Баринов"><div><b>Дмитрий Баринов</b><span>Основатель METRAWEN. Лично веду ключевые этапы каждого проекта, от разбора до запуска.</span></div></div>
+    <ul class="trust__l"><li><b>Платите по мере готовности</b><span>30% при старте, 40% после показа рабочей версии, 30% при сдаче.</span></li><li><b>Цена и срок в договоре</b><span>Смета не меняется, пока не меняется задача. За задержку по нашей вине предусмотрена компенсация.</span></li><li><b>Всё остаётся вашим</b><span>Передаём доступы, исходники и понятную инструкцию.</span></li><li><b>Правки включены</b><span>Смотрите рабочую версию и присылаете замечания: 2-3 круга уже в цене.</span></li></ul>
+  </div></div>
+</section>
+
+<!-- ========== 04a · ОТРАСЛИ: цифры и конкретика ========== -->
+<section class="sec bg-textured" id="s-industries" aria-labelledby="h-industries" style="padding-top:clamp(40px,4.5vw,72px);padding-bottom:clamp(40px,4.5vw,72px)">
+  <div class="wrap">
+    <div class="dir-head">
+      <p class="eyebrow" style="justify-content:center">Отрасли</p>
+      <h2 class="h2" id="h-industries" style="margin-top:20px;max-width:none">Что решают AI-сотрудники и AI-отделы в вашей отрасли</h2>
+      <p class="lede" style="max-width:none">У каждой отрасли свои задачи, поэтому решение собираем под вас, а не по шаблону. Вот как это выглядит от первого сообщения до отчёта.</p>
+    </div>
+
+    <div class="industries-grid m-rail">
+      <div class="industry-card rv" id="ind-hotels">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-hotels.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Отели и виллы</h3></div>
+        <p>AI-сотрудник отвечает на вопросы о бронировании и заезде в любое время суток, пока команда занимается гостями на месте.</p>
+        <p class="dir4__mini"><span>Запрос о заезде ночью</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Гость получил ответ и цену</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Бронь зафиксирована</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Подтверждение ушло на почту</span></p>
+        <div class="industry-card__stats">
+          <div><b>24/7</b><span>ответ на бронирование, без ночной смены на телефоне</span></div>
+          <div><b>сразу</b><span>гость получает ответ и не уходит искать другой отель</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Отели и виллы">Обсудить для «Отели и виллы»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-restaurants">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-restaurants.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Рестораны и кафе</h3></div>
+        <p>AI-сотрудник принимает брони столиков и заказы на доставку, отвечает на вопросы о меню и часах работы, пока зал и кухня заняты гостями.</p>
+        <p class="dir4__mini"><span>Заказ на доставку пришёл в 21:15</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Клиент получил подтверждение и стоимость</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Заказ передан на кухню и курьеру</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Статус доставки обновляется сам</span></p>
+        <div class="industry-card__stats">
+          <div><b>24/7</b><span>приём брони столика и заказа на доставку без хостес</span></div>
+          <div><b>меньше</b><span>потерянных заказов и броней в часы пиковой загрузки</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Рестораны и кафе">Обсудить для «Рестораны и кафе»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-clinics">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-clinics.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Клиники и стоматологии</h3></div>
+        <p>AI-сотрудник ведёт запись и отвечает на типовые вопросы пациентов, чтобы администратор занимался приёмом, а не телефоном.</p>
+        <p class="dir4__mini"><span>Заявка на приём в выходной</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Пациент получил слот записи</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Карточка создана в CRM</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Напоминание ушло за день до визита</span></p>
+        <div class="industry-card__stats">
+          <div><b>за день</b><span>пациент получает напоминание о визите</span></div>
+          <div><b>минуты</b><span>среднее время ответа на заявку вместо часов</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Клиники и стоматологии">Обсудить для «Клиники и стоматологии»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-beauty">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-beauty.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Салоны красоты и spa</h3></div>
+        <p>AI-сотрудник принимает запись и напоминает о визите, снижая число забытых процедур и разгружая администратора.</p>
+        <p class="dir4__mini"><span>Клиентка пишет в Instagram вечером</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Свободный слот предложен сразу</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Запись зафиксирована в календаре</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Напоминание ушло за день до визита</span></p>
+        <div class="industry-card__stats">
+          <div><b>за день</b><span>клиент получает напоминание и может перенести запись</span></div>
+          <div><b>24/7</b><span>запись на услугу без участия администратора</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Салоны красоты и spa">Обсудить для «Салоны красоты и spa»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-agencies">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-agencies.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Агентства и B2B</h3></div>
+        <p>AI-отдел продаж квалифицирует входящих лидов и ведёт первичную переписку, пока команда фокусируется на переговорах и сделках.</p>
+        <p class="dir4__mini"><span>Заявка с сайта пришла ночью</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Лид получил уточняющие вопросы</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Ответы попали в CRM с приоритетом</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Менеджер получил лида с контекстом</span></p>
+        <div class="industry-card__stats">
+          <div><b>быстрее</b><span>первый ответ лиду, пока он ещё не ушёл к конкуренту</span></div>
+          <div><b>больше</b><span>заявок обрабатывается тем же составом команды</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Агентства и B2B">Обсудить для «Агентства и B2B»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-shops">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-shops.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Интернет-магазины</h3></div>
+        <p>AI-сотрудник поддержки отвечает на вопросы о заказе, доставке и наличии, снимая с поддержки основной поток типовых обращений.</p>
+        <p class="dir4__mini"><span>Вопрос "где мой заказ" в чате</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Статус и трек-номер отправлены сразу</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Данные сверены с курьерской службой</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Ответ ушёл без участия оператора</span></p>
+        <div class="industry-card__stats">
+          <div><b>24/7</b><span>ответ покупателю в любое время, включая пик распродаж</span></div>
+          <div><b>меньше</b><span>нагрузка на поддержку по типовым вопросам</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Интернет-магазины">Обсудить для «Интернет-магазины»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="industry-card rv" id="ind-realestate">
+        <div class="industry-card__inner">
+        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-realestate.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Недвижимость (продажа/аренда)</h3></div>
+        <p>AI-сотрудник обрабатывает входящие по объектам и назначает показы, пока агент занимается непосредственно сделками.</p>
+        <p class="dir4__mini"><span>Запрос по объявлению пришёл вечером</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Клиент получил фото и цену сразу</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Показ назначен в календаре агента</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Агент получил бриф перед встречей</span></p>
+        <div class="industry-card__stats">
+          <div><b>быстрее</b><span>ответ по объекту, пока интерес покупателя ещё свежий</span></div>
+          <div><b>больше</b><span>показов проводится без потери входящих лидов</span></div>
+        </div>
+          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Недвижимость и аренда">Обсудить для «Недвижимость и аренда»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <p class="industries-more">Не видите свою отрасль? <a href="#" data-open-modal="contact">Оставьте заявку на консультацию</a> — разберём именно ваш случай.</p>
+  </div>
+</section>
+
+
+<!-- ========== 04b · Digital-услуги (короткий тизер, подробности на digital-ru.html) ========== -->
+<section class="sec pack" id="s-pack" aria-labelledby="h-pack">
+  <div class="wrap" style="text-align:center">
+    <p class="eyebrow rv" style="justify-content:center">Digital-услуги</p>
+    <h2 class="h2 rv" id="h-pack" style="margin-top:20px;margin-inline:auto;max-width:26ch">Сайт, бренд и подача — фундамент, на котором держится автоматизация</h2>
+    <p class="lede rv" style="margin-top:16px;margin-inline:auto;max-width:56ch">Сайты, боты, персональные CRM-системы, аналитика конкурентов и упаковка бизнеса: помогаем и с этим, прежде чем настраивать то, что работает внутри.</p>
+    <div class="demos__row" style="justify-content:safe center;text-align:left;margin-top:30px"><a class="shot" href="website.html"><span class="shot__img"><img src="/img/shots/ru-realty-landing.webp" width="900" height="563" loading="lazy" decoding="async" alt=""></span><span class="shot__b"><b>Сайты и лендинги</b><span>от 16 300 ₽, лендинг за 3-6 дней</span><em>Подробнее и цены</em></span></a><a class="shot" href="chatbot.html"><span class="shot__img"><img src="/img/shots/ru-cafe-bot.webp" width="900" height="563" loading="lazy" decoding="async" alt=""></span><span class="shot__b"><b>Чат-боты для заявок</b><span>от 12 200 ₽, запуск за 3-6 дней</span><em>Подробнее и цены</em></span></a><a class="shot" href="crm.html"><span class="shot__img"><img src="/img/shots/ru-crm-clinic.webp" width="900" height="563" loading="lazy" decoding="async" alt=""></span><span class="shot__b"><b>Персональные CRM</b><span>от 69 500 ₽, подключение к вашей от 9 900 ₽</span><em>Подробнее и цены</em></span></a></div>
+    <a class="btn btn--lg btn--shine rv" href="digital.html" style="margin-top:32px">Смотреть Digital-услуги
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+
+<!-- ========== 05c · AI-СОТРУДНИК VS ЧЕЛОВЕК ========== -->
+<div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/night.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Светящееся окно чата ночью"><figcaption><b>Ночью клиент тоже получает ответ</b><span>Пока офис закрыт, AI отвечает в мессенджере и записывает заявку в CRM.</span></figcaption></figure></div>
+
+<section class="sec bg-textured" id="s-aiadv" aria-labelledby="h-aiadv">
+  <div class="wrap">
+    <div class="dir-head">
+      <p class="eyebrow rv" style="justify-content:center">AI-сотрудник против найма в штат</p>
+      <h2 class="h2 rv" id="h-aiadv" style="margin-top:20px;max-width:none">Мы не только снимаем рутину — во многих случаях AI-сотрудник закрывает целую штатную позицию</h2>
+      <p class="lede rv" style="max-width:none">AI-сотрудники и AI-отделы заменяют одного специалиста, нескольких или целый отдел там, где это выгодно, и не болеют, не уходят и не забывают.</p>
+    </div>
+
+    <div class="aiadv-sim rv" id="aiadv-sim">
+      <div class="aiadv-sim__head"><b>Клиент пишет в</b><output id="sim-t" for="sim-r">03:00</output></div>
+      <p class="aiadv-sim__hint">Двигайте ползунок: что увидит клиент в этот час</p>
+      <input type="range" id="sim-r" min="0" max="23" value="3" step="1" aria-label="Время обращения клиента">
+      <div class="aiadv-sim__row"><span>Сотрудник в штате</span><div class="aiadv-sim__track" title="рабочий день 9:00-18:00"><i class="aiadv-sim__fill aiadv-sim__fill--w"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state" id="sim-s"></p></div>
+      <div class="aiadv-sim__row"><span>AI-сотрудник</span><div class="aiadv-sim__track" title="работает 24/7"><i class="aiadv-sim__fill aiadv-sim__fill--a"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state is-on">отвечает сразу, в любое время и на языке клиента</p></div>
+      <div class="aiadv-sim__ticks"><span></span><i><em style="font-style:normal">0:00</em><em style="font-style:normal">6:00</em><em style="font-style:normal">12:00</em><em style="font-style:normal">18:00</em><em style="font-style:normal">24:00</em></i></div>
+    </div>
+    <script>(function(){var r=document.getElementById('sim-r');if(!r)return;var box=document.getElementById('aiadv-sim'),o=document.getElementById('sim-t'),s=document.getElementById('sim-s');var ON='на связи, ответит в течение рабочего времени',OFF='ответит в 09:00, через {n} ч';
+function u(){var h=+r.value;box.style.setProperty('--h',(h+.5)/24);o.textContent=(h<10?'0':'')+h+':00';if(h>=9&&h<18){s.textContent=ON;s.className='aiadv-sim__state is-on'}else{s.textContent=OFF.replace('{n}',(9-h+24)%24);s.className='aiadv-sim__state is-off'}}
+r.addEventListener('input',u);u()})();</script>
+
+    <div class="aiadv-grid m-rail">
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-night.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">24/7</span>
+        <h3>Работает круглосуточно</h3>
+        <p>Отвечает клиенту в 3 часа ночи так же быстро, как в обед, без ночных смен и переработок.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-door.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">365</span>
+        <h3>Не уходит на выходные и в отпуск</h3>
+        <p>Праздники, больничные и отпуска не создают провалов в обслуживании клиентов и во внутренних процессах.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-team.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">ровно</span>
+        <h3>Всегда на пике и лоялен</h3>
+        <p>Не выгорает, не теряет мотивацию к концу смены и одинаково внимателен к первому и к сотому обращению за день.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-steps.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">1</span>
+        <h3>Обучается за дни, а не месяцы</h3>
+        <p>Новый сценарий, скрипт или регламент внедряется через донастройку, а не через недели адаптации и повторные объяснения.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-brand.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">∞</span>
+        <h3>Говорит на любом языке клиента</h3>
+        <p>Ведёт переписку и готовит документы на нужном языке клиента мгновенно, без переводчика и найма отдельного сотрудника под рынок.</p>
+      </div>
+      <div class="aiadv-card rv"><img class="thumb" src="/img/t-data.webp" width="72" height="72" loading="lazy" alt="">
+        <span class="aiadv-card__ix">минуты</span>
+        <h3>Быстрее выполняет задачи</h3>
+        <p>Готовит ответ, документ или сводку за минуты, а сложный случай отдаёт человеку с контекстом.</p>
+      </div>
+    </div>
+
+    <div class="aiadv-cta">
+      <p class="aiadv-note rv">Формат — один AI-сотрудник на функцию или целый AI-отдел вместо нескольких ролей — подбираем на AI Opportunity Audit под вашу задачу.</p>
+      <a class="btn btn--lg btn--shine rv" href="#" data-open-modal="contact">Обсудить, что подойдёт вам
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </div>
+  </div>
+</section>
+
 
 <!-- ========== 04 · НАПРАВЛЕНИЯ АВТОМАТИЗАЦИИ ========== -->
 <section class="sec" id="s-directions" aria-labelledby="h-directions" style="padding-bottom:clamp(40px,4.5vw,72px)">
@@ -1221,7 +1583,7 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
       <p class="lede" style="max-width:none">Не только ответы на входящие: AI закрывает привлечение, продажи и операции. Хантер ищет клиентов, Продажник ведёт допродажи, Аналитик считает метрики, Контент-менеджер готовит материалы. Состав ролей собираем под ваш бизнес.</p>
     </div>
 
-    <div class="dir-grid">
+    <div class="dir-grid m-rail">
       <div class="dir-card rv">
         <div class="dir-card__top">
           <div class="dir-card__ill" aria-hidden="true"><img src="/img/i-plug.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></div>
@@ -1274,359 +1636,6 @@ button.btn-quiet{font-family:inherit;font-size:.9375rem}
   </div>
 </section>
 
-<!-- ========== 04a · ОТРАСЛИ: цифры и конкретика ========== -->
-<section class="sec bg-textured" id="s-industries" aria-labelledby="h-industries" style="padding-top:clamp(40px,4.5vw,72px);padding-bottom:clamp(40px,4.5vw,72px)">
-  <div class="wrap">
-    <div class="dir-head">
-      <p class="eyebrow" style="justify-content:center">Отрасли</p>
-      <h2 class="h2" id="h-industries" style="margin-top:20px;max-width:none">Что решают AI-сотрудники и AI-отделы в вашей отрасли</h2>
-      <p class="lede" style="max-width:none">У каждой отрасли свои задачи, поэтому решение собираем под вас, а не по шаблону. Вот как это выглядит от первого сообщения до отчёта.</p>
-    </div>
-
-    <div class="industries-grid">
-      <div class="industry-card rv" id="ind-hotels">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-hotels.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Отели и виллы</h3></div>
-        <p>AI-сотрудник отвечает на вопросы о бронировании и заезде в любое время суток, пока команда занимается гостями на месте.</p>
-        <p class="dir4__mini"><span>Запрос о заезде ночью</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Гость получил ответ и цену</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Бронь зафиксирована</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Подтверждение ушло на почту</span></p>
-        <div class="industry-card__stats">
-          <div><b>24/7</b><span>ответ на бронирование, без ночной смены на телефоне</span></div>
-          <div><b>до 30%</b><span>меньше упущенных броней из-за медленного ответа</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Отели и виллы">Обсудить для «Отели и виллы»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-restaurants">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-restaurants.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Рестораны и кафе</h3></div>
-        <p>AI-сотрудник принимает брони столиков и заказы на доставку, отвечает на вопросы о меню и часах работы, пока зал и кухня заняты гостями.</p>
-        <p class="dir4__mini"><span>Заказ на доставку пришёл в 21:15</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Клиент получил подтверждение и стоимость</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Заказ передан на кухню и курьеру</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Статус доставки обновляется сам</span></p>
-        <div class="industry-card__stats">
-          <div><b>24/7</b><span>приём брони столика и заказа на доставку без хостес</span></div>
-          <div><b>меньше</b><span>потерянных заказов и броней в часы пиковой загрузки</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Рестораны и кафе">Обсудить для «Рестораны и кафе»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-clinics">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-clinics.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Клиники и стоматологии</h3></div>
-        <p>AI-сотрудник ведёт запись и отвечает на типовые вопросы пациентов, чтобы администратор занимался приёмом, а не телефоном.</p>
-        <p class="dir4__mini"><span>Заявка на приём в выходной</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Пациент получил слот записи</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Карточка создана в CRM</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Напоминание ушло за день до визита</span></p>
-        <div class="industry-card__stats">
-          <div><b>до 25%</b><span>меньше пропущенных визитов благодаря напоминаниям</span></div>
-          <div><b>минуты</b><span>среднее время ответа на заявку вместо часов</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Клиники и стоматологии">Обсудить для «Клиники и стоматологии»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-beauty">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-beauty.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Салоны красоты и spa</h3></div>
-        <p>AI-сотрудник принимает запись и напоминает о визите, снижая число забытых процедур и разгружая администратора.</p>
-        <p class="dir4__mini"><span>Клиентка пишет в Instagram вечером</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Свободный слот предложен сразу</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Запись зафиксирована в календаре</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Напоминание ушло за день до визита</span></p>
-        <div class="industry-card__stats">
-          <div><b>до 20%</b><span>меньше неявок благодаря автоматическим напоминаниям</span></div>
-          <div><b>24/7</b><span>запись на услугу без участия администратора</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Салоны красоты и spa">Обсудить для «Салоны красоты и spa»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-agencies">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-agencies.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Агентства и B2B</h3></div>
-        <p>AI-отдел продаж квалифицирует входящих лидов и ведёт первичную переписку, пока команда фокусируется на переговорах и сделках.</p>
-        <p class="dir4__mini"><span>Заявка с сайта пришла ночью</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Лид получил уточняющие вопросы</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Ответы попали в CRM с приоритетом</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Менеджер получил лида с контекстом</span></p>
-        <div class="industry-card__stats">
-          <div><b>быстрее</b><span>первый ответ лиду, пока он ещё не ушёл к конкуренту</span></div>
-          <div><b>больше</b><span>заявок обрабатывается тем же составом команды</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Агентства и B2B">Обсудить для «Агентства и B2B»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-shops">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-shops.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Интернет-магазины</h3></div>
-        <p>AI-сотрудник поддержки отвечает на вопросы о заказе, доставке и наличии, снимая с поддержки основной поток типовых обращений.</p>
-        <p class="dir4__mini"><span>Вопрос "где мой заказ" в чате</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Статус и трек-номер отправлены сразу</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Данные сверены с курьерской службой</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Ответ ушёл без участия оператора</span></p>
-        <div class="industry-card__stats">
-          <div><b>24/7</b><span>ответ покупателю в любое время, включая пик распродаж</span></div>
-          <div><b>меньше</b><span>нагрузка на поддержку по типовым вопросам</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Интернет-магазины">Обсудить для «Интернет-магазины»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-
-      <div class="industry-card rv" id="ind-realestate">
-        <div class="industry-card__inner">
-        <div class="industry-card__top"><span class="industry-card__ill" aria-hidden="true"><img src="/img/i-realestate.webp" alt="" width="76" height="76" loading="lazy"></span><h3>Недвижимость (продажа/аренда)</h3></div>
-        <p>AI-сотрудник обрабатывает входящие по объектам и назначает показы, пока агент занимается непосредственно сделками.</p>
-        <p class="dir4__mini"><span>Запрос по объявлению пришёл вечером</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Клиент получил фото и цену сразу</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Показ назначен в календаре агента</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg><span>Агент получил бриф перед встречей</span></p>
-        <div class="industry-card__stats">
-          <div><b>быстрее</b><span>ответ по объекту, пока интерес покупателя ещё свежий</span></div>
-          <div><b>больше</b><span>показов проводится без потери входящих лидов</span></div>
-        </div>
-          <a class="industry-card__cta" href="#" data-open-modal="contact" data-preset-industry="Недвижимость и аренда">Обсудить для «Недвижимость и аренда»<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-    </div>
-
-    <p class="industries-more">Не видите свою отрасль? <a href="#" data-open-modal="contact">Оставьте заявку на консультацию</a> — разберём именно ваш случай.</p>
-  </div>
-</section>
-
-<section class="sec" id="s-formats" aria-labelledby="h-formats" style="padding-top:clamp(40px,4.5vw,72px)">
-  <div class="wrap">
-    <div class="dir-head">
-      <p class="eyebrow" style="justify-content:center">Форматы внедрения</p>
-      <h2 class="h2" id="h-formats" style="margin-top:20px;max-width:none">От отдельного AI‑сотрудника до целого отдела</h2>
-      <p class="lede" style="max-width:none">Формат растёт с бизнесом: AI-сотрудник → AI-команда → AI-отдел → система. Можно начать с одной задачи и расширяться по мере результата.</p>
-    </div>
-
-    <div class="formats-grid">
-      <a class="format-card rv" href="ai-audit.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">01</span>
-            <span class="format-card__badge">Быстрый старт</span>
-          </div>
-          <h3>AI Opportunity Audit</h3>
-          <p>Полный аудит бизнес-процессов и метрик: что автоматизировать в первую очередь, а что не трогать.</p>
-          <span class="format-card__more">Подробнее об аудите
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="fcScanGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="rgb(196,161,101)" stop-opacity="0"/>
-                <stop offset=".5" stop-color="rgb(196,161,101)" stop-opacity=".7"/>
-                <stop offset="1" stop-color="rgb(196,161,101)" stop-opacity="0"/>
-              </linearGradient>
-              <clipPath id="fcAuditClip"><rect x="14" y="14" width="130" height="100" rx="12"/></clipPath>
-            </defs>
-            <g class="art-float">
-              <rect class="art-panel" x="14" y="14" width="130" height="100" rx="12"/>
-              <g clip-path="url(#fcAuditClip)">
-                <rect class="art-bar" x="30" y="76" width="14" height="26" rx="3"/>
-                <rect class="art-bar--hi" x="54" y="56" width="14" height="46" rx="3"/>
-                <rect class="art-bar" x="78" y="66" width="14" height="36" rx="3"/>
-                <rect class="art-bar--hi" x="102" y="42" width="14" height="60" rx="3"/>
-                <rect class="art-bar" x="126" y="88" width="12" height="14" rx="3"/>
-                <rect class="art-scan" x="14" y="14" width="130" height="3" fill="url(#fcScanGrad)"/>
-              </g>
-              <text class="art-label" x="14" y="130">АУДИТ</text>
-              <path class="art-line" d="M144 60 H188"/>
-              <circle class="art-pulse" cx="144" cy="60" r="3" style="--dx:44px;--dy:0px"/>
-              <circle class="art-panel--hi" cx="198" cy="60" r="18" fill="rgba(196,161,101,.12)" stroke="rgba(196,161,101,.5)"/>
-              <text class="art-label" x="198" y="64" text-anchor="middle" style="font-size:10px">100%</text>
-            </g>
-          </svg>
-        </div>
-      </a>
-
-      <a class="format-card format-card--hi rv" href="ai-starter.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">02</span>
-            <span class="format-card__badge">Популярный выбор</span>
-          </div>
-          <h3>AI Employee · Starter</h3>
-          <p>Один AI-сотрудник закрывает одну роль полностью — заявки, продажи, запись, поддержку, аналитику и другие функции — без ручной доработки за ним.</p>
-          <span class="format-card__more">Подробнее о Starter
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="art-line" d="M50 75 H96"/>
-            <circle class="art-pulse" cx="50" cy="75" r="3" style="--dx:46px;--dy:0px"/>
-            <g class="art-float">
-              <rect class="art-panel" x="10" y="52" width="40" height="46" rx="12"/>
-              <path d="M22 88 v10 l14-10 z" fill="rgba(16,15,14,.72)" stroke="rgba(196,161,101,.45)" stroke-width="1"/>
-              <circle class="art-dot" cx="22" cy="68" r="3"/>
-              <circle class="art-dot" cx="34" cy="68" r="3"/>
-            </g>
-            <g class="art-float art-float--b">
-              <rect class="art-panel--hi" x="96" y="30" width="110" height="90" rx="14"/>
-              <circle cx="120" cy="56" r="12" fill="rgba(196,161,101,.16)" stroke="rgba(196,161,101,.55)"/>
-              <rect class="art-bar--hi" x="140" y="48" width="52" height="9" rx="4.5"/>
-              <rect class="art-bar" x="140" y="63" width="40" height="7" rx="3.5"/>
-              <rect class="art-bar" x="112" y="86" width="80" height="7" rx="3.5"/>
-              <rect class="art-bar" x="112" y="99" width="56" height="7" rx="3.5"/>
-              <text class="art-label" x="112" y="27" style="font-size:9px">1 РОЛЬ</text>
-            </g>
-          </svg>
-        </div>
-      </a>
-
-      <a class="format-card rv" href="ai-pro.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">03</span>
-            <span class="format-card__badge">Комплексно</span>
-          </div>
-          <h3>AI Employee · Pro</h3>
-          <p>Целый AI-отдел вместо нескольких штатных ролей: продажи, поддержка и документы работают параллельно.</p>
-          <span class="format-card__more">Подробнее о Pro
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="art-line" d="M56 40 H100 V70"/>
-            <path class="art-line" d="M56 75 H100"/>
-            <path class="art-line" d="M56 110 H100 V80"/>
-            <circle class="art-pulse" cx="56" cy="40" r="3" style="--dx:44px;--dy:30px"/>
-            <circle class="art-pulse art-pulse--2" cx="56" cy="75" r="3" style="--dx:44px;--dy:0px"/>
-            <circle class="art-pulse art-pulse--3" cx="56" cy="110" r="3" style="--dx:44px;--dy:-30px"/>
-            <g class="art-float">
-              <rect class="art-panel" x="10" y="26" width="46" height="28" rx="10"/>
-              <circle class="art-swatch" cx="26" cy="40" r="7" fill="rgb(196,161,101)"/>
-              <text class="art-label" x="38" y="44" style="font-size:9px">Продажи</text>
-            </g>
-            <g class="art-float art-float--b">
-              <rect class="art-panel" x="10" y="61" width="46" height="28" rx="10"/>
-              <circle class="art-swatch" cx="26" cy="75" r="7" fill="rgba(242,236,223,.55)"/>
-              <text class="art-label" x="38" y="79" style="font-size:9px">Сервис</text>
-            </g>
-            <g class="art-float art-float--c">
-              <rect class="art-panel" x="10" y="96" width="46" height="28" rx="10"/>
-              <circle class="art-swatch" cx="26" cy="110" r="7" fill="rgb(143,194,164)"/>
-              <text class="art-label" x="38" y="114" style="font-size:9px">Документы</text>
-            </g>
-            <g class="art-float">
-              <rect class="art-panel--hi" x="100" y="34" width="106" height="82" rx="14"/>
-              <text class="art-label" x="112" y="58" style="font-size:11px">AI-ОТДЕЛ</text>
-              <rect class="art-bar--hi" x="112" y="70" width="82" height="8" rx="4"/>
-              <rect class="art-bar" x="112" y="86" width="60" height="7" rx="3.5"/>
-              <rect class="art-bar" x="112" y="99" width="70" height="7" rx="3.5"/>
-            </g>
-          </svg>
-        </div>
-      </a>
-
-      <a class="format-card rv" href="ai-custom.html">
-        <div>
-          <div class="format-card__top">
-            <span class="format-card__idx">04</span>
-            <span class="format-card__badge">Под задачу</span>
-          </div>
-          <h3>AI System (Custom)</h3>
-          <p>Комплекс из AI-сотрудников и AI-отделов, собранный в единую систему под структуру вашего бизнеса.</p>
-          <span class="format-card__more">Подробнее о Custom
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
-        <div class="format-card__art" aria-hidden="true">
-          <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="art-line" d="M110 75 L44 30"/>
-            <path class="art-line" d="M110 75 L44 75"/>
-            <path class="art-line" d="M110 75 L44 120"/>
-            <path class="art-line" d="M110 75 L176 30"/>
-            <path class="art-line" d="M110 75 L176 120"/>
-            <circle class="art-pulse" cx="110" cy="75" r="3" style="--dx:-58px;--dy:-38px"/>
-            <circle class="art-pulse art-pulse--2" cx="110" cy="75" r="3" style="--dx:58px;--dy:-38px"/>
-            <circle class="art-pulse art-pulse--3" cx="110" cy="75" r="3" style="--dx:0px;--dy:44px"/>
-            <g class="art-float">
-              <circle class="art-swatch" cx="44" cy="30" r="12" fill="rgba(196,161,101,.7)"/>
-              <circle class="art-swatch" cx="44" cy="75" r="12" fill="rgba(242,236,223,.5)"/>
-              <circle class="art-swatch" cx="44" cy="120" r="12" fill="rgba(143,194,164,.7)"/>
-              <circle class="art-swatch" cx="176" cy="30" r="12" fill="rgba(196,161,101,.4)"/>
-              <circle class="art-swatch" cx="176" cy="120" r="12" fill="rgba(242,236,223,.35)"/>
-            </g>
-            <g class="art-float art-float--b">
-              <circle class="art-panel--hi" cx="110" cy="75" r="26" fill="rgba(196,161,101,.14)" stroke="rgba(196,161,101,.55)"/>
-              <text class="art-label" x="92" y="79" style="font-size:10px">СИСТЕМА</text>
-            </g>
-          </svg>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ========== 04b · Digital-услуги (короткий тизер, подробности на digital-ru.html) ========== -->
-<section class="sec pack" id="s-pack" aria-labelledby="h-pack">
-  <div class="wrap" style="text-align:center">
-    <p class="eyebrow rv" style="justify-content:center">Digital-услуги</p>
-    <h2 class="h2 rv" id="h-pack" style="margin-top:20px;margin-inline:auto;max-width:26ch">Сайт, бренд и подача — фундамент, на котором держится автоматизация</h2>
-    <p class="lede rv" style="margin-top:16px;margin-inline:auto;max-width:56ch">Сайты, боты, персональные CRM-системы, аналитика конкурентов и упаковка бизнеса: помогаем и с этим, прежде чем настраивать то, что работает внутри.</p>
-    <a class="btn btn--lg btn--shine rv" href="digital.html" style="margin-top:32px">Смотреть Digital-услуги
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-</section>
-
-<!-- ========== 05c · AI-СОТРУДНИК VS ЧЕЛОВЕК ========== -->
-<div class="wrap vband-wrap"><figure class="vband rv "><img src="/img/night.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Светящееся окно чата ночью"><figcaption><b>Ночью клиент тоже получает ответ</b><span>Пока офис закрыт, AI отвечает в мессенджере и записывает заявку в CRM.</span></figcaption></figure></div>
-
-<section class="sec bg-textured" id="s-aiadv" aria-labelledby="h-aiadv">
-  <div class="wrap">
-    <div class="dir-head">
-      <p class="eyebrow rv" style="justify-content:center">AI-сотрудник против найма в штат</p>
-      <h2 class="h2 rv" id="h-aiadv" style="margin-top:20px;max-width:none">Мы не только снимаем рутину — во многих случаях AI-сотрудник закрывает целую штатную позицию</h2>
-      <p class="lede rv" style="max-width:none">AI-сотрудники и AI-отделы заменяют одного специалиста, нескольких или целый отдел там, где это выгодно, и не болеют, не уходят и не забывают.</p>
-    </div>
-
-    <div class="aiadv-sim rv" id="aiadv-sim">
-      <div class="aiadv-sim__head"><b>Клиент пишет в</b><output id="sim-t" for="sim-r">03:00</output></div>
-      <p class="aiadv-sim__hint">Двигайте ползунок: что увидит клиент в этот час</p>
-      <input type="range" id="sim-r" min="0" max="23" value="3" step="1" aria-label="Время обращения клиента">
-      <div class="aiadv-sim__row"><span>Сотрудник в штате</span><div class="aiadv-sim__track" title="рабочий день 9:00-18:00"><i class="aiadv-sim__fill aiadv-sim__fill--w"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state" id="sim-s"></p></div>
-      <div class="aiadv-sim__row"><span>AI-сотрудник</span><div class="aiadv-sim__track" title="работает 24/7"><i class="aiadv-sim__fill aiadv-sim__fill--a"></i><i class="aiadv-sim__dot"></i></div><p class="aiadv-sim__state is-on">отвечает сразу, в любое время и на языке клиента</p></div>
-      <div class="aiadv-sim__ticks"><span></span><i><em style="font-style:normal">0:00</em><em style="font-style:normal">6:00</em><em style="font-style:normal">12:00</em><em style="font-style:normal">18:00</em><em style="font-style:normal">24:00</em></i></div>
-    </div>
-    <script>(function(){var r=document.getElementById('sim-r');if(!r)return;var box=document.getElementById('aiadv-sim'),o=document.getElementById('sim-t'),s=document.getElementById('sim-s');var ON='на связи, ответит в течение рабочего времени',OFF='ответит в 09:00, через {n} ч';
-function u(){var h=+r.value;box.style.setProperty('--h',(h+.5)/24);o.textContent=(h<10?'0':'')+h+':00';if(h>=9&&h<18){s.textContent=ON;s.className='aiadv-sim__state is-on'}else{s.textContent=OFF.replace('{n}',(9-h+24)%24);s.className='aiadv-sim__state is-off'}}
-r.addEventListener('input',u);u()})();</script>
-
-    <div class="aiadv-grid">
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-night.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">24/7</span>
-        <h3>Работает круглосуточно</h3>
-        <p>Отвечает клиенту в 3 часа ночи так же быстро, как в обед, без ночных смен и переработок.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-door.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">365</span>
-        <h3>Не уходит на выходные и в отпуск</h3>
-        <p>Праздники, больничные и отпуска не создают провалов в обслуживании клиентов и во внутренних процессах.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-team.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">100%</span>
-        <h3>Всегда на пике и лоялен</h3>
-        <p>Не выгорает, не теряет мотивацию к концу смены и одинаково внимателен к первому и к сотому обращению за день.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-steps.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">1</span>
-        <h3>Обучается за дни, а не месяцы</h3>
-        <p>Новый сценарий, скрипт или регламент внедряется через донастройку, а не через недели адаптации и повторные объяснения.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-brand.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">∞</span>
-        <h3>Говорит на любом языке клиента</h3>
-        <p>Ведёт переписку и готовит документы на нужном языке клиента мгновенно, без переводчика и найма отдельного сотрудника под рынок.</p>
-      </div>
-      <div class="aiadv-card rv"><img class="thumb" src="/img/t-data.webp" width="72" height="72" loading="lazy" alt="">
-        <span class="aiadv-card__ix">x5</span>
-        <h3>Быстрее выполняет задачи</h3>
-        <p>Обрабатывает обращения, документы и рутинные операции в несколько раз быстрее человека — при том же качестве.</p>
-      </div>
-    </div>
-
-    <div class="aiadv-cta">
-      <p class="aiadv-note rv">Формат — один AI-сотрудник на функцию или целый AI-отдел вместо нескольких ролей — подбираем на AI Opportunity Audit под вашу задачу.</p>
-      <a class="btn btn--lg btn--shine rv" href="#" data-open-modal="contact">Обсудить, что подойдёт вам
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></a>
-    </div>
-  </div>
-</section>
 
 <!-- ========== 05b · ПРОЦЕСС РАБОТЫ: ОТ РАЗБОРА ДО ВНЕДРЕНИЯ ========== -->
 <div class="wrap vband-wrap"><figure class="vband rv vband--r"><img src="/img/steps.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Ступени к светящейся двери"><figcaption><b>Путь от идеи до запуска короткий</b><span>Разбор, прототип, запуск и поддержка: на каждом шаге понятен результат.</span></figcaption></figure></div>
@@ -1639,7 +1648,7 @@ r.addEventListener('input',u);u()})();</script>
       <p class="lede rv" style="max-width:none">Один и тот же путь для любого формата — от аудита до полноценной AI‑команды: меняется масштаб, а не логика работы.</p>
     </div>
 
-    <div class="process-list" id="process-list">
+    <div class="process-list m-rail" id="process-list">
       <div class="process-line" aria-hidden="true"><i></i></div>
       <div class="process-step">
         <div class="process-step__n">01</div>
@@ -1675,6 +1684,7 @@ r.addEventListener('input',u);u()})();</script>
   </div>
 </section>
 
+
 <!-- ========== 07 · FAQ ========== -->
 <section class="sec" id="s-faq" aria-labelledby="h-faq">
   <div class="wrap">
@@ -1688,7 +1698,7 @@ r.addEventListener('input',u);u()})();</script>
           <span>Сколько стоит автоматизация?</span>
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
-        <div class="faq-item__a"><p>Старт — от 16 300 ₽ за аудит, от 69 000 ₽ за AI-сотрудника, от 246 000 ₽ за AI-агентов и от 590 000 ₽ за систему из нескольких AI-отделов. Точную цену называем после бесплатного разбора: она зависит от формата (аудит, один AI‑сотрудник или система из нескольких AI-отделов) и объёма работы. Фиксированного тарифа нет намеренно: вы платите за реальный результат.</p></div>
+        <div class="faq-item__a"><p>Старт — от 16 300 ₽ за аудит, от 69 000 ₽ за AI-сотрудника, от 246 000 ₽ за AI-отдел и от 590 000 ₽ за систему из нескольких AI-отделов. Точную цену называем после бесплатного разбора: она зависит от формата (аудит, один AI‑сотрудник или система из нескольких AI-отделов) и объёма работы. Фиксированного тарифа нет намеренно: вы платите за реальный результат.</p></div>
       </div>
       <div class="faq-item rv">
         <button class="faq-item__q" type="button" aria-expanded="false">
@@ -1743,7 +1753,8 @@ r.addEventListener('input',u);u()})();</script>
   </div>
 </section>
 
-<section class="vcta" aria-labelledby="h-vcta"><div class="vcta__bg" aria-hidden="true"></div><div class="wrap"><h2 class="rv" id="h-vcta">Откроем дверь к свободному времени</h2><p class="rv">Разберём, что в вашем бизнесе можно передать AI-сотруднику, и покажем, как это будет работать.</p><button class="btn btn--lg btn--shine rv" data-open-modal="booking">Бесплатная сессия<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div></section>
+
+<section class="vcta" aria-labelledby="h-vcta"><div class="vcta__bg" aria-hidden="true"></div><div class="wrap"><h2 class="rv" id="h-vcta">Откроем дверь к свободному времени</h2><p class="rv">Разберём, что в вашем бизнесе можно передать AI-сотруднику, и покажем, как это будет работать.</p><button class="btn btn--lg btn--shine rv" data-open-modal="booking">Бесплатный разбор<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></button></div></section>
 
 <!-- ========== footer ========== -->
 <footer class="site-footer">
@@ -1768,7 +1779,7 @@ r.addEventListener('input',u);u()})();</script>
         <ul>
           <li><a href="about.html">О компании</a></li>
           <li><a href="#s-faq">Частые вопросы</a></li>
-          <li><a href="#" data-open-modal="booking">Бесплатная сессия</a></li>
+          <li><a href="#" data-open-modal="booking">Бесплатный разбор</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1803,7 +1814,7 @@ r.addEventListener('input',u);u()})();</script>
         Назад к форме заявки
       </button>
       <p class="pill-tag"><i></i> Бесплатно · 15 минут · без питча</p>
-      <h3 id="booking-title" class="modal__h1">Забронировать стратегическую сессию</h3>
+      <h3 id="booking-title" class="modal__h1">Записаться на бесплатный разбор</h3>
       <p class="modal__lede">Разберём, где именно в вашем бизнесе автоматизация может дать наибольший эффект. Проведём в удобном для вас формате — звонком или в переписке. Без презентации услуг.</p>
 
       <div class="book-grid" id="book-step-datetime">
@@ -1817,7 +1828,7 @@ r.addEventListener('input',u);u()})();</script>
           </div>
           <div class="book-cal__week" id="cal-weekdays"></div>
           <div class="book-cal__grid" id="cal-days"></div>
-          <p class="book-cal__note">Время указано по Бангкоку (ICT, UTC+7).</p>
+          <p class="book-cal__note" id="cal-tz">Время показано по вашему часовому поясу.</p>
         </div>
         <div class="book-slots">
           <b id="slots-date-label">Выберите дату в календаре</b>
@@ -1896,8 +1907,8 @@ r.addEventListener('input',u);u()})();</script>
     </div>
 
     <div class="modal__body modal__success" id="booking-success-state" hidden>
-      <p class="eyebrow">Бронь подтверждена</p>
-      <h3>Спасибо, встреча забронирована</h3>
+      <p class="eyebrow">Запись подтверждена</p>
+      <h3>Спасибо, созвон забронирован</h3>
       <p class="modal__lede" id="booking-success-text">Пришлём подтверждение с деталями подключения на указанный контакт.</p>
       <button class="btn-quiet" data-close-modal style="margin-top:8px">Закрыть окно</button>
     </div>
@@ -1980,7 +1991,7 @@ r.addEventListener('input',u);u()})();</script>
           <p class="eyebrow" style="margin-top:26px">Что будет дальше</p>
           <ol class="contact-steps">
             <li><b>1</b><span>Изучаем заявку и разбираемся в специфике бизнеса</span></li>
-            <li><b>2</b><span>Назначаем бесплатную стратегическую сессию</span></li>
+            <li><b>2</b><span>Назначаем бесплатный разбор: созвон или переписка</span></li>
             <li><b>3</b><span>Показываем, что конкретно можно автоматизировать и с чего начать</span></li>
             <li><b>4</b><span>Решение о дальнейшей работе остаётся за вами</span></li>
           </ol>
@@ -2016,7 +2027,7 @@ r.addEventListener('input',u);u()})();</script>
 <!-- ========== sticky bottom CTA bar ========== -->
 <div class="stickybar" id="stickybar">
   <p>Готовы освободить бизнес от рутины? Настроим AI-сотрудников, которые заберут её на себя.</p>
-  <button class="btn btn--sm" data-open-modal="contact">Забронировать бесплатную стратегическую сессию</button>
+  <button class="btn btn--sm" data-open-modal="contact">Получить бесплатный разбор</button>
 </div>
 
 <script>
@@ -2038,7 +2049,7 @@ r.addEventListener('input',u);u()})();</script>
   /* ---------- отправка заявки на /api/lead ---------- */
   function sendLead(formKey, data){
     /* на локально открытом файле отправлять некуда, эндпоинт живёт только на сервере */
-    if(location.protocol === 'file:') return;
+    if(location.protocol === 'file:') return Promise.resolve({ok:true});
     var params = new URLSearchParams(location.search);
     var utm = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']
       .map(function(k){ var v = params.get(k); return v ? k + '=' + v : null; })
@@ -2050,16 +2061,12 @@ r.addEventListener('input',u);u()})();</script>
       utm: utm
     };
     Object.keys(data || {}).forEach(function(k){ if(data[k]) payload[k] = data[k]; });
-    try{
-      fetch('/api/lead', {
+    return fetch('/api/lead', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify(payload),
         keepalive: true
-      }).then(function(r){
-        if(!r.ok) console.error('lead: сервер вернул', r.status);
-      }).catch(function(err){ console.error('lead: отправка не прошла', err); });
-    }catch(err){ console.error('lead: отправка не прошла', err); }
+      });
   }
   function fieldValue(form, selector){
     var el = form.querySelector(selector);
@@ -2284,6 +2291,21 @@ r.addEventListener('input',u);u()})();</script>
       if(prevBtn) prevBtn.addEventListener('click', function(){ if(monthOffset > 0){ monthOffset--; buildMonth(); } });
       if(nextBtn) nextBtn.addEventListener('click', function(){ if(monthOffset < 1){ monthOffset++; buildMonth(); } });
 
+      /* слоты заданы по Бангкоку (UTC+7), клиенту показываем его местное время */
+      function toLocal(d, t){ var p = t.split(':'); return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), +p[0] - 7, +p[1])); }
+      function hm(d){ return pad2(d.getHours()) + ':' + pad2(d.getMinutes()); }
+      function dayText(d){ return d.getDate() + ' ' + MONTHS[d.getMonth()]; }
+      function utc(d){ var o = -(d || new Date()).getTimezoneOffset(), a = Math.abs(o); return 'UTC' + (o < 0 ? '-' : '+') + Math.floor(a / 60) + (a % 60 ? ':' + pad2(a % 60) : ''); }
+      function slotClient(){
+        if(isManualTime) return dayText(selectedDate) + ', ' + selectedSlot + ' (по вашему времени)';
+        var l = toLocal(selectedDate, selectedSlot); return dayText(l) + ', ' + hm(l) + ' (по вашему времени)';
+      }
+      function slotOwner(){
+        if(isManualTime) return slotClient() + ', ' + utc(selectedDate);
+        return slotClient() + ', ' + utc(toLocal(selectedDate, selectedSlot)) + ' = ' + dayText(selectedDate) + ', ' + selectedSlot + ' (по Бангкоку)';
+      }
+      var tzNote = document.getElementById('cal-tz'); if(tzNote) tzNote.textContent = 'Время показано по вашему часовому поясу: ' + utc() + '.';
+
       function selectDate(date){
         selectedDate = date; selectedSlot = null;
         slotsLabel.textContent = date.getDate() + ' ' + MONTHS[date.getMonth()];
@@ -2296,9 +2318,10 @@ r.addEventListener('input',u);u()})();</script>
           return;
         }
         var TIMES = ['10:00','11:00','13:00','14:30','16:00','17:30'];
-        TIMES.forEach(function(t){
+        TIMES.map(function(t){ return [t, toLocal(date, t)]; }).filter(function(x){ return x[1] > new Date(Date.now() + 36e5); }).forEach(function(x){
+          var t = x[0], loc = x[1];
           var b = document.createElement('button');
-          b.type = 'button'; b.className = 'slot-btn'; b.textContent = t + ' (ICT)';
+          b.type = 'button'; b.className = 'slot-btn'; b.textContent = hm(loc) + (loc.getDate() !== date.getDate() ? ' · ' + dayText(loc) : '');
           b.addEventListener('click', function(){
             slotsList.querySelectorAll('.slot-btn').forEach(function(x){ x.classList.remove('selected'); });
             b.classList.add('selected');
@@ -2386,13 +2409,12 @@ r.addEventListener('input',u);u()})();</script>
       function goToDetails(){
         if(!selectedDate || !selectedSlot) return;
         closeManualCal();
-        var tz = isManualTime ? ' (ваше время)' : ' (ICT)';
-        var slotText = selectedDate.getDate() + ' ' + MONTHS[selectedDate.getMonth()] + ', ' + selectedSlot + tz;
+        var slotText = slotClient();
         if(bookingFromContact){
           var cf = document.getElementById('contact-form');
           if(cf){
             var slotInput = cf.querySelector('[name="slot"]');
-            if(slotInput) slotInput.value = slotText;
+            if(slotInput) slotInput.value = slotOwner();
           }
           var slotSummary = document.getElementById('contact-slot-summary');
           if(slotSummary){ slotSummary.hidden = false; slotSummary.textContent = 'Выбранное время: ' + slotText + ' \u00b7 изменить'; }
@@ -2419,20 +2441,20 @@ r.addEventListener('input',u);u()})();</script>
       if(form) form.addEventListener('submit', function(e){
         e.preventDefault();
         var contact = form.querySelector('[name="contact"]').value;
-        var tz = isManualTime ? ' (по вашему времени)' : ' (ICT)';
-        sendLead('booking', {
+        var slotShown = slotClient();
+        var req = sendLead('booking', {
           name: fieldValue(form, '[name="name"]'),
           contact: contact,
           industry: fieldValue(form, '[name="industry"]'),
           message: fieldValue(form, '[name="note"]'),
           website: fieldValue(form, '[name="website"]'),
-          slot: selectedDate.getDate() + ' ' + MONTHS[selectedDate.getMonth()] + ', ' + selectedSlot + tz
+          slot: slotOwner()
         });
-        successText.textContent = 'Забронировали ' + selectedDate.getDate() + ' ' + MONTHS[selectedDate.getMonth()] + ' в ' + selectedSlot + tz + '. Пришлём подтверждение на ' + contact + '.';
-        stepDetails.hidden = true;
         var mainBookingBody = document.querySelector('#modal-booking .modal__body:not(.modal__success)');
-        if(mainBookingBody) mainBookingBody.hidden = true;
-        successState.hidden = false;
+        window.mwLead(form, req, function(){
+          successText.textContent = 'Записали вас на ' + slotShown + '. Пришлём подтверждение на ' + contact + '.';
+          stepDetails.hidden = true; if(mainBookingBody) mainBookingBody.hidden = true; successState.hidden = false;
+        }, function(){ successState.hidden = true; if(mainBookingBody) mainBookingBody.hidden = false; stepDatetime.hidden = true; stepDetails.hidden = false; });
       });
 
       buildMonth();
@@ -2465,7 +2487,7 @@ r.addEventListener('input',u);u()})();</script>
       if(!form) return;
       form.addEventListener('submit', function(e){
         e.preventDefault();
-        sendLead('contact', {
+        var req = sendLead('contact', {
           name: fieldValue(form, '[name="name"]'),
           company: fieldValue(form, '[name="company"]'),
           contact: fieldValue(form, '[name="contact"]'),
@@ -2474,8 +2496,7 @@ r.addEventListener('input',u);u()})();</script>
           website: fieldValue(form, '[name="website"]'),
           slot: fieldValue(form, '[name="slot"]')
         });
-        formState.hidden = true;
-        successState.hidden = false;
+        window.mwLead(form, req, function(){ formState.hidden = true; successState.hidden = false; }, function(){ formState.hidden = false; successState.hidden = true; });
       });
       document.querySelectorAll('[data-close-modal]').forEach(function(el){
         el.addEventListener('click', function(){
@@ -2794,9 +2815,9 @@ r.addEventListener('input',u);u()})();</script>
     });
     dayPct.textContent = Math.round(ce*62);
     dayCnt.textContent = Math.round(ce*118);
-    F[0].textContent = Math.round(ce*62) + '%';
-    F[1].textContent = Math.round(ce*140);
-    F[2].textContent = (ce*6).toFixed(1);
+    if(F[0]) F[0].textContent = Math.round(ce*62) + '%';
+    if(F[1]) F[1].textContent = Math.round(ce*140);
+    if(F[2]) F[2].textContent = (ce*6).toFixed(1);
     daySteps.forEach(function(li,i){ li.classList.toggle('on', p > i*(0.42/Math.max(1,daySteps.length-1)) + 0.03); });
 
     /* — block 03 — */
@@ -2808,9 +2829,9 @@ r.addEventListener('input',u);u()})();</script>
        двигались заметно всё время скролла, а не «зависали» в начале и не
        замирали заранее до конца закреплённой секции */
     var qge = countEase(q);
-    G[0].textContent = Math.round(qge*78) + '%';
-    G[1].textContent = Math.round(qge*9 + (q>0.02?1:0));
-    G[2].textContent = Math.round(qge*28);
+    if(G[0]) G[0].textContent = Math.round(qge*78) + '%';
+    if(G[1]) G[1].textContent = Math.round(qge*9 + (q>0.02?1:0));
+    if(G[2]) G[2].textContent = Math.round(qge*28);
 
     if(q > 0.06){ els.forEach(function(el,i){ el.classList.toggle('gone', q > 0.06 + i*0.045); }); }
     else { els.forEach(function(el){ el.classList.remove('gone'); }); }
@@ -2917,9 +2938,9 @@ r.addEventListener('input',u);u()})();</script>
     {t:'Отрасли', h:'index.html#s-industries'},
     {t:'Digital-услуги', h:'digital.html', page:'digital.html', sub:[
       ['Все digital-услуги','digital.html#services'],
-      ['Сайты и лендинги','digital.html#svc-sites'],
-      ['Чат-боты','digital.html#svc-bots'],
-      ['Персональные CRM-системы','digital.html#svc-crm'],
+      ['Сайты и лендинги','website.html'],
+      ['Чат-боты','chatbot.html'],
+      ['Персональные CRM-системы','crm.html'],
       ['Автоматизация процессов','digital.html#svc-automation'],
       ['Аналитика и дашборды','digital.html#svc-data'],
       ['Примеры применений','digital.html#cases'],
@@ -2999,6 +3020,7 @@ r.addEventListener('input',u);u()})();</script>
 })();
 </script>
 <!-- mw-shared:end -->
+<script src="/boost.js" defer></script>
 <script src="/contact-widget.js" defer></script>
 </body>
 </html>

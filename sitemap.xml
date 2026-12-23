@@ -126,4 +126,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/terms.html"/>
     <lastmod>2026-09-29</lastmod>
   </url>
+  <url>
+    <loc>https://metrawen.com/website.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metrawen.com/website.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://metrawen.com/ru/website.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/website.html"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://metrawen.com/ru/website.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metrawen.com/website.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://metrawen.com/ru/website.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/website.html"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://metrawen.com/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metrawen.com/crm.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://metrawen.com/ru/crm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/crm.html"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://metrawen.com/ru/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metrawen.com/crm.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://metrawen.com/ru/crm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/crm.html"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://metrawen.com/chatbot.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metrawen.com/chatbot.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://metrawen.com/ru/chatbot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/chatbot.html"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://metrawen.com/ru/chatbot.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metrawen.com/chatbot.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://metrawen.com/ru/chatbot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metrawen.com/chatbot.html"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
 </urlset>
